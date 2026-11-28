@@ -1,0 +1,18 @@
+{
+	"slug": "beacon",
+	"name": "Beacon IT Services",
+	"sector": "IT services",
+	"description": "Managed IT support and cyber security for growing businesses: a live status board, published response times, per-user plans priced in the open, six services and case files with the numbers attached.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "services", "title": "Services", "pattern": "services", "front": false },
+		{ "slug": "case-files", "title": "Case files", "pattern": "case-files", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "services", "case-files", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

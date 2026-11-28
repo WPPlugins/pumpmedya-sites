@@ -1,0 +1,18 @@
+{
+	"slug": "pitstop",
+	"name": "Fenwick Autos",
+	"sector": "Car garage",
+	"description": "An MOT centre and independent garage: a booking card with a registration plate and the next free slots, a price board that reads like the sign above the desk, repairs by the job and a workshop page of real invoices.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "prices", "title": "Prices", "pattern": "prices", "front": false },
+		{ "slug": "the-workshop", "title": "The workshop", "pattern": "the-workshop", "front": false },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "prices", "the-workshop", "about", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

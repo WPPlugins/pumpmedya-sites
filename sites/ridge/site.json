@@ -1,0 +1,18 @@
+{
+	"slug": "ridge",
+	"name": "Ashworth Roofing",
+	"sector": "Roofing and scaffolding",
+	"description": "A family roofing and scaffolding contractor: send a photo and get a price today, a picker for slate, tile, flat and lead with real prices, six services, a drone photographed gallery and a 20 year guarantee.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "services", "title": "Services", "pattern": "services", "front": false },
+		{ "slug": "our-work", "title": "Our work", "pattern": "our-work", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "services", "our-work", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

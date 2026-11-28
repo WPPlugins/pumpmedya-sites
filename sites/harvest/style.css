@@ -1,0 +1,68 @@
+/*
+ * Harvest starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Harvest is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:56ch}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible,:where(.wp-site-blocks) summary:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--accent)}
+.harvest-list a{text-decoration:underline}
+
+/* Leaf bullets, the source's hand drawn leaf. */
+.harvest-leaves{list-style:none;margin:0;padding:0}
+.harvest-leaves li{display:flex;align-items:center;gap:10px;padding:5px 0}
+.harvest-leaves li::before{content:"";flex:none;width:16px;height:16px;background:var(--wp--preset--color--green-mid);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20c0-9 5-15 16-16-1 11-7 16-16 16z'/%3E%3Cpath d='M4 20c4-5 8-8 12-11'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20c0-9 5-15 16-16-1 11-7 16-16 16z'/%3E%3Cpath d='M4 20c4-5 8-8 12-11'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* This week's box: the three sizes as details. */
+.harvest-tab{background:var(--wp--preset--color--white);border:2px solid var(--wp--preset--color--line);border-radius:14px;overflow:hidden}
+.harvest-tab summary{padding:11px 16px;font-family:var(--wp--preset--font-family--display);font-weight:600;font-size:20px;line-height:1.2;cursor:pointer}
+.harvest-tab[open]{border-color:var(--wp--preset--color--green)}
+.harvest-tab[open] summary{background:var(--wp--preset--color--green);color:var(--wp--preset--color--sun)}
+.harvest-tab>:not(summary){margin-left:16px;margin-right:16px}
+.harvest-tab>:nth-child(2){margin-top:14px}
+.harvest-tab>:last-child{margin-bottom:16px}
+.harvest-tab .harvest-leaves li{border-bottom:1px dashed var(--wp--preset--color--line);padding:8px 0}
+.harvest-tab .harvest-leaves li:last-child{border-bottom:0}
+.harvest-tab .wp-block-buttons .wp-block-button,.harvest-tab .wp-block-buttons .wp-block-button__link{width:100%;text-align:center}
+
+/* Number rings. */
+.harvest-ring{display:grid;place-items:center;flex:none;width:64px;height:64px;margin-bottom:8px}
+.harvest-ring p{margin:0}
+.harvest-ring:empty{width:72px;height:72px;margin-bottom:0}
+.harvest-ring:empty::after{content:"";width:30px;height:30px;background:var(--wp--preset--color--green-mid);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20c0-9 5-15 16-16-1 11-7 16-16 16z'/%3E%3Cpath d='M4 20c4-5 8-8 12-11'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20c0-9 5-15 16-16-1 11-7 16-16 16z'/%3E%3Cpath d='M4 20c4-5 8-8 12-11'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* In season strip: filled cells for the months with good local supply. */
+.wp-block-table.harvest-season{margin:0;overflow-x:auto}
+.wp-block-table.harvest-season table{min-width:560px;border-collapse:separate;border-spacing:4px;font-size:14px}
+.wp-block-table.harvest-season table thead{border-bottom:0}
+.wp-block-table.harvest-season table th,.wp-block-table.harvest-season table td{border:0;padding:0;height:22px;text-align:center}
+.wp-block-table.harvest-season table th{font-size:12px;font-weight:700;color:var(--wp--preset--color--subtle)}
+.wp-block-table.harvest-season table th:first-child,.wp-block-table.harvest-season table td:first-child{width:22%;height:auto;padding:6px 8px 6px 0;text-align:left}
+.wp-block-table.harvest-season table th:first-child{letter-spacing:0.12em;text-transform:uppercase}
+.wp-block-table.harvest-season table td:first-child{font-weight:700;color:var(--wp--preset--color--muted)}
+.wp-block-table.harvest-season table td:not(:first-child){border-radius:6px;background:var(--wp--preset--color--surface)}
+.wp-block-table.harvest-season table td:not(:first-child):has(mark){background:var(--wp--preset--color--green-mid)}
+.wp-block-table.harvest-season table td mark{font-size:0}
+.wp-block-table.harvest-season table td:nth-child(10){box-shadow:inset 0 0 0 2px var(--wp--preset--color--accent)}
+.wp-block-table.harvest-season table th:nth-child(10){color:var(--wp--preset--color--accent)}
+.harvest-key-on::before,.harvest-key-now::before{content:"";display:inline-block;width:14px;height:14px;margin-right:6px;border-radius:4px;vertical-align:-2px;background:var(--wp--preset--color--green-mid)}
+.harvest-key-now::before{background:none;box-shadow:inset 0 0 0 2px var(--wp--preset--color--accent)}
+
+/* Hours card on green. */
+.wp-block-table.harvest-hours{margin:0}
+.wp-block-table.harvest-hours table{width:100%;border-collapse:collapse}
+.wp-block-table.harvest-hours table td{border:0;border-bottom:1px dashed #ffffff40;padding:10px 0;color:inherit;vertical-align:top;text-align:left}
+.wp-block-table.harvest-hours table td:last-child{text-align:right;font-weight:700}
+
+@media (max-width:1020px){
+body .harvest-header-box.harvest-header-box{display:none}
+}

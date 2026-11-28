@@ -1,0 +1,18 @@
+{
+	"slug": "harvest",
+	"name": "Harvest",
+	"sector": "Farm shop",
+	"description": "A farm shop and organic veg box delivery: this week's box contents with prices, an in-season chart by month, a shop and cafe, wholesale for kitchens and a Tuesday delivery round.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "the-farm", "title": "The farm", "pattern": "the-farm", "front": false },
+		{ "slug": "boxes-and-shop", "title": "Boxes and shop", "pattern": "boxes-and-shop", "front": false },
+		{ "slug": "gallery", "title": "Gallery", "pattern": "gallery", "front": false },
+		{ "slug": "delivery-and-contact", "title": "Delivery and contact", "pattern": "delivery-and-contact", "front": false }
+	],
+	"menu": [ "home", "the-farm", "boxes-and-shop", "gallery", "delivery-and-contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

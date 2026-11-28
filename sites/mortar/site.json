@@ -1,0 +1,18 @@
+{
+	"slug": "mortar",
+	"name": "Ridgeway Homes",
+	"sector": "House builder",
+	"description": "A family house builder with one development on sale: a plot availability table under the hero, house types with room sizes, a specification sheet, travel times, ways to buy and a six step journey from first visit to keys.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "buying", "title": "Buying", "pattern": "buying", "front": false },
+		{ "slug": "the-homes", "title": "The homes", "pattern": "the-homes", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "buying", "the-homes", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Same day emergency appointment, placeholder illustration">
+<title>Same day emergency appointment, placeholder illustration</title>
+<rect width="1200" height="900" fill="#e6efea"/>
+<circle cx="420" cy="440" r="290" fill="#ffffff" stroke="#0f4c5c" stroke-width="22"/><path d="M420 440 V260 M420 440 L560 520" stroke="#0a3641" stroke-width="26" stroke-linecap="round"/><circle cx="420" cy="440" r="22" fill="#e9c46a"/><rect x="408" y="170" width="24" height="46" rx="8" fill="#cfe0d7" transform="rotate(0 420 440)"/><rect x="408" y="170" width="24" height="46" rx="8" fill="#cfe0d7" transform="rotate(90 420 440)"/><rect x="408" y="170" width="24" height="46" rx="8" fill="#cfe0d7" transform="rotate(180 420 440)"/><rect x="408" y="170" width="24" height="46" rx="8" fill="#cfe0d7" transform="rotate(270 420 440)"/>
+<g transform="translate(760 210) scale(4.2)"><path d="M20 20 C20 8 40 8 50 14 C60 8 80 8 80 20 C80 40 72 50 70 75 C69 90 60 92 58 78 C56 64 44 64 42 78 C40 92 31 90 30 75 C28 50 20 40 20 20Z" fill="#ffffff" stroke="#0f4c5c" stroke-width="1"/></g>
+<path d="M1010 190 h60 v60 h60 v60 h-60 v60 h-60 v-60 h-60 v-60 h60Z" fill="#e9c46a" transform="translate(-40 -80) scale(0.9)"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Bare soil and a hand trowel, placeholder illustration">
+<title>Bare soil and a hand trowel, placeholder illustration</title>
+<rect width="1200" height="900" fill="#8a6a4a"/>
+<path d="M0 0 H1200 V220 C980 190 760 240 560 210 C360 180 180 230 0 205 Z" fill="#a98767"/>
+<path d="M0 205 C180 230 360 180 560 210 C760 240 980 190 1200 220 V300 C960 270 760 330 540 300 C340 270 160 320 0 290 Z" fill="#6b4f36"/>
+<g fill="#7a5a3e"><ellipse cx="180" cy="520" rx="150" ry="44"/><ellipse cx="900" cy="700" rx="200" ry="50"/><ellipse cx="260" cy="780" rx="170" ry="40"/></g>
+<g fill="#6b4f36"><ellipse cx="140" cy="500" rx="80" ry="22"/><ellipse cx="860" cy="680" rx="110" ry="26"/><ellipse cx="230" cy="764" rx="90" ry="20"/></g>
+<g fill="#a98767"><circle cx="90" cy="420" r="14"/><circle cx="330" cy="560" r="10"/><circle cx="1010" cy="520" r="16"/><circle cx="720" cy="820" r="12"/><circle cx="1100" cy="640" r="10"/></g>
+<g transform="rotate(-24 600 480)"><path d="M420 400 C520 380 640 400 740 450 C640 520 520 540 420 520 Z" fill="#c4c9c6"/><path d="M420 420 C520 405 620 420 700 452 C620 490 520 500 420 490 Z" fill="#dfe4e1"/><rect x="740" y="438" width="70" height="24" fill="#8f9692"/><rect x="800" y="424" width="250" height="52" rx="22" fill="#c9673b"/><rect x="820" y="438" width="200" height="10" rx="5" fill="#e08b62"/></g>
+</svg>

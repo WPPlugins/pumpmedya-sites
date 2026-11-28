@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="A child at a first dental visit, placeholder illustration">
+<title>A child at a first dental visit, placeholder illustration</title>
+<rect width="1200" height="900" fill="#e6efea"/>
+<circle cx="600" cy="400" r="330" fill="#cfe0d7"/>
+<circle cx="600" cy="330" r="130" fill="#f1cdb3"/><path d="M470 320 C470 190 730 190 730 320 C700 260 500 260 470 320Z" fill="#6b4b36"/><circle cx="555" cy="340" r="14" fill="#1b2b30"/><circle cx="645" cy="340" r="14" fill="#1b2b30"/><path d="M545 390 C575 430 625 430 655 390Z" fill="#ffffff" stroke="#1b2b30" stroke-width="8" stroke-linejoin="round"/>
+<path d="M420 760 C420 560 780 560 780 760Z" fill="#0f4c5c"/>
+<circle cx="960" cy="200" r="70" fill="#e9c46a"/><path d="M960 270 C960 330 930 360 940 420" stroke="#4b5c62" stroke-width="6" fill="none"/>
+<g transform="translate(180 180) scale(1.6)"><path d="M20 20 C20 8 40 8 50 14 C60 8 80 8 80 20 C80 40 72 50 70 75 C69 90 60 92 58 78 C56 64 44 64 42 78 C40 92 31 90 30 75 C28 50 20 40 20 20Z" fill="#ffffff" stroke="#0f4c5c" stroke-width="1.875"/></g>
+</svg>

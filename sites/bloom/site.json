@@ -1,0 +1,18 @@
+{
+	"slug": "bloom",
+	"name": "Riverside Physio",
+	"sector": "Physiotherapy clinic",
+	"description": "A physiotherapy and sports injury clinic: a booking card on the hero, a condition finder, the stages of recovery, open prices, the team, patient reviews and a tour of the clinic.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "treatments", "title": "Treatments", "pattern": "treatments", "front": false },
+		{ "slug": "the-clinic", "title": "The clinic", "pattern": "the-clinic", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "treatments", "the-clinic", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

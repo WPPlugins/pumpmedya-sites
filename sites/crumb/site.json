@@ -1,0 +1,18 @@
+{
+	"slug": "crumb",
+	"name": "Little Oven Bakery",
+	"sector": "Bakery",
+	"description": "A celebration cake maker and patisserie: prices with serving sizes, a build-your-cake guide, collection and delivery fees, an allergen table, a gallery of finished cakes and an order page.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "our-kitchen", "title": "Our kitchen", "pattern": "our-kitchen", "front": false },
+		{ "slug": "cakes-and-prices", "title": "Cakes and prices", "pattern": "cakes-and-prices", "front": false },
+		{ "slug": "gallery", "title": "Gallery", "pattern": "gallery", "front": false },
+		{ "slug": "order-and-find-us", "title": "Order and find us", "pattern": "order-and-find-us", "front": false }
+	],
+	"menu": [ "home", "our-kitchen", "cakes-and-prices", "gallery", "order-and-find-us" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

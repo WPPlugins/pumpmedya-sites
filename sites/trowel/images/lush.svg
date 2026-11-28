@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="A planted garden beside a small pond, placeholder illustration">
+<title>A planted garden beside a small pond, placeholder illustration</title>
+<rect width="1200" height="900" fill="#e9f0ee"/>
+<rect y="0" width="1200" height="260" fill="#dfe9ea"/><circle cx="880" cy="110" r="60" fill="#f6f1e7"/>
+<rect y="240" width="1200" height="120" fill="#234630"/><circle cx="170" cy="250" r="110" fill="#2f5d3a"/><circle cx="520" cy="236" r="100" fill="#3d7347"/><circle cx="880" cy="250" r="115" fill="#2f5d3a"/><circle cx="1120" cy="240" r="90" fill="#3d7347"/>
+<rect y="350" width="1200" height="550" fill="#7bb26b"/>
+<ellipse cx="620" cy="620" rx="330" ry="130" fill="#d9cdb5"/><ellipse cx="620" cy="620" rx="290" ry="106" fill="#8fb7c0"/><ellipse cx="560" cy="600" rx="150" ry="40" fill="#a9ccd3"/>
+<ellipse cx="720" cy="640" rx="46" ry="14" fill="#4f8a52"/><ellipse cx="500" cy="650" rx="38" ry="12" fill="#4f8a52"/><circle cx="724" cy="634" r="9" fill="#f6f1e7"/>
+<g fill="#2f5d3a"><circle cx="130" cy="560" r="86"/><circle cx="260" cy="650" r="70"/><circle cx="1070" cy="580" r="90"/><circle cx="940" cy="700" r="66"/></g>
+<g fill="#4f8a52"><circle cx="110" cy="540" r="52"/><circle cx="250" cy="632" r="40"/><circle cx="1050" cy="560" r="54"/><circle cx="930" cy="684" r="38"/></g>
+<g fill="#c9673b"><circle cx="70" cy="580" r="18"/><circle cx="170" cy="610" r="16"/><circle cx="1120" cy="620" r="18"/><circle cx="1000" cy="600" r="16"/></g>
+<g stroke="#a6c98a" stroke-width="8" stroke-linecap="round" fill="none"><path d="M380 860 C360 780 380 740 420 700"/><path d="M420 860 C410 790 440 750 480 720"/><path d="M460 860 C470 790 500 770 540 760"/><path d="M830 860 C820 790 850 750 890 730"/><path d="M870 860 C880 800 920 770 960 770"/></g>
+<rect y="840" width="1200" height="60" fill="#6fa862"/>
+</svg>

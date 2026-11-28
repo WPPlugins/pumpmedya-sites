@@ -1,0 +1,80 @@
+/*
+ * Little Oven Bakery starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Little Oven Bakery is the imported site and its theme is active (after the
+ * global styles, so it can refine them). Kept out of Global Styles because
+ * WordPress removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:62ch}
+:where(.wp-site-blocks) .wp-element-button{box-shadow:0 6px 0 var(--wp--preset--color--accent);transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+:where(.wp-site-blocks) .wp-element-button:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--wp--preset--color--accent)}
+:where(.wp-site-blocks) .wp-element-button:active{transform:translateY(3px)}
+:where(.wp-site-blocks) .wp-element-button.has-background,:where(.wp-site-blocks) .is-style-outline .wp-element-button{box-shadow:none}
+:where(.wp-site-blocks) .wp-element-button.has-cocoa-background-color:hover{background-color:var(--wp--preset--color--cocoa-deep)}
+:where(.wp-site-blocks) .is-style-outline .wp-element-button:hover{background-color:var(--wp--preset--color--cocoa);color:var(--wp--preset--color--white);transform:none}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--cocoa);text-decoration:underline;text-decoration-color:var(--wp--preset--color--accent);text-decoration-thickness:2px;text-underline-offset:8px}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+
+/* Strip, scalloped dividers, hero picture stack */
+.crumb-strip p::before{content:"";display:inline-block;width:8px;height:8px;margin-right:10px;border-radius:50%;background:var(--wp--preset--color--pink)}
+.crumb-scallop{height:26px;margin:0;background:radial-gradient(circle at 13px 0,var(--wp--preset--color--surface) 12px,transparent 13px) repeat-x;background-size:26px 26px;background-color:var(--wp--preset--color--base)}
+.crumb-scallop.crumb-on-sugar{background-color:var(--wp--preset--color--surface);background-image:radial-gradient(circle at 13px 0,var(--wp--preset--color--base) 12px,transparent 13px)}
+.crumb-scallop>.wp-block-spacer{display:none}
+.crumb-stack{position:relative;margin-bottom:28px}
+.crumb-stack .wp-block-image img{box-shadow:0 18px 40px rgba(74,44,42,.14)}
+.crumb-stack-b,.crumb-stack-c{position:absolute;margin:0}
+.crumb-stack-b{left:-34px;bottom:34px;width:44%}
+.crumb-stack-c{right:-18px;top:-22px;width:34%}
+.crumb-stack-b .wp-block-image img,.crumb-stack-c .wp-block-image img{border:6px solid var(--wp--preset--color--base)}
+.crumb-sticker{position:absolute;right:-10px;bottom:-18px;margin:0;transform:rotate(-7deg);box-shadow:0 10px 24px rgba(74,44,42,.18)}
+.crumb-sticker p{text-align:center}
+.crumb-chip strong,.crumb-size strong{color:var(--wp--preset--color--cocoa)}
+.crumb-size{align-items:center}
+.crumb-num{display:grid;place-items:center;width:44px;height:44px;padding:0;margin-bottom:6px}
+.crumb-num.crumb-initials{width:52px;height:52px}
+.crumb-num p{margin:0;text-align:center}
+
+/* Tables */
+.wp-block-table.crumb-table{margin:0;overflow-x:auto;border:1px solid var(--wp--preset--color--line);border-radius:24px;background:var(--wp--preset--color--white)}
+.wp-block-table.crumb-table table{border-collapse:collapse;width:100%;min-width:620px}
+.wp-block-table.crumb-table table th,.wp-block-table.crumb-table table td{border:0;border-bottom:1px solid var(--wp--preset--color--line);padding:14px 16px;text-align:left;color:var(--wp--preset--color--muted)}
+.wp-block-table.crumb-table table thead{border-bottom:0}
+.wp-block-table.crumb-table table thead th{background:var(--wp--preset--color--surface);font-family:var(--wp--preset--font-family--display);font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--wp--preset--color--cocoa)}
+.wp-block-table.crumb-table table tbody tr:last-child td{border-bottom:0}
+.wp-block-table.crumb-table table tbody td:first-child{font-weight:700;color:var(--wp--preset--color--cocoa)}
+
+/* Questions */
+.wp-block-details.crumb-faq{margin:0;padding:20px 22px;border:1px solid var(--wp--preset--color--line);border-radius:14px;background:var(--wp--preset--color--white)}
+.wp-block-details.crumb-faq summary{cursor:pointer;font-family:var(--wp--preset--font-family--display);font-size:19px;font-weight:600;line-height:1.2;color:var(--wp--preset--color--cocoa)}
+.wp-block-details.crumb-faq[open] summary{margin-bottom:8px}
+.wp-block-details.crumb-faq p{margin:0;font-size:15px;color:var(--wp--preset--color--muted)}
+
+/* Mobile order bar */
+body .crumb-callbar.crumb-callbar{display:none}
+.crumb-callbar p:first-child a,.crumb-callbar p:first-child a:hover,.crumb-callbar p:first-child a:focus{color:var(--wp--preset--color--cocoa)}
+.crumb-callbar p:last-child a,.crumb-callbar p:last-child a:hover,.crumb-callbar p:last-child a:focus{color:var(--wp--preset--color--white)}
+
+@media (max-width:920px){
+.crumb-stack-b{left:0;bottom:-20px;width:34%}
+.crumb-stack-c{right:8px;top:-14px;width:26%}
+.crumb-sticker{right:12px;bottom:-28px}
+}
+@media (max-width:760px){
+body .crumb-header-order.crumb-header-order{display:none}
+body .crumb-callbar.crumb-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45;box-shadow:0 -6px 20px rgba(74,44,42,.12)}
+.crumb-callbar p{margin:0;padding:0}
+.crumb-callbar a{display:block;padding:18px 10px;text-decoration:none}
+body:has(.crumb-callbar){padding-bottom:64px}
+.wp-block-table.crumb-table table th,.wp-block-table.crumb-table table td{padding:12px 12px}
+}
+@media (prefers-reduced-motion:reduce){
+:where(.wp-site-blocks) .wp-element-button{transition:none}
+:where(.wp-site-blocks) .wp-element-button:hover{transform:none}
+}

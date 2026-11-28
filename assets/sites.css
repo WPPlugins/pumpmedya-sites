@@ -1,0 +1,29 @@
+/*
+ * Pumpmedya Sites: rules shared by every starter site, loaded while a starter
+ * site is active (front end and editor canvas).
+ *
+ * Card grids (pp-grid pp-cols-N, written by pumppress_sites_grid()) never leave
+ * an empty cell: N columns on wide screens, two on tablets with a lone last
+ * card spanning the row, one on phones. The core grid layout on its own would
+ * wrap 4 cards as 3 + 1 at in-between widths.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+@media (min-width: 1280px) {
+	.pp-grid.pp-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.pp-grid.pp-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+	.pp-grid.pp-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+	.pp-grid.pp-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+	.pp-grid.pp-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+
+@media (min-width: 600px) and (max-width: 1279.98px) {
+	.pp-grid:not(.pp-cols-1) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.pp-grid:not(.pp-cols-1) > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+@media (max-width: 599.98px) {
+	.pp-grid { grid-template-columns: minmax(0, 1fr); }
+}

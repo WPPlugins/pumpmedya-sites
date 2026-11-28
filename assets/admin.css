@@ -1,0 +1,160 @@
+/*
+ * Pumpmedya Sites admin screen.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+.pumpmedya-sites__intro {
+	max-width: 46rem;
+	font-size: 14px;
+}
+
+.pumpmedya-sites__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+	gap: 24px;
+	margin: 24px 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.pumpmedya-sites__card {
+	display: flex;
+	flex-direction: column;
+	margin: 0;
+	overflow: hidden;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+}
+
+.pumpmedya-sites__card.is-active {
+	border-color: var(--wp-admin-theme-color, #2271b1);
+	box-shadow: 0 0 0 1px var(--wp-admin-theme-color, #2271b1);
+}
+
+.pumpmedya-sites__preview {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	aspect-ratio: 4 / 3;
+	background: #f0f0f1;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.pumpmedya-sites__preview img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: top center;
+}
+
+.pumpmedya-sites__monogram {
+	font-size: 64px;
+	font-weight: 600;
+	line-height: 1;
+	color: #8c8f94;
+}
+
+.pumpmedya-sites__body {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 8px;
+	padding: 16px 20px 20px;
+}
+
+.pumpmedya-sites__body p,
+.pumpmedya-sites__body h2 {
+	margin: 0;
+}
+
+.pumpmedya-sites__sector {
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: #646970;
+}
+
+.pumpmedya-sites__name {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	font-size: 18px;
+	line-height: 1.3;
+}
+
+.pumpmedya-sites__badge {
+	padding: 2px 8px;
+	font-size: 11px;
+	font-weight: 500;
+	color: #fff;
+	background: var(--wp-admin-theme-color, #2271b1);
+	border-radius: 999px;
+}
+
+.pumpmedya-sites__description {
+	color: #3c434a;
+}
+
+.pumpmedya-sites__meta {
+	color: #646970;
+}
+
+.pumpmedya-sites__body form {
+	margin-top: auto;
+	padding-top: 8px;
+}
+
+.pumpmedya-sites__list {
+	margin: 0 0 8px 18px;
+	list-style: disc;
+}
+
+.pumpmedya-sites__body > .button[disabled] {
+	align-self: flex-start;
+	margin-top: auto;
+}
+
+/* Confirmation step. */
+.pumpmedya-sites__changes {
+	max-width: 760px;
+	margin: 16px 0 24px;
+	padding: 16px 20px 16px 36px;
+	list-style: disc;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+.pumpmedya-sites__changes li {
+	margin-bottom: 6px;
+}
+
+.pumpmedya-sites__plan {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+	gap: 16px 32px;
+	max-width: 760px;
+}
+
+.pumpmedya-sites__plan-group h2 {
+	margin: 0 0 8px;
+	font-size: 14px;
+}
+
+.pumpmedya-sites__confirm {
+	max-width: 760px;
+	margin-top: 16px;
+}
+
+.pumpmedya-sites__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+}

@@ -1,0 +1,18 @@
+{
+	"slug": "counter",
+	"name": "Marmara Bakery",
+	"sector": "Bakery and cafe",
+	"description": "A Turkish bakery and kitchen: a board of today's specials, a menu with prices and pictures, a gallery from the ovens, opening hours and a WhatsApp pre-order button.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "our-story", "title": "Our story", "pattern": "our-story", "front": false },
+		{ "slug": "menu", "title": "Menu", "pattern": "menu", "front": false },
+		{ "slug": "gallery", "title": "Gallery", "pattern": "gallery", "front": false },
+		{ "slug": "find-us", "title": "Find us", "pattern": "find-us", "front": false }
+	],
+	"menu": [ "home", "our-story", "menu", "gallery", "find-us" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

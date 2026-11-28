@@ -1,0 +1,85 @@
+/*
+ * Ember starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Ember is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:62ch}
+header.wp-block-template-part{position:sticky;top:0;z-index:40}
+.admin-bar header.wp-block-template-part{top:32px}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--base);border-bottom:2px solid var(--wp--preset--color--accent);padding-bottom:6px}
+.wp-block-navigation .wp-block-navigation-item__content{padding:6px 0;border-bottom:2px solid transparent}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+:where(.wp-site-blocks) .wp-block-button.is-style-outline>.wp-element-button:hover{background:var(--wp--preset--color--contrast);color:var(--wp--preset--color--base);border-color:var(--wp--preset--color--contrast)}
+:where(.wp-site-blocks) .wp-block-button.is-style-outline>.wp-element-button.has-base-color:hover{background:var(--wp--preset--color--base);color:var(--wp--preset--color--char);border-color:var(--wp--preset--color--base)}
+
+/* Hero: centred copy over the dark cover. */
+.ember-hero{min-height:min(88vh,840px)!important}
+.ember-hero .wp-block-cover__inner-container{text-align:center}
+.ember-hero h1{max-width:15ch;margin-left:auto;margin-right:auto}
+.ember-hero p.has-lead-font-size{max-width:56ch;margin:22px auto 0}
+.ember-hero .wp-block-buttons{justify-content:center}
+.ember-hero .wp-block-button__link,.ember-band .wp-block-button__link{padding:17px 28px;font-size:16px}
+.ember-page h1{max-width:18ch}
+.ember-band h2{max-width:20ch}
+
+/* The chalkboard hangs over the seam between the hero and the room below. */
+.ember-boardwrap{position:relative;z-index:3;margin-top:-108px!important}
+.ember-day{border-top:1px solid var(--wp--preset--color--char-line);padding:16px 0}
+.ember-day:first-of-type{margin-top:6px}
+.ember-day summary{cursor:pointer;font-family:var(--wp--preset--font-family--display);font-weight:600;font-size:21px;line-height:1.3;color:var(--wp--preset--color--base)}
+.ember-day summary::marker{color:var(--wp--preset--color--accent)}
+.ember-day[open] summary{margin-bottom:16px}
+.ember-day>:not(summary){margin-top:0}
+
+/* Leader-dot price rows, the way a pub prints them. */
+.ember-row{display:grid;grid-template-columns:minmax(0,auto) 1fr auto;column-gap:10px;align-items:baseline}
+.ember-row::before{content:"";grid-column:2;grid-row:1;align-self:end;min-width:24px;margin-bottom:6px;border-bottom:1px dotted currentColor;opacity:0.4}
+.ember-row p{margin:0}
+.ember-row>*{margin:0}
+.ember-row>:nth-child(1){grid-column:1;grid-row:1}
+.ember-row>:nth-child(2){grid-column:3;grid-row:1;white-space:nowrap}
+.ember-row:hover::before{opacity:0.9}
+.ember-sitting{transition:transform 0.15s ease}
+.ember-sitting:hover{transform:translateX(2px)}
+.ember-event{transition:transform 0.18s ease,box-shadow 0.18s ease}
+.ember-event:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,0.35)}
+.ember-room,.ember-tile{overflow:hidden}
+.ember-tile>p{margin:0;padding:12px 16px 14px}
+.ember-menu-group>:first-child>p{margin:0}
+.wp-block-details summary{list-style-position:outside}
+
+body .ember-callbar.ember-callbar{display:none}
+.ember-callbar p:first-child a,.ember-callbar p:first-child a:hover,.ember-callbar p:first-child a:focus{color:var(--wp--preset--color--base)}
+.ember-callbar p:last-child a,.ember-callbar p:last-child a:hover,.ember-callbar p:last-child a:focus{color:var(--wp--preset--color--contrast)}
+
+@media (prefers-reduced-motion:reduce){
+.ember-sitting,.ember-event{transition:none}
+.ember-sitting:hover,.ember-event:hover{transform:none}
+}
+@media (max-width:781px){
+.admin-bar header.wp-block-template-part{top:46px}
+}
+@media (max-width:760px){
+.ember-boardwrap{margin-top:-86px!important}
+body .ember-header-book.ember-header-book{display:none}
+body .ember-callbar.ember-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45}
+.ember-callbar p{margin:0;padding:0}
+.ember-callbar a{display:block;padding:20px 10px;text-decoration:none}
+body:has(.ember-callbar){padding-bottom:62px}
+.ember-board-body{padding:18px 18px 22px!important}
+}
+@media (max-width:520px){
+.ember-row{grid-template-columns:minmax(0,1fr) auto}
+.ember-row::before{display:none}
+.ember-row>:nth-child(2){grid-column:2}
+}
+.has-char-deep-background-color a:hover,.has-char-deep-background-color a:focus{color:var(--wp--preset--color--accent)}

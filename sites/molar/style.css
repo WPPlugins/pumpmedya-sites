@@ -1,0 +1,98 @@
+/*
+ * Brightside Dental starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Brightside Dental is the imported site and its theme is active (after the
+ * global styles, so it can refine them). Kept out of Global Styles because
+ * WordPress removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1;border-width:0 0 1px 0}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:53ch}
+.molar-head{max-width:720px}
+.molar-head p.has-lead-font-size{margin-top:14px}
+.molar-hero h1{max-width:16ch;margin-left:auto;margin-right:auto}
+.molar-hero p.has-lead-font-size{margin-left:auto;margin-right:auto}
+.molar-page h1{max-width:18ch}
+.molar-band h2{max-width:18ch}
+.molar-band-copy p{margin:0}
+.wp-block-button.is-style-outline .wp-block-button__link:hover,.wp-block-button.is-style-outline .wp-block-button__link:focus{border-color:var(--wp--preset--color--accent);background-color:transparent;color:var(--wp--preset--color--accent)}
+.wp-block-button__link.has-contrast-background-color:hover,.wp-block-button__link.has-contrast-background-color:focus{background-color:var(--wp--preset--color--accent);color:var(--wp--preset--color--base)}
+.molar-band .wp-block-button__link.has-contrast-background-color:hover,.molar-band .wp-block-button__link.has-contrast-background-color:focus{background-color:var(--wp--preset--color--base);color:var(--wp--preset--color--contrast)}
+.molar-offer .wp-block-button__link:hover,.molar-offer .wp-block-button__link:focus{background-color:var(--wp--preset--color--base);color:var(--wp--preset--color--contrast)}
+.molar-ghost .wp-block-button__link,.molar-ghost .wp-block-button__link.wp-element-button{background-color:#ffffff1f;border-color:#ffffff66;color:var(--wp--preset--color--base)}
+.molar-ghost .wp-block-button__link:hover,.molar-ghost .wp-block-button__link:focus{background-color:var(--wp--preset--color--base);border-color:var(--wp--preset--color--base);color:var(--wp--preset--color--contrast)}
+.wp-block-navigation .wp-block-navigation-item__content{padding:4px 0;border-bottom:2px solid transparent}
+.wp-block-navigation .wp-block-navigation-item__content:hover,.wp-block-navigation .current-menu-item>a{border-bottom-color:var(--wp--preset--color--accent);color:var(--wp--preset--color--contrast)}
+.wp-block-navigation .current-menu-item>a{text-decoration:none}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible,:where(.wp-site-blocks) summary:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px;border-radius:6px}
+header.wp-block-template-part{position:sticky;top:0;z-index:40}
+header.wp-block-template-part>.wp-block-group{background-color:rgba(255,255,255,0.94);backdrop-filter:blur(8px)}
+body.admin-bar header.wp-block-template-part{top:32px}
+.molar-header-tel{margin:0}
+.molar-header-tel a,.molar-header-tel a:hover,.molar-header-tel a:focus{color:var(--wp--preset--color--contrast)}
+.molar-strip{align-items:end}
+.molar-strip>.wp-block-image{margin:0}
+.molar-strip>.wp-block-image img{width:100%}
+.molar-bookbar .wp-block-columns{margin:0}
+.molar-bookbar .wp-block-buttons .wp-block-button,.molar-bookbar .wp-block-buttons .wp-block-button__link{width:100%;text-align:center}
+.molar-offer>.wp-block-group:first-child{width:fit-content}
+.molar-offer-price{margin:0}
+.molar-offer-price s{margin-left:12px;font-size:22px;font-weight:600;letter-spacing:0;color:#8d99a4}
+.molar-n{flex:none;width:34px;height:34px}
+.molar-n p{margin:0}
+.molar-tile{transition:border-color 0.2s ease,transform 0.2s ease}
+.molar-tile:hover{border-color:var(--wp--preset--color--accent);transform:translateY(-3px)}
+.molar-row{transition:border-color 0.2s ease,box-shadow 0.2s ease;scroll-margin-top:100px}
+.molar-row:hover{border-color:var(--wp--preset--color--accent);box-shadow:0 12px 30px #0e9f8a1a}
+.molar-row .wp-block-columns{margin:0}
+.molar-row .wp-block-image{margin:0}
+.molar-ticks{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.molar-ticks li{position:relative;padding-left:24px}
+.molar-ticks li::before{content:"";position:absolute;left:0;top:0.45em;width:12px;height:7px;border-left:2px solid var(--wp--preset--color--accent);border-bottom:2px solid var(--wp--preset--color--accent);transform:rotate(-45deg)}
+.molar-plan .wp-block-buttons,.molar-plan .wp-block-button,.molar-plan .wp-block-button__link{width:100%;text-align:center}
+.molar-shot{position:relative;margin:0}
+.molar-shot figcaption{position:absolute;left:12px;bottom:12px;margin:0;width:auto;max-width:calc(100% - 24px);padding:7px 15px;border-radius:999px;background:rgba(255,255,255,0.94);color:var(--wp--preset--color--contrast);font-size:13px;font-weight:600;line-height:1.35;text-align:left}
+.molar-avatar{flex:none;margin:0}
+.molar-detail a{text-decoration:underline}
+.molar-faqs .wp-block-details{margin:0;border-bottom:1px solid var(--wp--preset--color--line)}
+.molar-faqs .wp-block-details summary{position:relative;padding:20px 40px 20px 0;cursor:pointer;font-size:18px;font-weight:700;list-style:none}
+.molar-faqs .wp-block-details summary::-webkit-details-marker{display:none}
+.molar-faqs .wp-block-details summary::after{content:"";position:absolute;right:8px;top:27px;width:10px;height:10px;border-right:2px solid var(--wp--preset--color--accent);border-bottom:2px solid var(--wp--preset--color--accent);transform:rotate(45deg);transition:transform 0.2s ease}
+.molar-faqs .wp-block-details[open] summary::after{transform:rotate(-135deg)}
+.molar-faqs .wp-block-details>p{margin:0;padding:0 60px 22px 0}
+.molar-footer a{color:inherit}
+.molar-footer a:hover,.molar-footer a:focus{color:var(--wp--preset--color--base);text-decoration:none}
+body .molar-callbar.molar-callbar{display:none}
+.molar-callbar p:first-child a,.molar-callbar p:first-child a:hover,.molar-callbar p:first-child a:focus,.molar-callbar p:last-child a,.molar-callbar p:last-child a:hover,.molar-callbar p:last-child a:focus{color:var(--wp--preset--color--base)}
+
+@media (max-width:1000px){
+.molar-header-tel{display:none}
+}
+@media (max-width:781px){
+.molar-row .wp-block-columns{flex-wrap:wrap;gap:12px 20px}
+.molar-row .wp-block-columns>.wp-block-column:nth-child(1){flex-basis:110px !important;flex-grow:0}
+.molar-row .wp-block-columns>.wp-block-column:nth-child(2){flex-basis:calc(100% - 130px) !important;flex-grow:1}
+.molar-row .wp-block-columns>.wp-block-column:nth-child(3){flex-basis:100% !important;border-top:1px solid var(--wp--preset--color--line);padding-top:12px}
+.molar-row .has-text-align-right{text-align:left}
+.molar-row .wp-block-buttons{justify-content:flex-start}
+}
+@media (max-width:760px){
+body .molar-header-book.molar-header-book{display:none}
+body .molar-callbar.molar-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45}
+.molar-callbar p{margin:0;padding:0}
+.molar-callbar a{display:block;padding:17px 10px;text-decoration:none}
+body:has(.molar-callbar){padding-bottom:58px}
+.molar-strip{grid-template-columns:1fr 1fr}
+.molar-strip>:nth-child(3){display:none}
+.molar-faqs .wp-block-details>p{padding-right:0}
+}
+@media (prefers-reduced-motion:reduce){
+.molar-tile,.molar-row,.molar-faqs .wp-block-details summary::after{transition:none}
+.molar-tile:hover{transform:none}
+}

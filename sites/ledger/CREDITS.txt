@@ -1,0 +1,17 @@
+Arden & Rowe starter site: credits and licences
+
+Business
+Arden & Rowe, its partners, staff, fees, client quotes, notes and address are
+fictional and made up for this demo.
+
+Images (images/*.svg) and screenshot.webp
+Drawn for Pumpmedya Sites by Pumpmedya as placeholder illustrations.
+Copyright 2026 Pumpmedya. Licensed under the GNU GPL v2 or later, like the
+rest of the plugin. Replace them with your own photographs.
+
+Fonts (shared font library, sites/_fonts/newsreader, sites/_fonts/ibm-plex-sans
+and sites/_fonts/ibm-plex-mono)
+Newsreader, Copyright 2020 The Newsreader Project Authors, SIL Open Font
+License 1.1.
+IBM Plex Sans and IBM Plex Mono, Copyright 2019 IBM Corp., SIL Open Font
+License 1.1. Full licence text in each font folder's OFL.txt.

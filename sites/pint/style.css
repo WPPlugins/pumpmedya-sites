@@ -1,0 +1,145 @@
+/*
+ * Pint starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while Pint
+ * is the imported site and its theme is active (after the global styles, so
+ * it can refine them). Kept out of Global Styles because WordPress removes
+ * custom CSS from Global Styles saved by users without the unfiltered_html or
+ * edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1;border-width:0 0 1px 0}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:62ch}
+.wp-block-column>.wp-block-image{margin:0}
+.wp-block-column>.wp-block-image img{width:100%;border:3px solid var(--wp--preset--color--contrast)}
+
+/* Buttons: square, thick edged, no gradients. */
+.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-text-color):hover,.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-text-color):focus{background:var(--wp--preset--color--contrast);color:var(--wp--preset--color--base)}
+.pint-pack-best .wp-block-button.is-style-outline>.wp-block-button__link:hover{background:var(--wp--preset--color--accent);color:var(--wp--preset--color--contrast)!important}
+.pint-lg .wp-block-button__link{padding:18px 28px;font-size:16px}
+.pint-wide .wp-block-button,.pint-wide .wp-block-button__link{width:100%;box-sizing:border-box;text-align:center}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+
+/* Header */
+.wp-block-navigation .wp-block-navigation-item__content{padding:8px 0;border-bottom:3px solid transparent}
+.wp-block-navigation .wp-block-navigation-item__content:hover,.wp-block-navigation .current-menu-item>.wp-block-navigation-item__content{color:var(--wp--preset--color--base);border-bottom-color:var(--wp--preset--color--accent)}
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content{border-bottom:0}
+
+/* Hero: a label pasted on a black wall, the taps beside it. */
+.pint-hero{background-image:radial-gradient(circle at 78% 30%,rgba(212,160,23,0.22),transparent 55%)}
+.pint-label{position:relative;box-shadow:14px 14px 0 rgba(0,0,0,0.55)}
+.pint-label::after{content:"";position:absolute;inset:8px;border:2px solid var(--wp--preset--color--contrast);pointer-events:none}
+.pint-label>p{max-width:46ch}
+.pint-label h1 mark{display:inline}
+.pint-photo{position:relative;max-width:420px;margin-left:auto;margin-right:auto;box-shadow:14px 14px 0 rgba(0,0,0,0.55);transform:rotate(2deg)}
+.pint-photo .wp-block-image{margin:0}
+.pint-photo .wp-block-image img{width:100%}
+.pint-photo>p{position:absolute;left:0;right:0;bottom:0;margin:0;padding:12px 14px;background:linear-gradient(transparent,rgba(0,0,0,0.75))}
+
+/* Gold strip between blocks */
+.pint-strip>p{margin:0;display:flex;align-items:center;gap:22px}
+.pint-strip>p:not(:last-child)::after{content:"\25C6";font-size:10px}
+
+/* Section head */
+.pint-head h2{max-width:18ch}
+.pint-head p{margin:0}
+
+/* The beer cards: the pour with its label strip, text beside it. */
+.pint-beer>.pint-text{flex:1 1 0;min-width:0}
+.pint-beer:hover{box-shadow:8px 8px 0 var(--wp--preset--color--accent)}
+.pint-can{flex:0 0 120px;width:120px;transition:transform 0.25s ease}
+.pint-can-sm{flex-basis:96px;width:96px}
+.pint-can .wp-block-image{margin:0}
+.pint-can .wp-block-image img{width:100%}
+.pint-can p{margin:0}
+.pint-beer:hover .pint-can{transform:translateY(-7px) rotate(-3deg)}
+
+/* Packs */
+.pint-pack{position:relative}
+.pint-pack>p{flex:1 1 auto}
+.pint-pack .pint-flag{position:absolute;top:-3px;right:-3px;margin:0}
+.pint-pack .pint-flag p{margin:0}
+
+/* Mixed case card */
+.pint-builder{box-shadow:12px 12px 0 var(--wp--preset--color--accent)}
+.pint-swatch{flex:0 0 16px;width:16px;min-height:34px}
+
+/* Lists with a gold square */
+.wp-block-list.pint-perks,.wp-block-list.pint-ticks{list-style:none;margin-left:0;padding-left:0;display:grid;gap:12px}
+.wp-block-list.pint-perks{margin-top:22px}
+.pint-perks li,.pint-ticks li{position:relative;padding-left:30px}
+.pint-perks li::before{content:"";position:absolute;left:0;top:0.35em;width:18px;height:18px;box-sizing:border-box;background:var(--wp--preset--color--accent);border:3px solid currentColor}
+.wp-block-list.pint-ticks{gap:8px}
+.pint-ticks li{padding-left:22px}
+.pint-ticks li::before{content:"";position:absolute;left:0;top:0.5em;width:10px;height:10px;box-sizing:border-box;background:var(--wp--preset--color--accent);border:2px solid var(--wp--preset--color--contrast)}
+
+/* Taproom hours and events */
+.pint-hours p,.pint-find p{margin:0}
+.pint-hours a{text-decoration:underline}
+.pint-event{display:grid;grid-template-columns:130px minmax(0,1fr) auto;gap:20px;align-items:baseline}
+.pint-event>*{margin:0}
+.pint-event p{margin:0}
+.pint-event .pint-cost{justify-self:end}
+
+/* Spec table */
+.wp-block-table.pint-spec{margin:0}
+.wp-block-table.pint-spec table{width:100%;border-collapse:collapse;font-size:15px}
+.wp-block-table.pint-spec th,.wp-block-table.pint-spec td{border:0;border-bottom:1px solid var(--wp--preset--color--line);padding:14px 12px;text-align:left;font-weight:400}
+.wp-block-table.pint-spec thead{border-bottom:0}
+.wp-block-table.pint-spec thead th{border-bottom:3px solid var(--wp--preset--color--contrast);font-size:11px;font-weight:400;letter-spacing:0.14em;text-transform:uppercase;color:var(--wp--preset--color--subtle)}
+.wp-block-table.pint-spec tbody th{font-weight:700;white-space:nowrap}
+.wp-block-table.pint-spec figcaption{margin:14px 0 0;font-size:13px;text-align:left;color:var(--wp--preset--color--subtle)}
+
+/* Contact */
+.pint-contact a{text-decoration:underline}
+.pint-contact p{margin:0}
+.pint-map{min-height:260px;text-align:center}
+
+/* Gallery cards */
+.pint-gal{overflow:hidden}
+.pint-gal .wp-block-image{margin:0}
+.pint-gal .wp-block-image img{width:100%;transition:transform 0.4s ease}
+.pint-gal:hover .wp-block-image img{transform:scale(1.05)}
+.pint-gal p{margin:0}
+
+/* FAQ */
+.wp-block-details.pint-faq{border-bottom:1px solid var(--wp--preset--color--line);margin:0}
+.wp-block-details.pint-faq summary{font-family:var(--wp--preset--font-family--display);font-size:21px;text-transform:uppercase;line-height:1.2;padding:20px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.wp-block-details.pint-faq summary::-webkit-details-marker{display:none}
+.wp-block-details.pint-faq summary::after{content:"+";font-family:var(--wp--preset--font-family--body);font-size:26px;line-height:1;color:var(--wp--preset--color--accent-deep)}
+.wp-block-details.pint-faq[open] summary::after{content:"\2212"}
+.wp-block-details.pint-faq>p{max-width:76ch;margin:0;padding:0 0 20px}
+
+/* Band */
+.pint-band h2{max-width:20ch}
+.pint-band .wp-block-buttons{margin-top:0}
+
+/* Footer */
+footer .wp-block-group a:hover{color:var(--wp--preset--color--accent)}
+
+@media (max-width:760px){
+body .pint-header-buy.pint-header-buy{display:none}
+}
+
+@media (max-width:620px){
+.pint-event{grid-template-columns:1fr;gap:6px}
+.pint-event .pint-cost{justify-self:start}
+}
+
+@media (max-width:430px){
+.pint-strip>p{justify-content:center;text-align:center}
+.pint-strip>p::after{display:none}
+.pint-beer{flex-wrap:wrap}
+.pint-can{flex-basis:88px;width:88px}
+.pint-label{box-shadow:8px 8px 0 rgba(0,0,0,0.55)}
+.pint-builder{box-shadow:8px 8px 0 var(--wp--preset--color--accent)}
+}
+
+@media (prefers-reduced-motion:reduce){
+.pint-can,.pint-gal .wp-block-image img{transition:none}
+.pint-beer:hover .pint-can{transform:none}
+}

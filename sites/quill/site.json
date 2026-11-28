@@ -1,0 +1,18 @@
+{
+	"slug": "quill",
+	"name": "Quill",
+	"sector": "Law firm",
+	"description": "A high street solicitors firm with fixed fees in writing: six services each answering one question, a worked conveyancing quote, what happens next step by step, anonymised case notes and the people behind the files.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "services", "title": "Services", "pattern": "services", "front": false },
+		{ "slug": "case-notes", "title": "Case notes", "pattern": "case-notes", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "services", "case-notes", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

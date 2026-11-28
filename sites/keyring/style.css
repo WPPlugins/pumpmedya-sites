@@ -1,0 +1,75 @@
+/*
+ * Hartley & Bell starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Hartley & Bell is the imported site and its theme is active (after the
+ * global styles, so it can refine them). Kept out of Global Styles because
+ * WordPress removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1;border-width:0 0 1px 0}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:58ch}
+.wp-block-button.is-style-outline .wp-block-button__link:hover,.wp-block-button.is-style-outline .wp-block-button__link:focus{border-color:var(--wp--preset--color--contrast);background-color:var(--wp--preset--color--contrast);color:var(--wp--preset--color--white)}
+.wp-block-button__link.has-plum-background-color:hover,.wp-block-button__link.has-plum-background-color:focus{background-color:var(--wp--preset--color--plum-deep);color:var(--wp--preset--color--white)}
+.wp-block-button__link.has-white-background-color:hover,.wp-block-button__link.has-white-background-color:focus{background-color:var(--wp--preset--color--lilac);color:var(--wp--preset--color--plum)}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--plum);box-shadow:0 2px 0 var(--wp--preset--color--accent)}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+header.wp-block-template-part{position:sticky;top:0;z-index:40}
+body.admin-bar header.wp-block-template-part{top:32px}
+.keyring-hero{position:relative;overflow:hidden}
+.keyring-hero>.keyring-hero-img{position:absolute;inset:0;margin:0 !important;max-width:none !important;width:auto}
+.keyring-hero>.keyring-hero-img img{width:100%;height:100%;object-fit:cover;opacity:0.42}
+.keyring-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,19,48,0.2),rgba(42,19,48,0.85))}
+.keyring-hero>*:not(.keyring-hero-img){position:relative;z-index:1}
+.keyring-search{box-shadow:0 24px 60px -24px rgba(0,0,0,0.5)}
+.keyring-search .wp-block-buttons{gap:12px}
+.keyring-sold-item{padding:16px 28px;border-right:1px solid var(--wp--preset--color--line)}
+.keyring-sold-item:last-child{border-right:0}
+.keyring-card{overflow:hidden;transition:transform 0.2s ease,box-shadow 0.2s ease}
+.keyring-card:hover{transform:translateY(-3px);box-shadow:0 20px 40px -24px rgba(61,31,66,0.5)}
+.keyring-card .wp-block-image{margin:0}
+.keyring-card .wp-block-image img{border-radius:0}
+.keyring-media{position:relative;overflow:hidden;margin:0}
+.keyring-media .keyring-ribbon{position:absolute;top:18px;left:-40px;margin:0;width:170px;padding:7px 0;transform:rotate(-35deg);text-align:center;font-family:var(--wp--preset--font-family--display);font-size:12px;font-weight:700;letter-spacing:0.12em;line-height:1.4;text-transform:uppercase;color:var(--wp--preset--color--white);box-shadow:0 4px 10px rgba(0,0,0,0.2)}
+.keyring-media .keyring-ribbon.is-new{background:var(--wp--preset--color--sage)}
+.keyring-media .keyring-ribbon.is-done{background:var(--wp--preset--color--plum)}
+.keyring-media .keyring-mode{position:absolute;right:12px;bottom:12px;margin:0;padding:6px 10px;border-radius:6px;background:rgba(255,255,255,0.92);font-family:var(--wp--preset--font-family--display);font-size:12px;font-weight:600;letter-spacing:0.1em;line-height:1.4;text-transform:uppercase;color:var(--wp--preset--color--plum)}
+.keyring-specs{list-style:none;margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--wp--preset--color--line);display:flex;flex-wrap:wrap;gap:16px;font-size:14px;font-weight:600}
+.keyring-specs li{display:inline-flex;align-items:center;gap:6px}
+.keyring-specs li::before{content:"";width:18px;height:18px;flex:none;background-color:var(--wp--preset--color--accent);-webkit-mask:var(--keyring-icon) center/contain no-repeat;mask:var(--keyring-icon) center/contain no-repeat}
+.keyring-specs li:nth-child(1){--keyring-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 18v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7M3 15h18M5 9V6a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M3 18v1M21 18v1'/%3E%3C/svg%3E")}
+.keyring-specs li:nth-child(2){--keyring-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-2ZM6 12V6a2 2 0 0 1 4 0M7 19v2M17 19v2'/%3E%3C/svg%3E")}
+.keyring-specs li:nth-child(3){--keyring-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 4h16v16H4zM4 9h5V4M15 20v-5h5'/%3E%3C/svg%3E")}
+.keyring-bullets{margin:0;padding-left:18px;display:grid;gap:4px;font-size:15px}
+.keyring-val{box-shadow:0 30px 70px -30px rgba(42,19,48,0.7)}
+.keyring-tile{display:grid;place-items:center;width:fit-content;min-width:44px;height:44px;margin:0;padding:0 10px;border-radius:10px;background:var(--wp--preset--color--accent-soft)}
+.keyring-review{border-left-width:4px !important;border-left-color:var(--wp--preset--color--accent) !important}
+.keyring-review::before{content:"\201C";display:block;font-family:var(--wp--preset--font-family--display);font-size:48px;line-height:0.6;color:var(--wp--preset--color--accent);margin-bottom:12px}
+.wp-block-table.keyring-fees{margin:0;border:1px solid var(--wp--preset--color--line);border-radius:14px;background:var(--wp--preset--color--white);overflow-x:auto}
+.wp-block-table.keyring-fees table{width:100%;border-collapse:collapse}
+.wp-block-table.keyring-fees th{border:0;padding:14px 20px;background:var(--wp--preset--color--surface);font-family:var(--wp--preset--font-family--display);font-size:12px;font-weight:600;letter-spacing:0.12em;text-align:left;text-transform:uppercase;color:var(--wp--preset--color--subtle)}
+.wp-block-table.keyring-fees td{border:0;border-top:1px solid var(--wp--preset--color--line);padding:16px 20px;vertical-align:top;font-size:15px;color:var(--wp--preset--color--muted)}
+.wp-block-table.keyring-fees td:first-child{font-weight:600;white-space:nowrap;color:var(--wp--preset--color--contrast)}
+.wp-block-table.keyring-fees td:nth-child(2){font-family:var(--wp--preset--font-family--display);font-weight:700;white-space:nowrap;color:var(--wp--preset--color--plum)}
+.wp-block-table.keyring-hours{margin:0}
+.wp-block-table.keyring-hours table{border-collapse:collapse;width:100%}
+.wp-block-table.keyring-hours td{border:0;border-bottom:1px dashed var(--wp--preset--color--line);padding:9px 0;font-size:15px}
+.wp-block-table.keyring-hours td:last-child{font-weight:600;text-align:right}
+.keyring-details a{text-decoration:underline}
+.keyring-map{min-height:260px;border-style:dashed !important}
+.wp-block-group.keyring-legal{border-top:1px solid rgba(255,255,255,0.15)}
+.has-plum-deep-background-color a:hover{color:var(--wp--preset--color--white)}
+@media (max-width:1000px){
+.keyring-sold-item{border-right:0}
+}
+@media (max-width:600px){
+body .keyring-header-book.keyring-header-book{display:none}
+.keyring-search .wp-block-button,.keyring-search .wp-block-button__link{width:100%;text-align:center}
+.wp-block-table.keyring-fees td:first-child,.wp-block-table.keyring-fees td:nth-child(2){white-space:normal}
+}
+.keyring-hero p.has-lead-font-size{margin-left:max(0px,calc((100% - 860px) / 2)) !important;margin-right:0 !important}

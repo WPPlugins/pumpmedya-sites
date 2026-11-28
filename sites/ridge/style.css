@@ -1,0 +1,142 @@
+/*
+ * Ashworth Roofing (Ridge) starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Ridge is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:62ch}
+.ridge-hero h1{max-width:13ch}
+.ridge-hero .has-lead-font-size{max-width:46ch}
+.ridge-page-head h1{font-size:clamp(2.5rem,5.6vw,4.875rem)}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+.ridge-hero a:focus-visible,.ridge-hero .wp-element-button:focus-visible,.ridge-storm a:focus-visible,.ridge-band a:focus-visible,.ridge-band .wp-element-button:focus-visible{outline-color:#fff}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--contrast);border-bottom:3px solid var(--wp--preset--color--accent);padding-bottom:3px}
+.wp-block-navigation .wp-block-navigation-item__content:hover{color:var(--wp--preset--color--contrast)}
+main p a:not(.wp-element-button){text-decoration:underline;text-underline-offset:3px}
+
+/* Storm notice above the header */
+.ridge-storm a{text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.wp-block-group.ridge-flag{width:12px;height:12px;min-height:0;flex:none;background:#fff;clip-path:polygon(50% 0,100% 100%,0 100%)}
+
+/* Felt course: the thick slate rule with brick dashes along the bottom edge */
+.ridge-felt{background-image:repeating-linear-gradient(90deg,var(--wp--preset--color--accent) 0 26px,transparent 26px 52px);background-size:100% 4px;background-repeat:no-repeat;background-position:left bottom}
+.ridge-felt .wp-block-spacer{margin:0}
+
+/* Hero picture with the stamped guarantee disc */
+.wp-block-cover.ridge-hero-media{min-height:0;aspect-ratio:1/1;max-height:540px;padding:0;border:6px solid #fff;align-items:flex-end;justify-content:flex-start;box-sizing:border-box}
+.ridge-hero-media .wp-block-cover__inner-container{width:auto;max-width:none;margin:0;padding:0 0 18px 18px}
+.ridge-badge{display:grid;place-content:center;width:148px;height:148px;min-height:0;box-sizing:border-box;border-radius:50%;border:4px solid #fff;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,0.3)}
+.ridge-badge>p{margin:0;max-width:100px}
+.ridge-badge>p+p{margin-top:2px}
+
+/* Photo to price card and its chips */
+.ridge-quote{box-shadow:12px 12px 0 rgba(0,0,0,0.22)}
+.ridge-quote.ridge-quote-compact{box-shadow:none}
+
+/* How the price happens: label and text side by side */
+.ridge-shelf-row{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:baseline}
+.ridge-shelf-row>*{margin:0}
+
+/* Coverings picker: accordion rows */
+.ridge-picker{border:3px solid var(--wp--preset--color--contrast);background:var(--wp--preset--color--base)}
+.ridge-roof{border:0;border-bottom:1px solid var(--wp--preset--color--line);margin:0}
+.ridge-roof:last-child{border-bottom:0}
+.ridge-roof>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--wp--preset--color--surface);color:var(--wp--preset--color--muted);font-family:var(--wp--preset--font-family--display);font-weight:600;font-size:16px;letter-spacing:0.14em;text-transform:uppercase;padding:18px 22px;cursor:pointer;transition:background 0.15s ease,color 0.15s ease}
+.ridge-roof>summary::-webkit-details-marker{display:none}
+.ridge-roof>summary::after{content:"";width:14px;height:14px;flex:none;background:currentColor;clip-path:polygon(0 25%,50% 85%,100% 25%,100% 5%,50% 65%,0 5%);transition:transform 0.2s ease}
+.ridge-roof>summary:hover{background:#e2e5e8;color:var(--wp--preset--color--contrast)}
+.ridge-roof[open]>summary{background:var(--wp--preset--color--accent);color:#fff}
+.ridge-roof[open]>summary::after{transform:rotate(180deg)}
+.ridge-roof>:not(summary){margin-left:clamp(20px,3vw,40px);margin-right:clamp(20px,3vw,40px)}
+.ridge-roof>summary+*{margin-top:clamp(24px,3vw,40px)}
+.ridge-roof>:last-child{margin-bottom:clamp(24px,3vw,40px)}
+.ridge-roof .wp-block-image{margin:0}
+.ridge-roof .wp-block-columns{gap:clamp(24px,3vw,40px)}
+.ridge-roof h3{margin:0}
+.ridge-roof .wp-block-column>*+*{margin-top:14px}
+.ridge-roof .wp-block-column>.wp-block-buttons{margin-top:20px}
+
+/* Ticks: a small roof gable in front of every point */
+.ridge-ticks{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ridge-ticks li{position:relative;padding-left:26px;font-size:16px}
+.ridge-ticks li::before{content:"";position:absolute;left:0;top:9px;width:12px;height:12px;background:var(--wp--preset--color--accent);clip-path:polygon(0 100%,50% 0,100% 100%)}
+
+/* Services board */
+.ridge-card{transition:background 0.18s ease}
+.ridge-card:hover{background:var(--wp--preset--color--surface)}
+.ridge-card>p{flex:1}
+.ridge-card h3 a{text-decoration:none}
+
+/* Service rows: the anchor sits clear of the header */
+.ridge-row{scroll-margin-top:130px}
+.ridge-rows>.ridge-row:first-child{border-top:6px solid var(--wp--preset--color--slate)}
+.ridge-row .wp-block-image img{border:2px solid var(--wp--preset--color--contrast)}
+.ridge-row .wp-block-columns{margin:0}
+.ridge-row .wp-block-column>*+*{margin-top:8px}
+.ridge-row .wp-block-column>.wp-block-buttons{margin-top:14px}
+
+/* Gallery: picture with the tag on top and the title pinned to the bottom */
+.wp-block-cover.ridge-shot{min-height:0;aspect-ratio:4/3;padding:0;overflow:hidden;align-items:stretch;border:2px solid var(--wp--preset--color--contrast)}
+.ridge-shot .wp-block-cover__inner-container{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;align-self:stretch;width:100%;padding:10px 0 0;box-sizing:border-box}
+.ridge-shot .wp-block-cover__inner-container>*{margin-left:0!important;margin-right:0!important}
+.ridge-shot .wp-block-cover__inner-container>.wp-block-group:first-child{margin-left:10px!important;width:max-content;max-width:100%}
+.ridge-shot .wp-block-cover__inner-container>.wp-block-group:last-child{width:100%;box-sizing:border-box;padding:42px 14px 12px}
+.ridge-shot .wp-block-cover__inner-container p{margin:0}
+.ridge-shot .wp-block-cover__inner-container>.wp-block-group:last-child p:last-child{white-space:nowrap}
+.ridge-shot .wp-block-cover__image-background{transition:transform 0.45s ease}
+.ridge-shot:hover .wp-block-cover__image-background{transform:scale(1.05)}
+
+/* Closing band */
+.ridge-band h2{max-width:20ch}
+
+/* Questions */
+.ridge-faq{border:0;border-bottom:2px solid var(--wp--preset--color--line);margin:0}
+.ridge-faq>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;font-family:var(--wp--preset--font-family--display);font-weight:600;font-size:19px;letter-spacing:0.04em;text-transform:uppercase;padding:20px 0;cursor:pointer;color:var(--wp--preset--color--contrast)}
+.ridge-faq>summary::-webkit-details-marker{display:none}
+.ridge-faq>summary::after{content:"";width:16px;height:16px;flex:none;background:var(--wp--preset--color--accent);clip-path:polygon(0 25%,50% 85%,100% 25%,100% 5%,50% 65%,0 5%);transition:transform 0.2s ease}
+.ridge-faq[open]>summary::after{transform:rotate(180deg)}
+.ridge-faq>:not(summary){max-width:78ch}
+.ridge-faq>:last-child{margin-bottom:22px}
+
+/* Photo frames in the about page */
+.ridge-frame .wp-block-image img{border:6px solid var(--wp--preset--color--slate)}
+
+/* Header and call bar */
+.ridge-tagline{white-space:nowrap}
+body .ridge-callbar.ridge-callbar{display:none}
+.ridge-callbar p{margin:0;padding:0}
+.ridge-callbar p a,.ridge-callbar p a:hover,.ridge-callbar p a:focus{color:#fff}
+
+@media (max-width:1100px){
+.ridge-tagline{white-space:normal}
+}
+@media (max-width:900px){
+.ridge-shelf-row{grid-template-columns:1fr;gap:4px}
+}
+@media (max-width:760px){
+body .ridge-header-call.ridge-header-call{display:none}
+body .ridge-callbar.ridge-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45}
+.ridge-callbar a{display:block;padding:18px 10px;text-decoration:none}
+body:has(.ridge-callbar){padding-bottom:58px}
+.wp-block-cover.ridge-hero-media{aspect-ratio:16/10}
+.ridge-row .has-text-align-right{text-align:left}
+.ridge-badge{width:118px;height:118px}
+.ridge-badge>p:last-child{display:none}
+.ridge-roof>:not(summary){margin-left:20px;margin-right:20px}
+}
+@media (max-width:620px){
+.ridge-tagline{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+.ridge-card,.ridge-shot .wp-block-cover__image-background,.ridge-roof>summary,.ridge-roof>summary::after,.ridge-faq>summary::after{transition:none}
+.ridge-shot:hover .wp-block-cover__image-background{transform:none}
+}

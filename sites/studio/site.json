@@ -1,0 +1,18 @@
+{
+	"slug": "studio",
+	"name": "Lowther Vane",
+	"sector": "Architecture and interiors",
+	"description": "An architecture and interiors practice: a tabular project index beside a large image, a full width hero, studio people and awards, services with stages and fees, a project gallery and an enquiry page.",
+	"pages": [
+		{ "slug": "work", "title": "Work", "pattern": "work", "front": true },
+		{ "slug": "studio", "title": "Studio", "pattern": "studio", "front": false },
+		{ "slug": "services", "title": "Services", "pattern": "services", "front": false },
+		{ "slug": "projects", "title": "Projects", "pattern": "projects", "front": false },
+		{ "slug": "enquire", "title": "Enquire", "pattern": "enquire", "front": false }
+	],
+	"menu": [ "work", "studio", "services", "projects", "enquire" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

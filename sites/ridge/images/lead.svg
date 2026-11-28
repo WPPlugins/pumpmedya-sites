@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Lead flashing around a chimney stack, placeholder illustration">
+<title>Lead flashing around a chimney stack, placeholder illustration</title>
+<defs>
+<pattern id="sl" width="60" height="40" patternUnits="userSpaceOnUse"><rect width="60" height="40" fill="#3a3f47"/><path d="M0 39.5H60M0 19.5H60M29.5 0V20M0 20V40M59.5 20V40" stroke="#2a2e34" stroke-width="2.5" fill="none"/></pattern>
+<pattern id="pt" width="56" height="36" patternUnits="userSpaceOnUse"><rect width="56" height="36" fill="#a8452f"/><path d="M0 34Q14 22 28 34Q42 22 56 34" stroke="#8d3a28" stroke-width="5" fill="none"/><path d="M0 16Q14 4 28 16Q42 4 56 16" stroke="#8d3a28" stroke-width="5" fill="none"/></pattern>
+<pattern id="br" width="40" height="20" patternUnits="userSpaceOnUse"><rect width="40" height="20" fill="#b8322b"/><path d="M0 19H40M0 9H40M20 0V10M0 10V20" stroke="#8d231e" stroke-width="2.5" fill="none"/></pattern>
+<pattern id="wl" width="40" height="20" patternUnits="userSpaceOnUse"><rect width="40" height="20" fill="#c9a58a"/><path d="M0 19H40M0 9H40M20 0V10M0 10V20" stroke="#b08c72" stroke-width="2" fill="none"/></pattern>
+</defs>
+<rect width="1200" height="900" fill="#eceef0"/><circle cx="1030" cy="150" r="70" fill="#ffffff"/><path d="M120 170h190a30 30 0 0 0 0-60a40 40 0 0 0-75-8a34 34 0 0 0-115 68z" fill="#ffffff"/><path d="M0 900V560L600 260L1200 560V900Z" fill="url(#sl)"/><rect x="470" y="230" width="260" height="380" fill="url(#br)"/><rect x="450" y="212" width="300" height="24" fill="#8d231e"/><rect x="500" y="150" width="70" height="60" fill="#a8452f"/><rect x="630" y="150" width="70" height="60" fill="#a8452f"/><path d="M440 640L470 590H730L760 640L790 700H410Z" fill="#9aa1aa"/><path d="M440 640L470 590H730L760 640" stroke="#b6bcc4" stroke-width="8" fill="none"/><path d="M410 700H790" stroke="#7c828b" stroke-width="6"/><path d="M0 760L410 700M790 700L1200 760" stroke="#9aa1aa" stroke-width="22"/>
+</svg>

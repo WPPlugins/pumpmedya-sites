@@ -1,0 +1,15 @@
+Pint starter site: credits and licences
+
+Business
+Ironbridge Brewing Co., its beers, people, prices, reviews and addresses are
+fictional and made up for this demo.
+
+Images (images/*.svg) and screenshot.webp
+Drawn for Pumpmedya Sites by Pumpmedya as placeholder illustrations.
+Copyright 2026 Pumpmedya. Licensed under the GNU GPL v2 or later, like the
+rest of the plugin. Replace them with your own photographs.
+
+Fonts (shared font library, sites/_fonts/anton and sites/_fonts/work-sans)
+Anton, Copyright 2020 The Anton Project Authors, SIL Open Font License 1.1.
+Work Sans, Copyright 2019 The Work Sans Project Authors, SIL Open Font
+License 1.1. Full licence text in each font folder's OFL.txt.

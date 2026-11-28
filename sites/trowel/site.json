@@ -1,0 +1,18 @@
+{
+	"slug": "trowel",
+	"name": "Greenway Landscapes",
+	"sector": "Landscaping and gardens",
+	"description": "A garden design and build company: a before and after on the hero, a calendar of seasonal work, services with starting prices, a rough cost card, a four stage build programme, a gallery of finished gardens and a planting list.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "services", "title": "Services", "pattern": "services", "front": false },
+		{ "slug": "gardens", "title": "Gardens", "pattern": "gardens", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "services", "gardens", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

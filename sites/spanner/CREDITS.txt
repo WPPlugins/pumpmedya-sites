@@ -1,0 +1,16 @@
+Radley Heating (spanner) starter site: credits and licences
+
+Business
+Radley Heating Ltd, its engineers, call-outs, prices, reviews, postcodes,
+Gas Safe number and address are fictional and made up for this demo.
+
+Images (images/*.svg) and screenshot.webp
+Drawn for Pumpmedya Sites by Pumpmedya as placeholder illustrations.
+Copyright 2026 Pumpmedya. Licensed under the GNU GPL v2 or later, like the
+rest of the plugin. Replace them with your own photographs.
+
+Fonts (shared font library, sites/_fonts/archivo-black and sites/_fonts/archivo)
+Archivo Black, Copyright 2017 The Archivo Black Project Authors, SIL Open Font
+License 1.1.
+Archivo, Copyright 2020 The Archivo Project Authors, SIL Open Font License 1.1.
+Full licence text in each font folder's OFL.txt.

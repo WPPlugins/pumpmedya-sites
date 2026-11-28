@@ -1,0 +1,146 @@
+/*
+ * Greenway Landscapes starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Greenway Landscapes is the imported site and its theme is active (after
+ * the global styles, so it can refine them). Kept out of Global Styles
+ * because WordPress removes custom CSS from Global Styles saved by users
+ * without the unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1;border-width:0 0 1px 0}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:62ch}
+.wp-block-heading mark em{font-style:italic}
+.wp-block-button.is-style-outline .wp-block-button__link:hover,.wp-block-button.is-style-outline .wp-block-button__link:focus{border-color:var(--wp--preset--color--contrast);background-color:var(--wp--preset--color--contrast);color:var(--wp--preset--color--base)}
+.wp-block-button__link.has-accent-background-color:hover,.wp-block-button__link.has-accent-background-color:focus{background-color:var(--wp--preset--color--accent-deep);color:var(--wp--preset--color--paper)}
+.wp-block-button__link.has-base-background-color:hover,.wp-block-button__link.has-base-background-color:focus{background-color:var(--wp--preset--color--paper);color:var(--wp--preset--color--moss)}
+.wp-block-button__link{transition:transform 0.15s ease,background-color 0.18s ease,color 0.18s ease}
+.wp-block-button__link:hover{transform:translateY(-2px)}
+.trowel-lg .wp-block-button__link{padding:18px 30px;font-size:18px}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--moss);border-bottom:2px solid var(--wp--preset--color--accent)}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible,:where(.wp-site-blocks) summary:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+header.wp-block-template-part{position:sticky;top:0;z-index:40}
+header.wp-block-template-part>.wp-block-group{background-color:rgba(246,241,231,0.94);backdrop-filter:blur(8px)}
+body.admin-bar header.wp-block-template-part{top:32px}
+.has-moss-background-color h1{max-width:18ch}
+.has-moss-background-color h1,.has-moss-background-color h2,.has-moss-background-color h3{color:inherit}
+.has-accent-background-color h2{max-width:20ch}
+
+/* Hero: split, with a soft circle behind the before and after */
+.trowel-hero{position:relative;overflow:hidden}
+.trowel-hero::before{content:"";position:absolute;right:-180px;top:-220px;width:620px;height:620px;border-radius:50%;background:#eef0e5}
+.trowel-hero>*{position:relative;z-index:1}
+.trowel-hero h1{max-width:13ch}
+.trowel-proof p:last-child{max-width:18ch}
+
+/* Before and after, framed like a photograph */
+.trowel-ba{position:relative;overflow:hidden;box-shadow:0 24px 60px rgba(30,42,34,0.18);background:var(--wp--preset--color--moss)}
+.trowel-ba .wp-block-image{margin:0}
+.trowel-ba-item{position:relative}
+.trowel-ba-item+.trowel-ba-item{border-left:3px solid var(--wp--preset--color--base)}
+.trowel-ba-item .trowel-chip{position:absolute;bottom:16px;left:16px;margin:0;padding:7px 14px;border-radius:999px;background:rgba(30,42,34,0.78);color:#fff;font-size:12px;font-weight:800;letter-spacing:0.1em;line-height:1.3;text-transform:uppercase}
+.trowel-ba-item+.trowel-ba-item .trowel-chip{left:auto;right:16px}
+
+/* Seasonal calendar */
+.trowel-seasons{overflow:hidden}
+.wp-block-details.trowel-season{margin:0;border-bottom:1px solid var(--wp--preset--color--line)}
+.wp-block-details.trowel-season:last-child{border-bottom:0}
+.wp-block-details.trowel-season summary{font-family:var(--wp--preset--font-family--display);font-weight:600;font-size:21px;padding:18px 28px;cursor:pointer;list-style:none;position:relative;background:var(--wp--preset--color--surface);color:var(--wp--preset--color--muted)}
+.wp-block-details.trowel-season summary::-webkit-details-marker{display:none}
+.wp-block-details.trowel-season summary::after{content:"+";position:absolute;right:28px;top:50%;margin-top:-17px;font-size:26px;line-height:1.2;color:var(--wp--preset--color--accent)}
+.wp-block-details.trowel-season[open] summary{background:var(--wp--preset--color--moss);color:#fff}
+.wp-block-details.trowel-season[open] summary::after{content:"\2212";color:#fff}
+.wp-block-details.trowel-season summary:hover{background:#fff;color:var(--wp--preset--color--moss)}
+.wp-block-details.trowel-season[open] summary:hover{background:var(--wp--preset--color--moss);color:#fff}
+.wp-block-details.trowel-season>.wp-block-columns{margin:0;padding:34px 36px 36px}
+.trowel-season h3{max-width:20ch}
+.trowel-leaf{list-style:none;padding:0;margin:20px 0 26px;display:grid;gap:10px}
+.trowel-leaf li{position:relative;padding-left:26px}
+.trowel-leaf li::before{content:"";position:absolute;left:0;top:0.5em;width:12px;height:12px;background:var(--wp--preset--color--accent);border-radius:0 60% 0 60%}
+.trowel-plain{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+
+/* Cards */
+.trowel-card{overflow:hidden}
+.trowel-card .wp-block-image{margin:0}
+.trowel-card .wp-block-image img{border-radius:0}
+.trowel-card .wp-block-heading a{text-decoration:none}
+.trowel-svc{transition:transform 0.22s ease,box-shadow 0.22s ease}
+.trowel-svc:hover{box-shadow:0 20px 44px rgba(30,42,34,0.14)}
+@media (min-width:1280px){
+.trowel-svc:nth-child(3n+2){transform:translateY(28px)}
+.is-layout-grid:has(>.trowel-svc),.wp-block-group:has(>.trowel-svc){padding-bottom:28px}
+}
+
+/* Estimator card */
+.trowel-field p{margin:0}
+.trowel-est h3{margin-top:14px}
+
+/* Build stages on a moss line */
+.trowel-steps{border-left:2px solid rgba(255,255,255,0.25)}
+.trowel-step{position:relative;padding:22px 0 22px 34px}
+.trowel-step::before{content:"";position:absolute;left:-9px;top:30px;width:16px;height:16px;border-radius:50%;background:var(--wp--preset--color--accent);border:3px solid var(--wp--preset--color--moss)}
+.trowel-step>p:last-child{max-width:62ch}
+
+/* Accreditation pills */
+.trowel-pill{margin:0;padding:10px 16px;border:1px solid var(--wp--preset--color--line);background:#fff;border-radius:999px;font-size:13px;font-weight:700;line-height:1.4;color:var(--wp--preset--color--muted)}
+.has-moss-background-color .trowel-pill{background:transparent;border-color:rgba(255,255,255,0.3);color:#e6ede6}
+
+/* Service rows */
+.trowel-row{display:grid;grid-template-columns:280px 1fr 200px;gap:30px;align-items:center;scroll-margin-top:100px}
+.trowel-row>*{margin:0}
+.trowel-row .wp-block-image{margin:0}
+.trowel-row-meta{text-align:right}
+@media (max-width:860px){
+.trowel-row{grid-template-columns:1fr}
+.trowel-row-meta{text-align:left}
+}
+
+/* Plant table */
+.wp-block-table.trowel-plants{margin:0;overflow-x:auto;border:1px solid var(--wp--preset--color--line);border-radius:30px;background:#fff}
+.wp-block-table.trowel-plants table{border-collapse:collapse;width:100%;min-width:720px;font-size:15px}
+.wp-block-table.trowel-plants th{text-align:left;padding:16px 18px;font-size:12px;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:var(--wp--preset--color--subtle);border:0;border-bottom:1px solid var(--wp--preset--color--line);background:var(--wp--preset--color--base)}
+.wp-block-table.trowel-plants td{padding:15px 18px;border:0;border-bottom:1px solid var(--wp--preset--color--line);color:var(--wp--preset--color--muted);text-align:left}
+.wp-block-table.trowel-plants tbody tr:last-child td{border-bottom:0}
+.wp-block-table.trowel-plants tbody tr:hover td{background:var(--wp--preset--color--base)}
+.wp-block-table.trowel-plants td:first-child{font-family:var(--wp--preset--font-family--display);font-style:italic;font-size:17px;font-weight:400;color:var(--wp--preset--color--moss)}
+.wp-block-table.trowel-plants thead{border-bottom:0}
+
+/* Questions */
+.wp-block-details.trowel-faq{margin:0;border-bottom:1px solid var(--wp--preset--color--line);max-width:none}
+.wp-block-details.trowel-faq:first-child{border-top:1px solid var(--wp--preset--color--line)}
+.wp-block-details.trowel-faq summary{font-family:var(--wp--preset--font-family--display);font-weight:600;font-size:21px;padding:22px 40px 22px 0;cursor:pointer;list-style:none;position:relative}
+.wp-block-details.trowel-faq summary::-webkit-details-marker{display:none}
+.wp-block-details.trowel-faq summary::after{content:"+";position:absolute;right:6px;top:20px;font-size:26px;line-height:1;color:var(--wp--preset--color--accent)}
+.wp-block-details.trowel-faq[open] summary::after{content:"\2212"}
+.wp-block-details.trowel-faq>p{max-width:78ch;margin:0;padding:0 60px 24px 0}
+
+/* Contact */
+.trowel-contact-list a{text-decoration:underline;text-underline-offset:3px}
+
+/* Mobile call bar */
+body .trowel-callbar.trowel-callbar{display:none}
+.trowel-callbar p a,.trowel-callbar p a:hover,.trowel-callbar p a:focus{color:#fff;text-decoration:none}
+
+@media (max-width:980px){
+.wp-block-details.trowel-season>.wp-block-columns{padding:24px 20px 26px}
+}
+@media (max-width:760px){
+body .trowel-header-call.trowel-header-call{display:none}
+body .trowel-callbar.trowel-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45}
+.trowel-callbar p{margin:0;padding:0}
+.trowel-callbar a{display:block;padding:18px 8px}
+body:has(.trowel-callbar){padding-bottom:62px}
+}
+@media (max-width:600px){
+.trowel-est{padding:24px 20px 26px!important}
+.wp-block-details.trowel-faq summary{font-size:18px;padding-right:34px}
+.wp-block-details.trowel-faq>p{padding-right:20px}
+}
+@media (prefers-reduced-motion:reduce){
+.wp-block-button__link,.trowel-svc{transition:none}
+.wp-block-button__link:hover{transform:none}
+}

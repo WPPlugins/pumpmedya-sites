@@ -1,0 +1,45 @@
+/*
+ * Arden & Rowe starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Arden & Rowe is the imported site and its theme is active (after the
+ * global styles, so it can refine them). Kept out of Global Styles because
+ * WordPress removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1;border-width:0 0 1px 0}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:60ch}
+:where(.wp-site-blocks) h1 em,:where(.wp-site-blocks) h2 em{font-style:italic;color:var(--wp--preset--color--accent-deep)}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--contrast);border-bottom:1.5px solid var(--wp--preset--color--accent)}
+.wp-block-navigation a:hover{border-bottom:1.5px solid var(--wp--preset--color--accent)}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+.wp-block-button.is-style-outline .wp-block-button__link:not(.has-background):hover,.wp-block-button.is-style-outline .wp-block-button__link:not(.has-background):focus{background-color:var(--wp--preset--color--contrast);color:var(--wp--preset--color--base)}
+.wp-block-button__link.has-accent-background-color:hover,.wp-block-button__link.has-accent-background-color:focus{background-color:var(--wp--preset--color--accent-deep)!important;color:var(--wp--preset--color--base)}
+.ledger-proof strong{margin-right:6px;font-family:var(--wp--preset--font-family--display);font-size:20px;font-weight:500;color:var(--wp--preset--color--contrast)}
+.ledger-meta mark{margin-right:10px;font-weight:600}
+.ledger-include{display:flex;align-items:center;margin:0}
+.ledger-include::before{content:"";flex:none;width:6px;height:6px;margin-right:10px;background:var(--wp--preset--color--accent)}
+.ledger-fee{margin:0;white-space:nowrap}
+.ledger-details a{text-decoration:underline}
+.ledger-card{font-family:var(--wp--preset--font-family--mono);font-variant-numeric:tabular-nums}
+.wp-block-table.ledger-fees{margin:0}
+.wp-block-table.ledger-fees table{border-collapse:collapse;width:100%;font-family:var(--wp--preset--font-family--mono);font-size:14px;font-variant-numeric:tabular-nums}
+.wp-block-table.ledger-fees table td{padding:10px 0;border:0;border-bottom:1px dotted var(--wp--preset--color--line);vertical-align:top;text-align:left}
+.wp-block-table.ledger-fees table td:last-child{font-weight:600;text-align:right;white-space:nowrap}
+.wp-block-table.ledger-fees mark{display:block;font-family:var(--wp--preset--font-family--body);font-size:12px;font-weight:400}
+
+@media (max-width:960px){
+body .ledger-header-cta.ledger-header-cta{display:none}
+}
+@media (max-width:781px){
+.ledger-fee.ledger-fee{text-align:left}
+}
+@media (max-width:640px){
+.ledger-tagline{display:none}
+.wp-block-table.ledger-fees table{font-size:13px}
+}

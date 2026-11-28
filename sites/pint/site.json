@@ -1,0 +1,18 @@
+{
+	"slug": "pint",
+	"name": "Pint",
+	"sector": "Brewery and taproom",
+	"description": "A craft brewery and taproom with a shop: six core beers on can-label cards, ready-made and mixed cases with a subscription, the brew steps, tours and events, opening hours, stockists and the people behind the beer.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "shop", "title": "Shop", "pattern": "shop", "front": false },
+		{ "slug": "taproom", "title": "Taproom", "pattern": "taproom", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "shop", "taproom", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

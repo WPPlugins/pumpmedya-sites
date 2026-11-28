@@ -1,0 +1,18 @@
+{
+	"slug": "spanner",
+	"name": "Radley Heating",
+	"sector": "Plumbing and heating",
+	"description": "An emergency plumber and heating engineer: the phone number and the arrival promise first, a fault picker with real prices, a published price list, a call-out log and the postcodes covered.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "services", "title": "Services", "pattern": "services", "front": false },
+		{ "slug": "call-outs", "title": "Call-outs", "pattern": "call-outs", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "services", "call-outs", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

@@ -1,0 +1,43 @@
+/*
+ * Foreman starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Foreman is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:60ch}
+.foreman-card{overflow:hidden}
+.foreman-hero{min-height:min(86vh,820px)!important;max-height:none}
+.foreman-hero h1{max-width:12ch;text-shadow:0 2px 18px rgba(0,0,0,0.35)}
+.foreman-hero .wp-block-button__link{padding:20px 30px;font-size:19px}
+header.wp-block-template-part{position:sticky;top:0;z-index:40}
+.admin-bar header.wp-block-template-part{top:32px}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--base);border-bottom:2px solid var(--wp--preset--color--accent);padding-bottom:6px}
+.wp-block-navigation .wp-block-navigation-item__content{padding:6px 0}
+.wp-block-heading a{text-decoration:none}
+.wp-block-heading a:hover{text-decoration:none;color:var(--wp--preset--color--accent-deep)}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--hi);outline-offset:3px}
+:where(.wp-site-blocks) .wp-block-button.is-style-outline .wp-element-button:hover{background:var(--wp--preset--color--contrast);color:var(--wp--preset--color--base)}
+body .foreman-callbar.foreman-callbar{display:none}
+.foreman-callbar p a,.foreman-callbar p a:hover,.foreman-callbar p a:focus{color:var(--wp--preset--color--base);text-decoration:none}
+
+@media (max-width:900px){
+.foreman-step{border-right:0!important;padding-bottom:20px}
+}
+@media (max-width:781px){
+.admin-bar header.wp-block-template-part{top:46px}
+}
+@media (max-width:760px){
+body .foreman-header-call.foreman-header-call{display:none}
+body .foreman-callbar.foreman-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45}
+.foreman-callbar p{margin:0;padding:0}
+.foreman-callbar a{display:block;padding:16px 10px;text-decoration:none}
+body:has(.foreman-callbar){padding-bottom:60px}
+}

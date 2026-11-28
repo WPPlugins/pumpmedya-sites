@@ -1,0 +1,114 @@
+/*
+ * Beacon starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Beacon is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1;border-width:0 0 1px 0}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:62ch}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible,:where(.wp-site-blocks) summary:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+.wp-site-blocks>header.wp-block-template-part{position:sticky;top:0;z-index:40}
+body.admin-bar .wp-site-blocks>header.wp-block-template-part{top:32px}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--base);text-decoration:underline;text-decoration-color:var(--wp--preset--color--accent);text-decoration-thickness:2px;text-underline-offset:8px}
+
+/* Status rail and the live dot */
+.beacon-live{display:flex;align-items:center;gap:8px}
+.beacon-live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--wp--preset--color--accent);animation:beacon-pulse 2.4s ease-out infinite;flex:none}
+@keyframes beacon-pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,0.5)}70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.beacon-rail a:hover{color:var(--wp--preset--color--accent)}
+
+/* Grid paper behind the hero and the inner page headers */
+.beacon-hero,.beacon-page{position:relative;overflow:hidden}
+.beacon-hero::before,.beacon-page::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.035) 1px,transparent 1px);background-size:56px 56px;pointer-events:none}
+.beacon-hero>*,.beacon-page>*{position:relative;z-index:1}
+.beacon-hero h1{max-width:15ch}
+.beacon-page h1{max-width:20ch}
+
+/* Operations board */
+.beacon-board{overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,0.35)}
+.beacon-board-row:last-child{border-bottom:0!important}
+
+/* Monitoring grid: hairlines between the cells */
+.beacon-mon-wrap{overflow:hidden}
+.beacon-mon-item>p:first-child{display:flex;align-items:center;gap:8px}
+.beacon-mon-item>p:first-child::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--wp--preset--color--accent);flex:none}
+
+/* Cards: service and case files */
+.beacon-card{overflow:hidden;transition:transform 0.18s ease}
+.beacon-card:hover{transform:translateY(-2px)}
+.beacon-card>.wp-block-image{margin:0}
+.beacon-card-body{flex:1}
+.beacon-card-body>p:nth-child(3){flex:1}
+.beacon-card-body>.wp-block-heading a{text-decoration:none}
+
+/* Response time table */
+.wp-block-table.beacon-sla{margin:0;border:1px solid #2a2f38;border-radius:6px;overflow:hidden}
+.wp-block-table.beacon-sla table{border-collapse:collapse;width:100%}
+.wp-block-table.beacon-sla th,.wp-block-table.beacon-sla td{border:0;border-bottom:1px solid #23272e;padding:16px 20px;text-align:left;vertical-align:middle;font-size:15px;font-weight:400;color:#dfe4ea}
+.wp-block-table.beacon-sla thead{border-bottom:0}
+.wp-block-table.beacon-sla thead th{background:var(--wp--preset--color--panel);font-family:var(--wp--preset--font-family--mono);font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#7e8896}
+.wp-block-table.beacon-sla tbody tr:last-child td{border-bottom:0}
+.wp-block-table.beacon-sla td:first-child strong{display:inline-block;min-width:56px;padding:6px 10px;border:1px solid #2a2f38;border-radius:4px;font-family:var(--wp--preset--font-family--mono);font-size:15px;font-weight:600;text-align:center;color:var(--wp--preset--color--accent)}
+.wp-block-table.beacon-sla td:nth-child(3),.wp-block-table.beacon-sla td:nth-child(4){font-family:var(--wp--preset--font-family--mono);font-size:17px;color:#fff;white-space:nowrap}
+.wp-block-table.beacon-sla td:nth-child(5){font-size:13px;color:var(--wp--preset--color--night-muted)}
+
+/* Plans */
+.beacon-plan{position:relative}
+.beacon-plan-flag{position:absolute;top:-11px;left:24px;margin:0!important;width:max-content}
+.beacon-plan-line{min-height:42px}
+.beacon-ticks.beacon-ticks{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:9px;flex:1}
+.beacon-ticks li{position:relative;padding-left:22px}
+.beacon-ticks li::before{content:"\2713";position:absolute;left:0;font-weight:700;color:var(--wp--preset--color--accent-deep)}
+.beacon-plan-featured .beacon-ticks li::before{color:var(--wp--preset--color--accent)}
+.beacon-plain.beacon-plain{list-style:none;padding:0;display:grid;gap:14px}
+
+/* Questions */
+.beacon-faq{border-top:1px solid var(--wp--preset--color--line)}
+.beacon-faq .wp-block-details{margin:0;border-bottom:1px solid var(--wp--preset--color--line)}
+.beacon-faq .wp-block-details summary{position:relative;list-style:none;cursor:pointer;padding:18px 40px 18px 0;font-family:var(--wp--preset--font-family--display);font-weight:600;font-size:18px}
+.beacon-faq .wp-block-details summary::-webkit-details-marker{display:none}
+.beacon-faq .wp-block-details summary::after{content:"+";position:absolute;right:6px;top:14px;font-size:24px;font-weight:400;color:var(--wp--preset--color--accent-deep)}
+.beacon-faq .wp-block-details[open] summary::after{content:"\2212"}
+.beacon-faq .wp-block-details>p{margin:0;padding:0 40px 20px 0;max-width:78ch}
+
+/* Service rows and contact details */
+.beacon-row{scroll-margin-top:120px}
+.beacon-contact-item a{text-decoration:underline;text-underline-offset:3px}
+
+/* Footer */
+.beacon-footer a:hover,.wp-site-blocks footer a:hover{color:var(--wp--preset--color--accent)}
+
+/* Phone call bar, small screens only */
+body .beacon-callbar.beacon-callbar{display:none}
+.beacon-callbar p:first-child a,.beacon-callbar p:first-child a:hover,.beacon-callbar p:first-child a:focus{color:var(--wp--preset--color--on-accent)}
+.beacon-callbar p:last-child a,.beacon-callbar p:last-child a:hover,.beacon-callbar p:last-child a:focus{color:var(--wp--preset--color--base)}
+
+@media (max-width:960px){
+.beacon-plan-line{min-height:0}
+}
+@media (max-width:860px){
+.wp-block-table.beacon-sla thead{display:none}
+.wp-block-table.beacon-sla table,.wp-block-table.beacon-sla tbody{display:block}
+.wp-block-table.beacon-sla tbody tr{display:grid;grid-template-columns:56px 1fr;gap:6px 14px;padding:16px 20px;border-bottom:1px solid #23272e}
+.wp-block-table.beacon-sla tbody tr:last-child{border-bottom:0}
+.wp-block-table.beacon-sla td{display:block;padding:0;border:0}
+.wp-block-table.beacon-sla td:first-child{grid-row:1 / span 4}
+.wp-block-table.beacon-sla td:nth-child(n+3){grid-column:2;font-size:13px}
+.wp-block-table.beacon-sla td:nth-child(3),.wp-block-table.beacon-sla td:nth-child(4){font-size:13px;color:var(--wp--preset--color--accent)}
+}
+@media (max-width:760px){
+.beacon-hdr-sla{display:none}
+body .beacon-header-book.beacon-header-book{display:none}
+body .beacon-callbar.beacon-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45;border-top:1px solid #20242b}
+.beacon-callbar p{margin:0;padding:0}
+.beacon-callbar a{display:block;padding:18px 12px;text-decoration:none}
+body:has(.beacon-callbar){padding-bottom:60px}
+}

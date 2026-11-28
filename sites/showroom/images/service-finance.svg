@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Finance">
+<title>Finance</title>
+<rect width="800" height="600" fill="#26292e"/><circle cx="660" cy="120" r="220" fill="#fff" opacity="0.04"/><rect y="520" width="800" height="80" fill="#16171a"/><rect y="516" width="800" height="5" fill="#d3a04f"/>
+<rect x="250" y="130" width="300" height="340" rx="20" fill="#16171a" stroke="#d3a04f" stroke-width="8"/><rect x="290" y="170" width="220" height="90" rx="8" fill="#d3a04f"/><g fill="#555a61"><rect x="290" y="300" width="60" height="46" rx="8"/><rect x="370" y="300" width="60" height="46" rx="8"/><rect x="450" y="300" width="60" height="46" rx="8"/><rect x="290" y="370" width="60" height="46" rx="8"/><rect x="370" y="370" width="60" height="46" rx="8"/></g><rect x="450" y="370" width="60" height="46" rx="8" fill="#d3a04f"/><path d="M330 215 H470" stroke="#1a1408" stroke-width="12" stroke-linecap="round"/>
+</svg>

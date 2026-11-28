@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="A dental examination, placeholder illustration">
+<title>A dental examination, placeholder illustration</title>
+<rect width="1200" height="900" fill="#e6efea"/>
+<circle cx="900" cy="250" r="260" fill="#cfe0d7"/>
+<g transform="translate(330 220) scale(5.4)"><path d="M20 20 C20 8 40 8 50 14 C60 8 80 8 80 20 C80 40 72 50 70 75 C69 90 60 92 58 78 C56 64 44 64 42 78 C40 92 31 90 30 75 C28 50 20 40 20 20Z" fill="#ffffff" stroke="#0f4c5c" stroke-width="1"/></g>
+<path d="M760 180 L930 590" stroke="#4b5c62" stroke-width="22" stroke-linecap="round"/><circle cx="700" cy="110" r="70" fill="#ffffff" stroke="#0f4c5c" stroke-width="18"/><circle cx="700" cy="110" r="30" fill="#cfe0d7"/>
+<rect x="0" y="760" width="1200" height="140" fill="#0f4c5c"/>
+</svg>

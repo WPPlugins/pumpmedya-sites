@@ -1,0 +1,52 @@
+/*
+ * Bramble Dental starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Bramble Dental is the imported site and its theme is active (after the
+ * global styles, so it can refine them). Kept out of Global Styles because
+ * WordPress removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1;border-width:0 0 1px 0}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:58ch}
+.wp-block-heading mark em{font-style:italic}
+.wp-block-button.is-style-outline .wp-block-button__link:hover,.wp-block-button.is-style-outline .wp-block-button__link:focus{border-color:var(--wp--preset--color--contrast);background-color:transparent;color:var(--wp--preset--color--contrast)}
+.wp-block-button__link.has-teal-background-color:hover,.wp-block-button__link.has-teal-background-color:focus{background-color:var(--wp--preset--color--teal-deep);color:var(--wp--preset--color--base)}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--teal)}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+header.wp-block-template-part{position:sticky;top:0;z-index:40}
+header.wp-block-template-part>.wp-block-group{background-color:rgba(255,255,255,0.86);backdrop-filter:blur(12px)}
+body.admin-bar header.wp-block-template-part{top:32px}
+.bramble-hero-photo{position:relative}
+.bramble-hero-photo .wp-block-image{margin:0}
+.bramble-book{position:absolute;left:-28px;bottom:36px;width:min(320px,90%);box-shadow:0 24px 60px -24px rgba(15,76,92,0.45)}
+.bramble-book .wp-block-buttons .wp-block-button,.bramble-book .wp-block-buttons .wp-block-button__link{width:100%;text-align:center}
+.bramble-card{overflow:hidden}
+.bramble-card .wp-block-image img{border-radius:0}
+.bramble-ticks{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.bramble-ticks li::before{content:"\2713\00a0\00a0";color:var(--wp--preset--color--teal);font-weight:700}
+.bramble-ticks.bramble-ticks-ink li::before{color:inherit}
+.bramble-gal{position:relative;margin:0}
+.bramble-gal figcaption{position:absolute;left:12px;bottom:12px;margin:0;width:auto;max-width:calc(100% - 24px);padding:8px 12px;border-radius:999px;background:rgba(255,255,255,0.92);color:var(--wp--preset--color--contrast);font-size:13px;font-weight:600;line-height:1.35;text-align:left}
+.wp-block-table.bramble-hours{margin:0;border:1.5px solid var(--wp--preset--color--line);border-radius:18px;padding:14px 24px}
+.wp-block-table.bramble-hours table{border-collapse:collapse;width:100%}
+.wp-block-table.bramble-hours td{border:0;border-bottom:1px solid var(--wp--preset--color--line);padding:8px 0}
+.wp-block-table.bramble-hours tr:last-child td{border-bottom:0}
+.wp-block-table.bramble-hours td:last-child{font-weight:600;text-align:right}
+@media (max-width:900px){
+.bramble-book{position:static;width:100%;margin:16px 0 24px}
+.bramble-hero-photo .wp-block-image img{border-radius:18px !important}
+}
+@media (max-width:600px){
+body .bramble-header-book.bramble-header-book{display:none}
+.bramble-gal figcaption{font-size:12px}
+}
+.bramble-details a{text-decoration:underline}
+@media (max-width:781px){
+.bramble-meta p{text-align:left}
+}

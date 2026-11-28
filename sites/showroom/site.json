@@ -1,0 +1,18 @@
+{
+	"slug": "showroom",
+	"name": "Kirkstall Motor Company",
+	"sector": "Car dealership",
+	"description": "An independent used car dealer: a stock list with the plate, mileage and monthly cost on every car, finance and part exchange, a workshop and a family team.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "stock", "title": "Stock", "pattern": "stock", "front": false },
+		{ "slug": "finance-and-services", "title": "Finance and services", "pattern": "finance-and-services", "front": false },
+		{ "slug": "about-us", "title": "About us", "pattern": "about-us", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "stock", "finance-and-services", "about-us", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

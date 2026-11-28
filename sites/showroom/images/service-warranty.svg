@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Warranty">
+<title>Warranty</title>
+<rect width="800" height="600" fill="#26292e"/><circle cx="660" cy="120" r="220" fill="#fff" opacity="0.04"/><rect y="520" width="800" height="80" fill="#16171a"/><rect y="516" width="800" height="5" fill="#d3a04f"/>
+<path d="M400 90 L580 150 V300 Q580 420 400 500 Q220 420 220 300 V150 Z" fill="#16171a" stroke="#d3a04f" stroke-width="10" stroke-linejoin="round"/><path d="M320 300 L380 360 L490 240" fill="none" stroke="#d3a04f" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

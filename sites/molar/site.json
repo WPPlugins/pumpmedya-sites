@@ -1,0 +1,18 @@
+{
+	"slug": "molar",
+	"name": "Brightside Dental",
+	"sector": "Dental practice",
+	"description": "A private dental practice with published prices: a booking bar under the hero, treatments with monthly finance figures, before and after cases, nervous patient promises, the clinicians and membership plans.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "treatments", "title": "Treatments", "pattern": "treatments", "front": false },
+		{ "slug": "smile-gallery", "title": "Smile gallery", "pattern": "smile-gallery", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "treatments", "smile-gallery", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

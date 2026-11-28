@@ -1,0 +1,90 @@
+/*
+ * Showroom starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Showroom is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+body{-webkit-font-smoothing:antialiased}
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1;border-width:0 0 1px 0}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:58ch}
+.showroom-hero-title{max-width:12ch}
+.showroom-page-title{max-width:16ch}
+.showroom-band-text{max-width:50ch}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+header.wp-block-template-part{position:sticky;top:0;z-index:40}
+body.admin-bar header.wp-block-template-part{top:32px}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--accent)}
+.wp-block-button.is-style-outline .wp-block-button__link:hover,.wp-block-button.is-style-outline .wp-block-button__link:focus{border-color:var(--wp--preset--color--contrast);background-color:transparent;color:var(--wp--preset--color--contrast)}
+.wp-block-button.showroom-btn-lg .wp-block-button__link{padding:18px 28px;font-size:17px}
+.wp-block-button.showroom-btn-sm .wp-block-button__link{padding:10px 14px;font-size:13px}
+.showroom-band .wp-block-button__link:hover,.showroom-band .wp-block-button__link:focus{background-color:#000;color:var(--wp--preset--color--contrast)}
+
+/* Hero */
+.wp-site-blocks .wp-block-cover.showroom-hero{margin-block-start:0;margin-block-end:0;min-height:620px;align-items:flex-end;padding-top:clamp(70px,10vw,140px);padding-bottom:clamp(40px,5vw,64px);overflow:hidden}
+.showroom-hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(22,23,26,0) 0%,rgba(22,23,26,0.4) 55%,var(--wp--preset--color--base) 100%)}
+.showroom-hero .wp-block-cover__image-background{object-position:center 60%}
+.showroom-hero .wp-block-cover__inner-container{width:100%}
+
+/* Car cards */
+.showroom-car{display:flex;flex-direction:column;overflow:hidden;transition:border-color 0.15s ease,transform 0.2s ease}
+.showroom-car:hover{border-color:var(--wp--preset--color--accent)!important;transform:translateY(-3px)}
+.showroom-car>.wp-block-group:last-child{flex:1;display:flex;flex-direction:column}
+.showroom-car>.wp-block-group:last-child>:last-child{margin-top:auto}
+.showroom-photo{position:relative}
+.showroom-photo .wp-block-image,.showroom-photo .wp-block-image img{margin:0;width:100%}
+.showroom-plate{position:absolute;left:12px;bottom:12px;margin:0;padding:4px 8px 4px 22px;border:1px solid rgba(0,0,0,0.35);border-radius:3px;background:#f6d33c;color:#111;font-family:ui-monospace,"Courier New",monospace;font-size:13px;font-weight:700;letter-spacing:0.06em;line-height:1.5}
+.showroom-plate::before{content:"";position:absolute;left:0;top:0;bottom:0;width:14px;border-radius:2px 0 0 2px;background:#1f3fb5}
+.showroom-car-title small,.showroom-trim{margin:0}
+.showroom-price{white-space:nowrap}
+.showroom-fin strong{color:var(--wp--preset--color--contrast);font-size:15px}
+.showroom-spec{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:hidden;border:1px solid var(--wp--preset--color--line);border-radius:6px}
+.showroom-spec li{margin:0;padding:9px 2px;border-right:1px solid var(--wp--preset--color--line);background:var(--wp--preset--color--panel);color:var(--wp--preset--color--muted);font-size:11.5px;font-weight:600;text-align:center;white-space:nowrap}
+.showroom-spec li:last-child{border-right:0}
+
+/* Contact, service and team details */
+.showroom-tick{flex:none;display:grid;place-items:center;width:44px;height:44px;margin:0;border:2px solid var(--wp--preset--color--accent);border-radius:50%;color:var(--wp--preset--color--accent);font-weight:700;line-height:1}
+.showroom-service{overflow:hidden}
+.showroom-service .wp-block-image,.showroom-service .wp-block-image img{height:100%;margin:0}
+.showroom-service .wp-block-image img{aspect-ratio:auto!important;min-height:220px}
+.showroom-service-text{padding:clamp(24px,3vw,40px)}
+.showroom-service-text p.has-text-color:not(.has-accent-color){max-width:60ch}
+.showroom-list a{text-decoration:underline;text-decoration-color:var(--wp--preset--color--subtle)}
+.showroom-list a:hover{text-decoration-color:var(--wp--preset--color--accent)}
+.showroom-detail p{margin:0}
+
+/* Tables */
+.wp-block-table.showroom-fin-table{margin:32px 0 0;overflow-x:auto}
+.wp-block-table.showroom-fin-table table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;border:1px solid var(--wp--preset--color--line);border-radius:10px;background:var(--wp--preset--color--surface);font-size:15px}
+.wp-block-table.showroom-fin-table th,.wp-block-table.showroom-fin-table td{border:0;border-bottom:1px solid var(--wp--preset--color--line);padding:14px 16px;text-align:left}
+.wp-block-table.showroom-fin-table thead{border-bottom:0}
+.wp-block-table.showroom-fin-table thead th{font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--wp--preset--color--subtle)}
+.wp-block-table.showroom-fin-table th:last-child,.wp-block-table.showroom-fin-table td:last-child{text-align:right}
+.wp-block-table.showroom-fin-table tbody td:last-child{font-family:var(--wp--preset--font-family--display);font-size:22px;font-weight:800;color:var(--wp--preset--color--accent)}
+.wp-block-table.showroom-fin-table tbody tr:last-child td{border-bottom:0}
+.wp-block-table.showroom-hours{margin:0}
+.wp-block-table.showroom-hours table{width:100%;border-collapse:collapse;font-size:16px}
+.wp-block-table.showroom-hours td{border:0;border-bottom:1px solid var(--wp--preset--color--line);padding:10px 0;text-align:left}
+.wp-block-table.showroom-hours td:last-child{text-align:right;font-weight:700}
+.wp-block-table.showroom-hours tr:last-child td{border-bottom:0}
+
+/* Footer */
+footer .wp-block-group a:hover{color:var(--wp--preset--color--accent)}
+
+@media (max-width:760px){
+body .showroom-header-phone.showroom-header-phone{display:none}
+.wp-site-blocks .wp-block-cover.showroom-hero{min-height:0}
+.showroom-service .wp-block-image img{aspect-ratio:4/3!important;height:auto}
+}
+
+@media (prefers-reduced-motion:reduce){
+.showroom-car{transition:none}
+.showroom-car:hover{transform:none}
+}

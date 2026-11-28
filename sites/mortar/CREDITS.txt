@@ -1,0 +1,17 @@
+Ridgeway Homes starter site: credits and licences
+
+Business
+Ridgeway Homes, Wheatley Rise, its houses, plots, prices, people, reviews,
+registration numbers and addresses are fictional and made up for this demo.
+
+Images (images/*.svg) and screenshot.webp
+Drawn for Pumpmedya Sites by Pumpmedya as placeholder illustrations.
+Copyright 2026 Pumpmedya. Licensed under the GNU GPL v2 or later, like the
+rest of the plugin. Replace them with your own photographs.
+
+Fonts (shared font library, sites/_fonts/playfair-display and sites/_fonts/lato)
+Playfair Display, Copyright 2017 The Playfair Display Project Authors, SIL
+Open Font License 1.1.
+Lato, Copyright (c) 2010-2011 by tyPoland Lukasz Dziedzic with Reserved Font
+Name "Lato", SIL Open Font License 1.1. Full licence text in each font
+folder's OFL.txt.

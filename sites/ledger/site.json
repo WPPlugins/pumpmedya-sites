@@ -1,0 +1,18 @@
+{
+	"slug": "ledger",
+	"name": "Arden & Rowe",
+	"sector": "Accountancy",
+	"description": "A chartered accountancy firm that publishes its fees: a worked fee ledger, a full schedule of services with a price on every line, named partners and short notes with real numbers.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "services-and-fees", "title": "Services and fees", "pattern": "services-and-fees", "front": false },
+		{ "slug": "insights", "title": "Insights", "pattern": "insights", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "services-and-fees", "insights", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

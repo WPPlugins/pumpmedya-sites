@@ -1,0 +1,14 @@
+Fenwick Autos (Pitstop) starter site: credits and licences
+
+Business
+Fenwick Autos, its staff, prices, invoices, reviews, registration numbers and
+address are fictional and made up for this demo.
+
+Images (images/*.svg) and screenshot.webp
+Drawn for Pumpmedya Sites by Pumpmedya as placeholder illustrations.
+Copyright 2026 Pumpmedya. Licensed under the GNU GPL v2 or later, like the
+rest of the plugin. Replace them with your own photographs.
+
+Fonts (shared font library, sites/_fonts/saira-condensed and sites/_fonts/saira)
+Saira Condensed and Saira, Copyright 2020 The Saira Project Authors, SIL Open
+Font License 1.1. Full licence text in each font folder's OFL.txt.

@@ -1,0 +1,116 @@
+/*
+ * Lease starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Lease is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1;border-width:0 0 1px 0}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:60ch}
+.wp-block-image.aligncenter,.lease-home .wp-block-image,.lease-person .wp-block-image,.lease-card .wp-block-image{margin:0}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible,:where(.wp-site-blocks) summary:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--contrast);text-decoration:underline;text-decoration-color:var(--wp--preset--color--sand);text-decoration-thickness:3px;text-underline-offset:10px}
+
+/* Lists with ticks and dots */
+.wp-block-list.lease-ticks,.wp-block-list.lease-dots{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.lease-ticks li,.lease-dots li{position:relative;margin:0;padding-left:24px}
+.lease-ticks li::before{content:"";position:absolute;left:0;top:0.55em;width:12px;height:6px;border-left:2.5px solid var(--wp--preset--color--sand-deep);border-bottom:2.5px solid var(--wp--preset--color--sand-deep);transform:rotate(-45deg)}
+.lease-ticks-teal li::before{width:13px;height:7px;border-color:var(--wp--preset--color--accent)}
+.lease-dots{gap:6px}
+.lease-dots li{padding-left:18px}
+.lease-dots li::before{content:"";position:absolute;left:0;top:0.65em;width:7px;height:7px;border-radius:50%;background:var(--wp--preset--color--sand-deep)}
+
+/* Hero */
+.lease-hero{background:linear-gradient(90deg,#fff 0 54%,var(--wp--preset--color--sand) 54% calc(54% + 1px),var(--wp--preset--color--sand-soft) calc(54% + 1px) 100%)}
+.lease-hero h1 em{font-style:normal;color:var(--wp--preset--color--accent)}
+.lease-hero p.has-lead-font-size{font-size:19px;max-width:480px}
+.lease-switch{overflow:hidden;box-shadow:0 30px 60px -34px rgba(29,43,50,0.45)}
+.wp-block-details.lease-tab{margin:0}
+.wp-block-details.lease-tab summary{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 20px;cursor:pointer;list-style:none;background:var(--wp--preset--color--surface);border-bottom:3px solid transparent;font-family:var(--wp--preset--font-family--display);font-weight:600;font-size:15px;color:var(--wp--preset--color--muted)}
+.wp-block-details.lease-tab summary::-webkit-details-marker{display:none}
+.wp-block-details.lease-tab summary::after{content:"";flex:none;width:8px;height:8px;border-right:2.5px solid var(--wp--preset--color--accent);border-bottom:2.5px solid var(--wp--preset--color--accent);transform:rotate(45deg);margin-top:-4px}
+.wp-block-details.lease-tab[open] summary{background:#fff;color:var(--wp--preset--color--contrast);border-bottom-color:var(--wp--preset--color--accent)}
+.wp-block-details.lease-tab[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+.wp-block-details.lease-tab>:not(summary){margin-left:26px;margin-right:26px}
+.wp-block-details.lease-tab>:nth-child(2){margin-top:22px}
+.wp-block-details.lease-tab>:last-child{margin-bottom:26px}
+
+/* Stats */
+.lease-stats .wp-block-group.is-layout-grid>.wp-block-group+.wp-block-group{padding-left:18px;border-left:1px solid rgba(255,255,255,0.28)}
+
+/* Fee tiers, steps, reviews, cards */
+.lease-tier{align-self:start}
+.lease-tier .wp-block-buttons,.lease-tier .wp-block-button,.lease-tier .wp-block-button__link{width:100%;box-sizing:border-box}
+.lease-tier-featured{box-shadow:0 26px 50px -32px rgba(19,124,139,0.7)}
+.lease-num{display:grid;place-items:center;width:42px;height:42px;margin:0 0 6px;border-radius:12px;background:var(--wp--preset--color--sand)}
+.lease-review{border-top-width:4px!important;border-top-color:var(--wp--preset--color--accent)!important}
+.lease-home,.lease-person,.lease-card,.lease-check{overflow:hidden}
+.lease-home .lease-rent{white-space:nowrap}
+.lease-home .lease-rent mark{font-size:13px;font-weight:600}
+.lease-chips p{margin:0}
+
+/* Tabs on the services page: both panels open, the summary acts as the tab heading */
+.wp-block-details.lease-tabpanel{margin:0 0 56px}
+.wp-block-details.lease-tabpanel>summary{display:inline-flex;align-items:center;gap:12px;padding:11px 22px;cursor:pointer;list-style:none;border:1px solid var(--wp--preset--color--line);border-radius:999px;background:var(--wp--preset--color--accent);color:var(--wp--preset--color--base);font-family:var(--wp--preset--font-family--display);font-weight:600;font-size:15px}
+.wp-block-details.lease-tabpanel>summary::-webkit-details-marker{display:none}
+.wp-block-details.lease-tabpanel:last-child{margin-bottom:0}
+
+/* Questions */
+.wp-block-details.lease-faq{margin:0;padding:0 20px;background:#fff;border:1px solid var(--wp--preset--color--line);border-radius:10px}
+.wp-block-details.lease-faq summary{position:relative;padding:18px 30px 18px 0;cursor:pointer;list-style:none;font-family:var(--wp--preset--font-family--display);font-weight:600;font-size:17px}
+.wp-block-details.lease-faq summary::-webkit-details-marker{display:none}
+.wp-block-details.lease-faq summary::after{content:"";position:absolute;right:4px;top:25px;width:9px;height:9px;border-right:2.5px solid var(--wp--preset--color--accent);border-bottom:2.5px solid var(--wp--preset--color--accent);transform:rotate(45deg)}
+.wp-block-details.lease-faq[open] summary::after{top:28px;transform:rotate(-135deg)}
+.wp-block-details.lease-faq>p{margin:0 0 20px;max-width:78ch}
+
+/* Page header */
+.lease-page h1{max-width:20ch}
+.lease-note{margin-top:14px}
+
+/* Tables */
+.wp-block-table.lease-compare,.wp-block-table.lease-fees{margin:0;overflow-x:auto;border:1px solid var(--wp--preset--color--line);border-radius:16px;background:#fff}
+.wp-block-table.lease-compare table,.wp-block-table.lease-fees table{width:100%;border-collapse:collapse;border:0}
+.wp-block-table.lease-compare table{min-width:620px}
+.wp-block-table.lease-fees table{min-width:560px}
+.lease-compare th,.lease-compare td,.lease-fees th,.lease-fees td{border:0;border-bottom:1px solid var(--wp--preset--color--line);text-align:left;vertical-align:top}
+.lease-compare thead th{padding:16px 18px;background:var(--wp--preset--color--surface);font-family:var(--wp--preset--font-family--display);font-size:13px;font-weight:600;color:var(--wp--preset--color--contrast)}
+.lease-compare thead th:not(:first-child){width:150px;text-align:center}
+.lease-compare tbody th{padding:13px 18px;font-size:15px;font-weight:400;color:var(--wp--preset--color--muted)}
+.lease-compare tbody td{padding:13px 18px;font-size:14px;text-align:center;color:var(--wp--preset--color--muted)}
+.lease-compare tbody tr:last-child th,.lease-compare tbody tr:last-child td,.lease-fees tbody tr:last-child td{border-bottom:0}
+.lease-fees thead th{padding:14px 18px;background:var(--wp--preset--color--surface);font-family:var(--wp--preset--font-family--display);font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--wp--preset--color--subtle)}
+.lease-fees tbody td{padding:15px 18px;font-size:15px}
+.lease-fees tbody td:first-child{font-weight:700;white-space:nowrap}
+.lease-fees tbody td:nth-child(2){font-family:var(--wp--preset--font-family--display);font-weight:600;white-space:nowrap;color:var(--wp--preset--color--accent-deep)}
+.lease-fees tbody td:last-child{color:var(--wp--preset--color--muted)}
+.wp-block-table.lease-compare table thead,.wp-block-table.lease-fees table thead{border-bottom:0}
+.wp-block-table.lease-pairs{margin:0}
+.lease-pairs table{width:100%;border-collapse:collapse;border:0}
+.lease-pairs td{padding:9px 0;border:0;border-bottom:1px dashed var(--wp--preset--color--line);font-size:15px;color:var(--wp--preset--color--muted)}
+.lease-pairs tr:last-child td{border-bottom:0}
+.lease-pairs td:last-child{text-align:right;font-weight:700;white-space:nowrap;color:var(--wp--preset--color--contrast)}
+.lease-pairs td a{color:var(--wp--preset--color--accent-deep);text-decoration:underline}
+
+/* Buttons that sit on the mobile call bar */
+body .lease-callbar.lease-callbar{display:none}
+.lease-callbar p:first-child a,.lease-callbar p:first-child a:hover,.lease-callbar p:first-child a:focus,.lease-callbar p:last-child a,.lease-callbar p:last-child a:hover,.lease-callbar p:last-child a:focus{color:var(--wp--preset--color--base)}
+
+@media (max-width:781px){
+.lease-hero{background:linear-gradient(180deg,#fff 0 55%,var(--wp--preset--color--sand-soft) 55% 100%)}
+}
+@media (max-width:760px){
+.lease-stats .wp-block-group.is-layout-grid{grid-template-columns:1fr 1fr!important}
+.lease-stats .wp-block-group.is-layout-grid>.wp-block-group:nth-child(odd){padding-left:0;border-left:0}
+body .lease-header-book.lease-header-book{display:none}
+body .lease-callbar.lease-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45}
+.lease-callbar p{margin:0;padding:0}
+.lease-callbar a{display:block;padding:17px 10px;text-decoration:none}
+body:has(.lease-callbar){padding-bottom:58px}
+}

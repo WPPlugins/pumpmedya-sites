@@ -1,0 +1,110 @@
+/*
+ * Radley Heating (Spanner) starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Spanner is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:62ch}
+.spanner-page-head h1{max-width:20ch}
+.spanner-hero h1{max-width:15ch}
+.spanner-hero{position:relative;overflow:hidden;background-image:radial-gradient(circle at 92% -8%,rgba(255,204,0,0.16),rgba(255,204,0,0) 38%)}
+.spanner-hero .has-lead-font-size{max-width:46ch}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--base);text-decoration:underline;text-decoration-color:var(--wp--preset--color--accent);text-decoration-thickness:3px;text-underline-offset:10px}
+.wp-block-navigation .wp-block-navigation-item__content:hover{text-decoration:underline;text-decoration-color:var(--wp--preset--color--accent);text-decoration-thickness:3px;text-underline-offset:10px}
+.wp-block-separator{opacity:1}
+main p a:not(.wp-element-button){text-decoration:underline}
+
+/* Pulsing dots (the live strip in the header and the control room) */
+.spanner-dot{width:9px;height:9px;min-height:0;flex:none;border-radius:50%;background:var(--wp--preset--color--navy);animation:spanner-pulse 2.2s ease-in-out infinite}
+.spanner-dot-live{width:10px;height:10px;background:var(--wp--preset--color--ok);box-shadow:0 0 0 4px rgba(23,178,106,0.18)}
+@keyframes spanner-pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.35;transform:scale(0.8)}}
+
+/* Cards: a yellow rule on the left */
+.spanner-card{overflow:hidden;border-left:5px solid var(--wp--preset--color--accent)!important;transition:transform 0.18s ease,box-shadow 0.18s ease}
+.spanner-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(13,27,61,0.14)}
+.spanner-card .wp-block-image{margin:0}
+.spanner-chip{border-left:4px solid var(--wp--preset--color--accent)!important}
+
+/* Call-out cards: picture with the tag on top and the job pinned to the bottom */
+.wp-block-cover.spanner-job{min-height:0;aspect-ratio:4/5;padding:0;border-radius:4px;overflow:hidden;align-items:stretch}
+.spanner-job .wp-block-cover__inner-container{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;align-self:stretch;width:100%;padding:14px 16px 16px;box-sizing:border-box}
+.spanner-job .wp-block-cover__inner-container>*{margin-left:0!important;margin-right:0!important}
+.spanner-job .wp-block-cover__inner-container>.wp-block-group:first-child{width:max-content;max-width:100%}
+.spanner-job .wp-block-cover__inner-container>.wp-block-group:last-child{width:100%}
+.spanner-job .wp-block-cover__image-background{transition:transform 0.45s ease}
+.spanner-job:hover .wp-block-cover__image-background{transform:scale(1.05)}
+
+/* Photo strip: no block gap above, it sits flush under the hero */
+.wp-site-blocks .wp-block-cover.spanner-strip{margin-block-start:0;margin-block-end:0}
+.wp-block-cover.spanner-strip{padding:0;align-items:flex-end;justify-content:flex-start}
+.spanner-strip .wp-block-cover__inner-container{width:auto;max-width:none;margin:0}
+
+/* Steps */
+.spanner-step-number{display:grid;place-items:center;width:40px;height:40px;padding:0}
+.spanner-step-number p{margin:0}
+
+/* Accordions: fault picker and questions */
+.spanner-faults{border:2px solid var(--wp--preset--color--navy);border-radius:4px;overflow:hidden}
+.spanner-fault{border:0;border-bottom:1px solid #1d2740;margin:0}
+.spanner-fault:last-child{border-bottom:0}
+.spanner-fault>summary{background:var(--wp--preset--color--navy);color:var(--wp--preset--color--on-navy);font-weight:600;font-size:16px;padding:17px 20px;cursor:pointer;transition:background 0.15s ease,color 0.15s ease}
+.spanner-fault>summary:hover{background:#14264a;color:var(--wp--preset--color--base)}
+.spanner-fault[open]>summary{background:var(--wp--preset--color--accent);color:var(--wp--preset--color--navy)}
+.spanner-fault>:not(summary){margin-left:32px;margin-right:32px}
+.spanner-fault>summary+*{margin-top:26px}
+.spanner-fault>:last-child{margin-bottom:30px}
+.spanner-faq{border:0;border-bottom:1px solid var(--wp--preset--color--line);margin:0}
+.spanner-faq>summary{font-weight:700;font-size:19px;padding:20px 0;cursor:pointer;color:var(--wp--preset--color--contrast)}
+.spanner-faq>:not(summary){max-width:78ch}
+.spanner-faq>:last-child{margin-bottom:22px}
+
+/* Price table */
+.wp-block-table.spanner-prices{margin:0;overflow-x:auto}
+.spanner-prices table{border-collapse:collapse;min-width:640px;font-size:16px}
+.spanner-prices th,.spanner-prices td{border:0;border-bottom:1px solid var(--wp--preset--color--line);padding:16px 16px 16px 0;text-align:left;vertical-align:top}
+.spanner-prices thead{border-bottom:0}
+.spanner-prices thead th{padding:0 16px 12px 0;border-bottom:3px solid var(--wp--preset--color--navy);font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--wp--preset--color--subtle)}
+.spanner-prices tbody tr:hover{background:var(--wp--preset--color--surface)}
+.spanner-prices tbody td:first-child{font-weight:700;width:34%}
+.spanner-prices tbody td:nth-child(2),.spanner-prices tbody td:nth-child(3){font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.spanner-prices tbody td:nth-child(2){color:var(--wp--preset--color--navy)}
+.spanner-prices tbody td:nth-child(4){color:var(--wp--preset--color--muted);font-size:15px}
+.spanner-prices figcaption{margin:16px 0 0;font-size:15px;text-align:left;color:var(--wp--preset--color--muted)}
+
+/* Service rows: the anchor sits clear of the header */
+.spanner-row{scroll-margin-top:130px}
+
+/* Header and call bar */
+body .spanner-callbar.spanner-callbar{display:none}
+.spanner-callbar p{margin:0;padding:0}
+.spanner-callbar p:first-child a,.spanner-callbar p:first-child a:hover,.spanner-callbar p:first-child a:focus{color:var(--wp--preset--color--navy)}
+.spanner-callbar p:last-child a,.spanner-callbar p:last-child a:hover,.spanner-callbar p:last-child a:focus{color:var(--wp--preset--color--whatsapp-ink)}
+.spanner-callbar a{display:block;padding:20px 12px;text-decoration:none}
+
+@media (max-width:760px){
+body .spanner-header-call.spanner-header-call{display:none}
+body .spanner-callbar.spanner-callbar{display:grid;grid-template-columns:1.3fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:45}
+body:has(.spanner-callbar){padding-bottom:64px}
+.wp-block-cover.spanner-strip{min-height:200px}
+.spanner-fault>:not(summary){margin-left:20px;margin-right:20px}
+}
+@media (max-width:620px){
+.spanner-util-area{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+.spanner-dot{animation:none}
+.spanner-card,.spanner-job .wp-block-cover__image-background{transition:none}
+.spanner-card:hover{transform:none}
+.spanner-job:hover .wp-block-cover__image-background{transform:none}
+}
+
+.spanner-gas-safe{width:fit-content}

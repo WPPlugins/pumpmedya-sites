@@ -1,0 +1,37 @@
+{
+	"name": "Source Sans 3",
+	"fontFamily": "Source Sans 3",
+	"license": "OFL-1.1",
+	"fontFace": [
+		{
+			"fontFamily": "Source Sans 3",
+			"fontStyle": "normal",
+			"fontWeight": "400",
+			"fontDisplay": "swap",
+			"src": [
+				"file:./source-sans-3-latin-400-normal.woff2"
+			],
+			"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+		},
+		{
+			"fontFamily": "Source Sans 3",
+			"fontStyle": "normal",
+			"fontWeight": "600",
+			"fontDisplay": "swap",
+			"src": [
+				"file:./source-sans-3-latin-600-normal.woff2"
+			],
+			"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+		},
+		{
+			"fontFamily": "Source Sans 3",
+			"fontStyle": "normal",
+			"fontWeight": "700",
+			"fontDisplay": "swap",
+			"src": [
+				"file:./source-sans-3-latin-700-normal.woff2"
+			],
+			"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+		}
+	]
+}

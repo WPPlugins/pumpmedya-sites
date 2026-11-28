@@ -1,0 +1,132 @@
+/*
+ * Ridgeway Homes starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Ridgeway Homes is the imported site and its theme is active (after the
+ * global styles, so it can refine them). Kept out of Global Styles because
+ * WordPress removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1;border-width:0 0 1px 0}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:62ch;font-weight:300}
+.wp-block-heading mark em{font-style:italic}
+.wp-block-button.is-style-outline .wp-block-button__link:hover,.wp-block-button.is-style-outline .wp-block-button__link:focus{background-color:var(--wp--preset--color--green);color:#fff;border-color:var(--wp--preset--color--green)}
+.wp-block-button__link.has-stone-background-color:hover,.wp-block-button__link.has-stone-background-color:focus{background-color:var(--wp--preset--color--accent);color:var(--wp--preset--color--contrast)}
+.has-green-background-color .wp-block-button.is-style-outline .wp-block-button__link.has-base-color:hover,.has-green-background-color .wp-block-button.is-style-outline .wp-block-button__link.has-base-color:focus{background-color:#fff;border-color:#fff;color:var(--wp--preset--color--green)}
+.wp-block-button__link{transition:background-color 0.18s ease,color 0.18s ease,border-color 0.18s ease}
+.mortar-lg .wp-block-button__link{padding:18px 32px;font-size:13px}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--green);border-bottom:1px solid var(--wp--preset--color--stone);padding-bottom:4px}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible,:where(.wp-site-blocks) summary:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+header.wp-block-template-part{position:sticky;top:0;z-index:40}
+body.admin-bar header.wp-block-template-part{top:32px}
+.has-green-background-color h1,.has-green-background-color h2,.has-green-background-color h3{color:inherit}
+.mortar-page h1{max-width:20ch}
+.mortar-band-text p{max-width:52ch}
+.wp-block-group.mortar-plan,.wp-block-group[id]{scroll-margin-top:90px}
+
+/* Hero facts rail, incentives and cards */
+.mortar-facts{border:1px solid var(--wp--preset--color--line);border-top:0;overflow:hidden}
+.mortar-facts>.pp-grid,.mortar-incent>.pp-grid{margin:0}
+.mortar-incent{margin-top:var(--wp--preset--spacing--50);background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.18)}
+.mortar-card{overflow:hidden}
+.mortar-card .wp-block-image,.mortar-gal .wp-block-image{margin:0}
+
+/* Plot availability and travel tables */
+.wp-block-table.mortar-plots,.wp-block-table.mortar-travel{margin:var(--wp--preset--spacing--50) 0 0}
+.wp-block-table.mortar-plots{overflow-x:auto;background:var(--wp--preset--color--base);border:1px solid var(--wp--preset--color--line);border-radius:3px}
+.wp-block-table.mortar-plots table{border-collapse:collapse;width:100%;min-width:720px;font-size:15px}
+.wp-block-table.mortar-plots table th,.wp-block-table.mortar-plots table td,.wp-block-table.mortar-travel table th,.wp-block-table.mortar-travel table td{border:0;border-bottom:1px solid var(--wp--preset--color--line);padding:15px 20px;text-align:left;vertical-align:middle}
+.wp-block-table.mortar-plots table thead,.wp-block-table.mortar-travel table thead{border-bottom:0}
+.wp-block-table.mortar-plots table thead th,.wp-block-table.mortar-travel table thead th{padding-top:12px;padding-bottom:12px;font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--wp--preset--color--subtle)}
+.wp-block-table.mortar-plots tbody th{width:76px;font-family:var(--wp--preset--font-family--display);font-size:20px;font-weight:500;color:var(--wp--preset--color--green)}
+.wp-block-table.mortar-plots tbody tr:hover{background:var(--wp--preset--color--surface)}
+.wp-block-table.mortar-plots tbody td:nth-child(5){font-size:14px;color:var(--wp--preset--color--muted)}
+.wp-block-table.mortar-plots tbody td:nth-child(6){font-weight:700;white-space:nowrap}
+.wp-block-table.mortar-plots tbody tr:last-child th,.wp-block-table.mortar-plots tbody tr:last-child td,.wp-block-table.mortar-travel tbody tr:last-child th,.wp-block-table.mortar-travel tbody tr:last-child td{border-bottom:0}
+.wp-block-table.mortar-plots td:last-child mark{display:inline-block;padding:6px 11px;border-radius:100px;font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;white-space:nowrap}
+.wp-block-table.mortar-plots td:last-child mark[style*="transparent"]{box-shadow:inset 0 0 0 1px var(--wp--preset--color--line)}
+.wp-block-table.mortar-plots figcaption,.wp-block-table.mortar-travel figcaption{margin:0;padding:14px 20px;font-size:13px;text-align:left;color:var(--wp--preset--color--subtle)}
+.wp-block-table.mortar-plots figcaption{background:var(--wp--preset--color--surface);border-top:1px solid var(--wp--preset--color--line)}
+.wp-block-table.mortar-travel table{border-collapse:collapse;width:100%}
+.wp-block-table.mortar-travel table thead th{padding-left:0}
+.wp-block-table.mortar-travel table th,.wp-block-table.mortar-travel table td{padding:16px 0}
+.wp-block-table.mortar-travel table thead th:not(:first-child),.wp-block-table.mortar-travel table td{padding-left:16px}
+.wp-block-table.mortar-travel tbody th{font-size:13px;font-weight:400;line-height:1.5;color:var(--wp--preset--color--subtle)}
+.wp-block-table.mortar-travel tbody th strong{font-size:17px;font-weight:400;color:var(--wp--preset--color--contrast)}
+.wp-block-table.mortar-travel tbody td{font-family:var(--wp--preset--font-family--display);font-size:18px;color:var(--wp--preset--color--green);vertical-align:top}
+.wp-block-table.mortar-travel figcaption{padding-left:0}
+
+/* Specification and questions: details rows */
+.wp-block-details summary{cursor:pointer;list-style:none;position:relative}
+.wp-block-details summary::-webkit-details-marker{display:none}
+.mortar-spec{margin-top:var(--wp--preset--spacing--50);overflow:hidden}
+.wp-block-details.mortar-spec-row{margin:0;border-bottom:1px solid var(--wp--preset--color--line)}
+.wp-block-details.mortar-spec-row:last-child{border-bottom:0}
+.wp-block-details.mortar-spec-row summary{padding:18px 56px 18px 24px;font-size:14px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;background:var(--wp--preset--color--surface);color:var(--wp--preset--color--muted)}
+.wp-block-details.mortar-spec-row summary::after{content:"+";position:absolute;right:24px;top:50%;margin-top:-13px;font-size:22px;line-height:1.2;font-weight:400}
+.wp-block-details.mortar-spec-row[open] summary{background:var(--wp--preset--color--green);color:#fff}
+.wp-block-details.mortar-spec-row[open] summary::after{content:"\2212"}
+.wp-block-details.mortar-spec-row>.wp-block-list{margin:0;padding:28px 32px 32px}
+.mortar-dash{list-style:none;padding-left:0;display:grid;gap:14px}
+.mortar-dash li{position:relative;padding-left:26px}
+.mortar-dash li::before{content:"";position:absolute;left:0;top:0.7em;width:10px;height:1px;background:var(--wp--preset--color--accent)}
+.mortar-plan .mortar-dash{margin:18px 0 0;gap:8px}
+.mortar-plan .mortar-dash li{padding-left:18px}
+.mortar-plan .mortar-dash li::before{top:0.6em;width:6px;height:6px;background:var(--wp--preset--color--stone)}
+.mortar-faqs{max-width:900px}
+.wp-block-details.mortar-faq{margin:0;border-bottom:1px solid var(--wp--preset--color--line)}
+.wp-block-details.mortar-faq summary{padding:20px 40px 20px 0;font-family:var(--wp--preset--font-family--display);font-size:20px;line-height:1.3;color:var(--wp--preset--color--contrast)}
+.wp-block-details.mortar-faq summary:hover{color:var(--wp--preset--color--green)}
+.wp-block-details.mortar-faq summary::after{content:"+";position:absolute;right:0;top:50%;margin-top:-14px;font-family:var(--wp--preset--font-family--body);font-size:24px;line-height:1.2;color:var(--wp--preset--color--accent)}
+.wp-block-details.mortar-faq[open] summary::after{content:"\2212"}
+.wp-block-details.mortar-faq>p{margin:0;padding:0 40px 22px 0;max-width:82ch}
+
+/* Location pin over the aerial picture */
+.mortar-loc-map{position:relative;border-radius:3px;overflow:hidden}
+.mortar-pin{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);margin:0;padding:6px 10px;border-radius:100px;background:rgba(17,24,20,0.86);color:#fff;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;white-space:nowrap}
+.mortar-pin::before{content:"";position:absolute;left:50%;top:-26px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--wp--preset--color--green);border:3px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,0.35)}
+
+/* Cost rows, timeline and picture grid */
+.mortar-buy-row{display:grid;grid-template-columns:60px minmax(0,1fr) 260px;gap:32px;align-items:start}
+.mortar-buy-row>*,.mortar-buy-row p{margin:0}
+.mortar-time-row>:first-child{flex:0 0 110px;margin:0}
+.mortar-time-row>:last-child{margin:0}
+.mortar-gal{position:relative;overflow:hidden;border-radius:3px}
+.mortar-gal-cap{position:absolute;left:0;right:0;bottom:0;margin:0;padding:44px 16px 14px;background:linear-gradient(180deg,transparent,rgba(17,24,20,0.82));color:#fff;font-size:13px;letter-spacing:0.04em}
+
+/* Footer */
+.has-footer-text-color a:hover,.has-footer-text-color a:focus{color:#fff;text-decoration:underline}
+body .mortar-callbar.mortar-callbar{display:none}
+.mortar-callbar p:first-child a,.mortar-callbar p:first-child a:hover,.mortar-callbar p:first-child a:focus{color:var(--wp--preset--color--base)}
+.mortar-callbar p:last-child a,.mortar-callbar p:last-child a:hover,.mortar-callbar p:last-child a:focus{color:var(--wp--preset--color--contrast)}
+
+@media (max-width:820px){
+.mortar-buy-row{grid-template-columns:40px minmax(0,1fr);gap:20px 24px}
+.mortar-buy-row>.mortar-buy-fig{grid-column:2}
+.mortar-buy-fig p{text-align:left}
+}
+
+@media (max-width:760px){
+body .mortar-header-register.mortar-header-register{display:none}
+body .mortar-callbar.mortar-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45}
+.mortar-callbar p{margin:0;padding:0}
+.mortar-callbar a{display:block;padding:18px 8px;text-decoration:none}
+body:has(.mortar-callbar){padding-bottom:58px}
+.wp-block-table.mortar-travel table th,.wp-block-table.mortar-travel table td{padding-top:12px;padding-bottom:12px}
+.wp-block-details.mortar-spec-row>.wp-block-list{padding:22px 20px 26px}
+}
+
+@media (max-width:560px){
+.mortar-time-row{flex-wrap:wrap}
+.mortar-time-row>:first-child{flex-basis:100%}
+}
+.wp-block-group[style*="border-radius:999px"]{width:fit-content}
+.wp-block-table.mortar-plots table th,.wp-block-table.mortar-plots table td{white-space:nowrap}
+@media (max-width:599.98px){
+.mortar-facts>.pp-grid.pp-cols-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

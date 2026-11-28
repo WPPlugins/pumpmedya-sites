@@ -1,0 +1,118 @@
+/*
+ * Fenwick Autos (Pitstop) starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Pitstop is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1;border-width:0 0 1px 0}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:62ch}
+header.wp-block-template-part{position:sticky;top:0;z-index:40}
+.wp-block-navigation .wp-block-navigation-item__content{padding:5px 0;border-bottom:3px solid transparent}
+.wp-block-navigation .wp-block-navigation-item__content:hover{text-decoration:none;border-bottom-color:var(--wp--preset--color--accent)}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--contrast);text-decoration:none;border-bottom-color:var(--wp--preset--color--accent)}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible,:where(.wp-site-blocks) summary:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-background):hover{background-color:var(--wp--preset--color--contrast);color:var(--wp--preset--color--base)}
+.pitstop-band .wp-block-button.is-style-outline>.wp-block-button__link:hover{background-color:var(--wp--preset--color--base);color:var(--wp--preset--color--contrast);border-color:var(--wp--preset--color--base)}
+.pitstop-band p{opacity:0.9}
+
+/* Header strip: the DVSA line, today's hours and the phone */
+.pitstop-strip p{margin:0}
+.pitstop-strip a:hover{color:var(--wp--preset--color--accent);text-decoration:none}
+
+/* Hero: a red slab behind the corner */
+.pitstop-hero{position:relative;overflow:hidden}
+.pitstop-hero::before{content:"";position:absolute;top:-140px;right:-180px;width:640px;height:420px;background:var(--wp--preset--color--accent);opacity:0.08;transform:rotate(-12deg);pointer-events:none}
+.pitstop-hero>*{position:relative}
+.pitstop-hero h1 .has-accent-color{color:var(--wp--preset--color--accent)}
+.pitstop-hero .has-lead-font-size{max-width:46ch}
+
+/* Chequered rule, used once */
+.pitstop-flag{background-color:#fff;background-image:linear-gradient(45deg,#1b1b1b 25%,transparent 25%,transparent 75%,#1b1b1b 75%),linear-gradient(45deg,#1b1b1b 25%,transparent 25%,transparent 75%,#1b1b1b 75%);background-size:16px 16px;background-position:0 0,8px 8px}
+.pitstop-flag .wp-block-spacer{margin:0}
+
+/* Promise chips */
+.wp-block-list.pitstop-chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.pitstop-chips li{display:inline-flex;align-items:center;gap:8px;margin:0;padding:8px 14px;border:1px solid var(--wp--preset--color--line);border-radius:100px;background:var(--wp--preset--color--base);font-size:13px;font-weight:600;color:var(--wp--preset--color--muted)}
+.pitstop-chips li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--wp--preset--color--accent)}
+
+/* Booking card */
+.pitstop-booker{overflow:hidden}
+.pitstop-booker p{margin:0}
+.pitstop-plate{overflow:hidden;align-items:stretch}
+.pitstop-plate>.wp-block-group{align-self:stretch;display:flex;align-items:center}
+.pitstop-plate p{padding:0 12px}
+.pitstop-plate>.wp-block-group p{padding:0}
+
+/* Price board */
+.pitstop-board{overflow:hidden}
+.pitstop-board p,.pitstop-board h3{margin:0}
+.pitstop-board-row>:first-child{flex:1 1 0;min-width:0}
+.pitstop-board-row:hover{background:#262626}
+@media (max-width:560px){.pitstop-board-row h3{font-size:20px!important}.pitstop-board-row>p{font-size:26px!important}}
+
+/* Service cards: a picture strip on the left, text on the right */
+.pitstop-card{overflow:hidden;align-items:stretch;transition:border-color 0.18s ease,transform 0.18s ease}
+.pitstop-card:hover{border-color:var(--wp--preset--color--accent)!important;transform:translateY(-2px)}
+.pitstop-card>.wp-block-image{flex:0 0 132px;width:132px;margin:0}
+.pitstop-card>.wp-block-image img{width:100%;height:100%;aspect-ratio:auto!important;object-fit:cover}
+.pitstop-card-body{flex:1 1 0;min-width:0;display:flex;flex-direction:column}
+.pitstop-card-body>p{flex:1}
+.pitstop-card-body>.wp-block-group{margin-top:0}
+@media (max-width:460px){.pitstop-card{flex-wrap:wrap!important}.pitstop-card>.wp-block-image{flex:1 1 100%;width:100%}.pitstop-card>.wp-block-image img{aspect-ratio:16/9!important;height:auto}}
+
+/* Job cards: the tag sits on the picture */
+.pitstop-job{overflow:hidden}
+.pitstop-job-figure{position:relative;overflow:hidden}
+.pitstop-job-figure .wp-block-image{margin:0}
+.pitstop-job-figure img{transition:transform 0.4s ease}
+.pitstop-job:hover .pitstop-job-figure img{transform:scale(1.04)}
+.pitstop-job-tag{position:absolute;left:12px;top:12px;margin:0!important}
+.pitstop-job-tag p{margin:0}
+
+/* Reviews */
+.pitstop-review{border-left:4px solid var(--wp--preset--color--accent)!important}
+.pitstop-review p{margin:0}
+
+/* Form card */
+.pitstop-form{border-top:4px solid var(--wp--preset--color--accent)}
+
+/* Accordions */
+.pitstop-faqs{margin-bottom:0}
+.pitstop-faq{border:0;border-bottom:1px solid var(--wp--preset--color--line);margin:0}
+.pitstop-faq>summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-family:var(--wp--preset--font-family--display);font-size:19px;font-weight:700;letter-spacing:0.03em;text-transform:uppercase;cursor:pointer;list-style:none}
+.pitstop-faq>summary::-webkit-details-marker{display:none}
+.pitstop-faq>summary::after{content:"+";color:var(--wp--preset--color--accent);font-size:26px;line-height:1}
+.pitstop-faq[open]>summary::after{content:"\2212"}
+.pitstop-faq>:not(summary){max-width:76ch}
+.pitstop-faq>:last-child{margin-bottom:20px}
+
+/* Opening hours */
+.pitstop-hours{max-width:320px}
+.pitstop-hours p{margin:0}
+
+/* Sticky call bar (mobile) */
+body .pitstop-callbar.pitstop-callbar{display:none}
+.pitstop-callbar p:first-child a,.pitstop-callbar p:first-child a:hover,.pitstop-callbar p:first-child a:focus{color:var(--wp--preset--color--base)}
+.pitstop-callbar p:last-child a,.pitstop-callbar p:last-child a:hover,.pitstop-callbar p:last-child a:focus{color:var(--wp--preset--color--whatsapp-ink)}
+
+@media (max-width:620px){
+.pitstop-strip-hours{display:none}
+}
+@media (max-width:760px){
+body .pitstop-header-book.pitstop-header-book{display:none}
+body .pitstop-callbar.pitstop-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45}
+.pitstop-callbar p{margin:0;padding:0}
+.pitstop-callbar a{display:block;padding:18px;text-decoration:none}
+body:has(.pitstop-callbar){padding-bottom:60px}
+}
+@media (max-width:390px){
+.wp-block-button.wp-block-button .wp-block-button__link{width:100%;text-align:center}
+}

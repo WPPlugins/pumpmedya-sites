@@ -1,0 +1,18 @@
+{
+	"slug": "haven",
+	"name": "Haven",
+	"sector": "Care home",
+	"description": "A family owned care home with published weekly fees: a regulator rating card, six kinds of care from residential to live-in, a day in the life, four routes to paying for care, the people who run the home and a call or visit in two clicks.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about-us", "title": "About us", "pattern": "about-us", "front": false },
+		{ "slug": "our-care", "title": "Our care", "pattern": "our-care", "front": false },
+		{ "slug": "the-home", "title": "The home", "pattern": "the-home", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about-us", "our-care", "the-home", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

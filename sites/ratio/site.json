@@ -1,0 +1,18 @@
+{
+	"slug": "ratio",
+	"name": "Northline Accounting",
+	"sector": "Accountancy",
+	"description": "An online accountancy practice for founders and ecommerce businesses: three monthly plans with the price up front, a plan comparison table, a switching guide, a deadline list, client stories with the number that changed and named accountants.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "services", "title": "Services", "pattern": "services", "front": false },
+		{ "slug": "client-stories", "title": "Client stories", "pattern": "client-stories", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "services", "client-stories", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

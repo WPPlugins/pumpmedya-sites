@@ -1,0 +1,88 @@
+/*
+ * Haven starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Haven is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:44rem}
+:where(.wp-site-blocks) h1.wp-block-heading{max-width:18ch}
+.haven-hero h1.wp-block-heading{max-width:16ch}
+.haven-band-text h2.wp-block-heading{max-width:18ch}
+.haven-band-text p{max-width:46ch}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--navy);text-decoration:underline;text-decoration-color:var(--wp--preset--color--accent);text-decoration-thickness:2px;text-underline-offset:8px}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--accent-deep);outline-offset:3px;border-radius:4px}
+.haven-header-phone{margin:0}
+.haven-card{overflow:hidden;display:flex;flex-direction:column;transition:border-color 0.2s ease}
+.haven-card:hover{border-color:var(--wp--preset--color--accent)}
+.haven-card>.haven-card-body{flex:1}
+.haven-card .wp-block-image{margin:0}
+.haven-card .haven-grow{flex:1}
+.haven-card-body>p,.haven-card-body>h3{margin:0}
+.haven-ticks{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:9px}
+.haven-ticks li{position:relative;padding-left:30px}
+.haven-ticks li::before{content:"";position:absolute;left:4px;top:0.62em;width:11px;height:6px;border-left:2px solid var(--wp--preset--color--accent-deep);border-bottom:2px solid var(--wp--preset--color--accent-deep);transform:rotate(-45deg)}
+.haven-quote{position:relative}
+.haven-quote::before{content:"\201C";position:absolute;top:6px;left:22px;font-family:var(--wp--preset--font-family--display);font-size:76px;line-height:1;color:var(--wp--preset--color--accent);opacity:0.55}
+.haven-quote>p{position:relative}
+.haven-fees{overflow:hidden}
+.haven-fee,.haven-faq{border-bottom:1px solid var(--wp--preset--color--line)}
+.haven-fees>.haven-fee:last-child{border-bottom:0}
+.haven-fee>summary,.haven-faq>summary{display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;list-style:none;font-family:var(--wp--preset--font-family--display);font-weight:500;color:var(--wp--preset--color--navy)}
+.haven-fee>summary::-webkit-details-marker,.haven-faq>summary::-webkit-details-marker{display:none}
+.haven-fee>summary{padding:16px 22px;font-size:17px;background:var(--wp--preset--color--surface)}
+.haven-faq>summary{padding:20px 0;font-size:20px}
+.haven-fee>summary::after,.haven-faq>summary::after{content:"+";flex:none;font-size:24px;line-height:1;color:var(--wp--preset--color--accent-deep)}
+.haven-fee[open]>summary::after,.haven-faq[open]>summary::after{content:"\2212"}
+.haven-fee[open]>summary{background:var(--wp--preset--color--base);border-bottom:3px solid var(--wp--preset--color--accent)}
+.haven-fee>.wp-block-columns{padding:32px 34px 20px;margin:0}
+.haven-faq>p{margin:0;padding:0 0 22px;max-width:76ch}
+.haven-extras>.wp-block-group>p:last-child{white-space:nowrap}
+.haven-contact-list a{text-decoration:underline;text-underline-offset:3px}
+.haven-contact-list p{margin:0}
+.haven-hero .wp-block-image{position:relative}
+.haven-hero .wp-block-image img{width:100%;max-height:min(620px,62vh)}
+.haven-hero .wp-block-image::after{content:"";position:absolute;inset:-12px -12px 22px -12px;border:1px solid var(--wp--preset--color--accent);border-radius:232px 232px 22px 22px;pointer-events:none}
+.haven-hero-mgr{margin-top:-56px;margin-left:-28px;max-width:300px;position:relative}
+.haven-hero-mgr p{margin:0}
+.haven-avatar{width:54px;height:54px;flex:none;display:grid;place-items:center}
+.haven-avatar p{margin:0}
+.wp-block-details.haven-fee>summary:hover,.wp-block-details.haven-faq>summary:hover{color:var(--wp--preset--color--navy-deep)}
+body .haven-callbar.haven-callbar{display:none}
+.haven-callbar p:first-child a,.haven-callbar p:first-child a:hover,.haven-callbar p:first-child a:focus{color:var(--wp--preset--color--base)}
+.haven-callbar p:last-child a,.haven-callbar p:last-child a:hover,.haven-callbar p:last-child a:focus{color:var(--wp--preset--color--on-gold)}
+
+@media (max-width:1000px){
+.haven-header-phone{display:none}
+}
+
+@media (max-width:900px){
+.haven-hero-mgr{margin-left:0;margin-top:16px}
+.haven-fee>.wp-block-columns{padding:24px 22px 12px}
+}
+
+@media (max-width:760px){
+body .haven-header-book.haven-header-book{display:none}
+body .haven-callbar.haven-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45}
+.haven-callbar p{margin:0;padding:0}
+.haven-callbar a{display:block;padding:19px 10px;text-decoration:none}
+body:has(.haven-callbar){padding-bottom:64px}
+}
+
+@media (max-width:520px){
+.haven-hero-mgr{max-width:none}
+.haven-hero .wp-block-image::after{border-radius:162px 162px 22px 22px}
+img[style*="border-radius:220px"]{border-top-left-radius:150px!important}
+img[style*="border-radius:220px 220px"]{border-top-right-radius:150px!important}
+}
+
+@media (max-width:420px){
+.wp-block-buttons:not(.haven-header-book)>.wp-block-button,.wp-block-buttons:not(.haven-header-book)>.wp-block-button>.wp-block-button__link{width:100%;text-align:center}
+}

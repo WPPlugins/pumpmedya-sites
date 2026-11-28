@@ -1,0 +1,61 @@
+/*
+ * Marmara Bakery starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Marmara Bakery is the imported site and its theme is active (after the
+ * global styles, so it can refine them). Kept out of Global Styles because
+ * WordPress removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:56ch}
+.wp-block-heading mark em{font-style:italic}
+.wp-block-button.is-style-outline .wp-block-button__link:hover,.wp-block-button.is-style-outline .wp-block-button__link:focus{border-color:var(--wp--preset--color--contrast);background-color:var(--wp--preset--color--contrast);color:var(--wp--preset--color--base)}
+.wp-block-button__link.has-olive-background-color:hover,.wp-block-button__link.has-olive-background-color:focus{background-color:var(--wp--preset--color--olive-deep)}
+.wp-block-button__link.has-butter-background-color:hover,.wp-block-button__link.has-butter-background-color:focus{background-color:#ecc63f;color:var(--wp--preset--color--contrast)}
+.wp-block-navigation .current-menu-item{color:var(--wp--preset--color--accent)}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+header.wp-block-template-part{position:sticky;top:0;z-index:40}
+body.admin-bar header.wp-block-template-part{top:32px}
+.counter-open-text::before{content:"";display:inline-block;width:9px;height:9px;margin-right:8px;border-radius:50%;background:#9be15d;box-shadow:0 0 0 4px rgba(155,225,93,0.25)}
+.counter-hero-photo{margin:0}
+.counter-proof strong{margin-right:6px;font-family:var(--wp--preset--font-family--display);font-size:22px;font-weight:400;color:var(--wp--preset--color--accent)}
+.counter-card{overflow:hidden}
+.counter-card .wp-block-image{margin:0}
+.counter-card .wp-block-image img{border-radius:0}
+.counter-card .wp-block-group.is-nowrap>p:last-child{white-space:nowrap}
+.counter-menu-title{display:flex;align-items:center;gap:16px;font-size:30px}
+.counter-menu-title::after{content:"";flex:1;border-top:2px dotted var(--wp--preset--color--line)}
+.counter-masonry{columns:3;column-gap:14px}
+.counter-masonry>.wp-block-image{margin:0 0 14px;break-inside:avoid}
+.counter-masonry>.wp-block-image img{width:100%;height:auto}
+.wp-block-table.counter-board{margin:0}
+.wp-block-table.counter-board table{width:100%;border-collapse:collapse}
+.wp-block-table.counter-board td{padding:12px 0;border:0;border-bottom:1px dashed rgba(255,255,255,0.25);vertical-align:top;text-align:left}
+.wp-block-table.counter-board td:first-child{width:90px;padding-right:10px;font-size:11px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--wp--preset--color--on-olive-soft)}
+.wp-block-table.counter-board td:last-child{text-align:right;white-space:nowrap;font-family:var(--wp--preset--font-family--display);font-size:22px}
+.wp-block-table.counter-hours{margin:0;padding:22px 24px;background:var(--wp--preset--color--surface);border:1px solid var(--wp--preset--color--line);border-radius:16px}
+.wp-block-table.counter-hours table{width:100%;border-collapse:collapse}
+.wp-block-table.counter-hours td{padding:10px 0;border:0;border-bottom:1px dashed var(--wp--preset--color--line);text-align:left}
+.wp-block-table.counter-hours td:last-child{text-align:right;font-weight:800}
+.counter-details a{text-decoration:underline}
+body .counter-callbar.counter-callbar{display:none}
+.counter-callbar p:first-child a,.counter-callbar p:first-child a:hover,.counter-callbar p:first-child a:focus,.counter-callbar p:last-child a,.counter-callbar p:last-child a:hover,.counter-callbar p:last-child a:focus{color:var(--wp--preset--color--base);text-decoration:none}
+
+@media (max-width:900px){
+.counter-hero-photo img{border-radius:16px !important;aspect-ratio:4/3 !important}
+}
+@media (max-width:800px){
+.counter-masonry{columns:2}
+}
+@media (max-width:760px){
+body .counter-header-order.counter-header-order{display:none}
+body .counter-callbar.counter-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45}
+.counter-callbar p{margin:0;padding:0}
+.counter-callbar a{display:block;padding:16px 10px;text-decoration:none}
+body:has(.counter-callbar){padding-bottom:58px}
+}

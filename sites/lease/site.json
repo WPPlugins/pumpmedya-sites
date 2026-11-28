@@ -1,0 +1,18 @@
+{
+	"slug": "lease",
+	"name": "Lease",
+	"sector": "Letting agent",
+	"description": "An independent letting and property management agency: published landlord fees, a tenant cost table, a compliance checklist, homes to let and a repairs promise.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "services", "title": "Services", "pattern": "services", "front": false },
+		{ "slug": "to-let", "title": "To let", "pattern": "to-let", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "services", "to-let", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

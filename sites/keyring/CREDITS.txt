@@ -1,0 +1,16 @@
+Hartley & Bell starter site: credits and licences
+
+Business
+Hartley & Bell, its people, listings, prices, reviews and address are
+fictional and made up for this demo.
+
+Images (images/*.svg) and screenshot.webp
+Drawn for Pumpmedya Sites by Pumpmedya as placeholder illustrations.
+Copyright 2026 Pumpmedya. Licensed under the GNU GPL v2 or later, like the
+rest of the plugin. Replace them with your own photographs.
+
+Fonts (shared font library, sites/_fonts/outfit and sites/_fonts/source-sans-3)
+Outfit, Copyright 2021 The Outfit Project Authors, SIL Open Font License 1.1.
+Source Sans 3, Copyright 2010-2020 Adobe (http://www.adobe.com/), with
+Reserved Font Name "Source", SIL Open Font License 1.1. Full licence text in
+each font folder's OFL.txt.

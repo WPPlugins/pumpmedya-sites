@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="A storm damaged ridge being made safe, placeholder illustration">
+<title>A storm damaged ridge being made safe, placeholder illustration</title>
+<defs>
+<pattern id="sl" width="60" height="40" patternUnits="userSpaceOnUse"><rect width="60" height="40" fill="#3a3f47"/><path d="M0 39.5H60M0 19.5H60M29.5 0V20M0 20V40M59.5 20V40" stroke="#2a2e34" stroke-width="2.5" fill="none"/></pattern>
+<pattern id="pt" width="56" height="36" patternUnits="userSpaceOnUse"><rect width="56" height="36" fill="#a8452f"/><path d="M0 34Q14 22 28 34Q42 22 56 34" stroke="#8d3a28" stroke-width="5" fill="none"/><path d="M0 16Q14 4 28 16Q42 4 56 16" stroke="#8d3a28" stroke-width="5" fill="none"/></pattern>
+<pattern id="br" width="40" height="20" patternUnits="userSpaceOnUse"><rect width="40" height="20" fill="#b8322b"/><path d="M0 19H40M0 9H40M20 0V10M0 10V20" stroke="#8d231e" stroke-width="2.5" fill="none"/></pattern>
+<pattern id="wl" width="40" height="20" patternUnits="userSpaceOnUse"><rect width="40" height="20" fill="#c9a58a"/><path d="M0 19H40M0 9H40M20 0V10M0 10V20" stroke="#b08c72" stroke-width="2" fill="none"/></pattern>
+</defs>
+<rect width="1200" height="900" fill="#eceef0"/><circle cx="1030" cy="150" r="70" fill="#ffffff"/><path d="M120 170h190a30 30 0 0 0 0-60a40 40 0 0 0-75-8a34 34 0 0 0-115 68z" fill="#ffffff"/><path d="M0 900V560L600 200L1200 560V900Z" fill="url(#sl)"/><path d="M0 560L600 200L1200 560" stroke="#2a2e34" stroke-width="22" fill="none"/><g fill="#d3d7db"><rect x="470" y="330" width="60" height="36"/><rect x="530" y="294" width="60" height="36"/><rect x="590" y="330" width="60" height="36"/></g><path d="M440 560L640 360L860 560V720H440Z" fill="#b8322b" opacity="0.92"/><path d="M440 620H860M440 680H860M520 520V720M680 460V720M780 540V720" stroke="#8d231e" stroke-width="6"/><g stroke="#1a1c20" stroke-width="8"><path d="M120 900L330 420M190 900L400 420"/><path d="M150 800H225M178 700H253M206 600H281M234 500H309" stroke-width="6"/></g>
+</svg>

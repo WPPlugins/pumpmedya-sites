@@ -1,0 +1,46 @@
+/*
+ * Harbour starter site: styles that theme.json cannot express.
+ *
+ * Loaded by Pumpmedya Sites on the front end and in the editors while
+ * Harbour is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1;border-width:0 0 1px 0}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:58ch}
+.wp-block-table table{border-collapse:collapse}
+.wp-block-table table th,.wp-block-table table td{border:0;border-bottom:1px solid var(--wp--preset--color--line);padding:12px 18px;text-align:left}
+.wp-block-table table thead{border-bottom:0}
+.wp-block-table table thead th{font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--wp--preset--color--subtle)}
+.wp-block-table table tbody td:first-child{font-weight:700}
+.wp-block-table.harbour-catch{margin:0}
+.wp-block-table.harbour-catch table th,.wp-block-table.harbour-catch table td{padding:13px 20px;border-bottom:1px dashed var(--wp--preset--color--line);vertical-align:top;font-size:13px;line-height:1.5;font-weight:400;letter-spacing:0;text-transform:none;color:var(--wp--preset--color--muted)}
+.wp-block-table.harbour-catch table thead th{padding-top:10px;padding-bottom:10px;border-bottom:1px solid var(--wp--preset--color--line);font-size:11px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--wp--preset--color--subtle)}
+.wp-block-table.harbour-catch tbody th>strong:first-child,.wp-block-table.harbour-catch tbody th>s:first-child{display:inline-block;margin-bottom:2px;font-family:var(--wp--preset--font-family--display);font-size:17px;color:var(--wp--preset--color--contrast)}
+.wp-block-table.harbour-catch table tbody td{font-family:var(--wp--preset--font-family--display);font-size:16px;font-weight:700;white-space:nowrap;color:var(--wp--preset--color--navy)}
+.wp-block-table.harbour-catch s,.wp-block-table.harbour-catch tbody th>s:first-child{color:var(--wp--preset--color--subtle)}
+.wp-block-table.harbour-catch td mark{display:block;width:max-content;margin:6px 0 0 auto;padding:3px 8px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase}
+.wp-block-table.harbour-catch th mark{font-weight:700}
+.wp-block-table.harbour-catch figcaption{margin:0;padding:14px 20px 16px;font-size:13px;text-align:left;color:var(--wp--preset--color--subtle)}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--navy);text-decoration:underline;text-decoration-color:var(--wp--preset--color--accent);text-decoration-thickness:2px;text-underline-offset:8px}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+body .harbour-callbar.harbour-callbar{display:none}
+.harbour-callbar p:first-child a,.harbour-callbar p:first-child a:hover,.harbour-callbar p:first-child a:focus{color:var(--wp--preset--color--contrast)}
+.harbour-callbar p:last-child a,.harbour-callbar p:last-child a:hover,.harbour-callbar p:last-child a:focus{color:var(--wp--preset--color--base)}
+
+@media (max-width:760px){
+.wp-block-table table th,.wp-block-table table td{padding:10px 8px}
+.wp-block-table.harbour-catch table th,.wp-block-table.harbour-catch table td{padding:12px 14px}
+.wp-block-table.harbour-catch figcaption{padding:12px 14px 14px}
+body .harbour-header-book.harbour-header-book{display:none}
+body .harbour-callbar.harbour-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45}
+.harbour-callbar p{margin:0;padding:0}
+.harbour-callbar a{display:block;padding:17px 10px;text-decoration:none}
+body:has(.harbour-callbar){padding-bottom:58px}
+}

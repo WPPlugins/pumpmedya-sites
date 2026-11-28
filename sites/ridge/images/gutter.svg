@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="A new aluminium gutter run and downpipe, placeholder illustration">
+<title>A new aluminium gutter run and downpipe, placeholder illustration</title>
+<defs>
+<pattern id="sl" width="60" height="40" patternUnits="userSpaceOnUse"><rect width="60" height="40" fill="#3a3f47"/><path d="M0 39.5H60M0 19.5H60M29.5 0V20M0 20V40M59.5 20V40" stroke="#2a2e34" stroke-width="2.5" fill="none"/></pattern>
+<pattern id="pt" width="56" height="36" patternUnits="userSpaceOnUse"><rect width="56" height="36" fill="#a8452f"/><path d="M0 34Q14 22 28 34Q42 22 56 34" stroke="#8d3a28" stroke-width="5" fill="none"/><path d="M0 16Q14 4 28 16Q42 4 56 16" stroke="#8d3a28" stroke-width="5" fill="none"/></pattern>
+<pattern id="br" width="40" height="20" patternUnits="userSpaceOnUse"><rect width="40" height="20" fill="#b8322b"/><path d="M0 19H40M0 9H40M20 0V10M0 10V20" stroke="#8d231e" stroke-width="2.5" fill="none"/></pattern>
+<pattern id="wl" width="40" height="20" patternUnits="userSpaceOnUse"><rect width="40" height="20" fill="#c9a58a"/><path d="M0 19H40M0 9H40M20 0V10M0 10V20" stroke="#b08c72" stroke-width="2" fill="none"/></pattern>
+</defs>
+<rect width="1200" height="900" fill="#eceef0"/><path d="M0 0H1200V250L0 330Z" fill="url(#sl)"/><path d="M0 330L1200 250V300L0 380Z" fill="#ffffff"/><path d="M0 380L1200 300V345Q1200 372 1170 372L0 452Z" fill="#9aa1aa"/><path d="M0 395L1200 315" stroke="#b6bcc4" stroke-width="8"/><rect y="452" width="1200" height="448" fill="url(#wl)"/><rect x="290" y="380" width="60" height="520" fill="#9aa1aa"/><rect x="300" y="380" width="12" height="520" fill="#b6bcc4"/><rect x="278" y="560" width="84" height="14" fill="#5b616a"/><rect x="278" y="760" width="84" height="14" fill="#5b616a"/><path d="M290 880H350V900H290Z" fill="#2a2e34"/><rect x="640" y="580" width="150" height="190" fill="#d3d7db"/><path d="M715 580V770M640 675H790" stroke="#ffffff" stroke-width="10"/><rect x="630" y="770" width="170" height="16" fill="#b08c72"/>
+</svg>
