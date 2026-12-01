@@ -4,7 +4,7 @@ Tags: starter sites, block patterns, full site editing, import, block theme
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -85,6 +85,9 @@ Deleting the plugin removes only its own settings. The pages, menus, header, foo
 6. Riverside Physio, a starter site for a physiotherapy clinic.
 
 == Changelog ==
+
+= 1.0.1 =
+* Preview images of four starter sites (Practice, Keyring, Harvest, Crumb) now show the business name instead of "My WordPress Website".
 
 = 1.0.0 =
 * Initial release: starter site registry, importer, Appearance > Pumpmedya Sites screen, block patterns and WP-CLI commands.
