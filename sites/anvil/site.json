@@ -1,0 +1,18 @@
+{
+	"slug": "anvil",
+	"name": "Kestrel Precision",
+	"sector": "Precision engineering",
+	"description": "A CNC machining and fabrication subcontractor: key figures on a dark spec strip, capabilities with envelope and tolerance, the sectors served, five steps from RFQ to delivery, a machine park and a quote request page.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "capabilities", "title": "Capabilities", "pattern": "capabilities", "front": false },
+		{ "slug": "machine-park", "title": "Machine park", "pattern": "machine-park", "front": false },
+		{ "slug": "request-a-quote", "title": "Request a quote", "pattern": "request-a-quote", "front": false }
+	],
+	"menu": [ "home", "about", "capabilities", "machine-park", "request-a-quote" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

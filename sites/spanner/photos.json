@@ -1,0 +1,73 @@
+{
+	"set": "1",
+	"files": {
+		"bathrooms.webp": {
+			"bytes": 73500,
+			"sha256": "fa4595f13bb945565fc336979909911d80935a4c29109c56c04582619eae1c9f"
+		},
+		"boiler-installation.webp": {
+			"bytes": 107598,
+			"sha256": "6d888da407ed6d471aeaf9d38636bca6f8e7ac93f3097dd6babb7c4d7226835f"
+		},
+		"boiler-repair.webp": {
+			"bytes": 137126,
+			"sha256": "47c9bce9594ded1619b50c183aee1fb6d4d750f50add2659a01658e120731e68"
+		},
+		"condensate.webp": {
+			"bytes": 250128,
+			"sha256": "e21a77a770146403bc26e3d561a9ab1981613906b87b720f9916dd635215303f"
+		},
+		"cp12.webp": {
+			"bytes": 94414,
+			"sha256": "803d654da01482522e3711a7209936faa20313aa1240f5b4334df83b32738208"
+		},
+		"cylinder.webp": {
+			"bytes": 77450,
+			"sha256": "2c82c22b1bc93bd92784c7a7b48d806bf8ed41fb91000ceb63f8379934b053b4"
+		},
+		"emergency.webp": {
+			"bytes": 107860,
+			"sha256": "436e17ee397f9aea48ed9f1a1a854e015f8f318a4987146463c1c8006bb28f3c"
+		},
+		"hero.webp": {
+			"bytes": 79026,
+			"sha256": "95dd9e6f8f3cc2ac655f525078c70de26558f2df9d9ae5fa737c13240b8e1e26"
+		},
+		"landlords.webp": {
+			"bytes": 75984,
+			"sha256": "ffd17f1f0a3a62b058f1b811fe59ddeec421c7f04c4561e7e06c2898e34639a6"
+		},
+		"plumbing.webp": {
+			"bytes": 95020,
+			"sha256": "afe2b9feb2fb02b27a71633daa84857ba1a928a85f7c0e43fff358d107386728"
+		},
+		"power-flush.webp": {
+			"bytes": 127462,
+			"sha256": "4110e68b53a65cb5a67c96aab7540e488690c672ed90f8a13613fc5a0ecf7812"
+		},
+		"team-callum.webp": {
+			"bytes": 61122,
+			"sha256": "ac79b270a9171419ee14ce0a1deb87abf9ea28c81b48767e4fc0d57504b423b9"
+		},
+		"team-dan.webp": {
+			"bytes": 71070,
+			"sha256": "4970c592575ed92388e6eeac523f50a5097e9a7fffea2d6499c1a28ab5ab860b"
+		},
+		"team-marek.webp": {
+			"bytes": 61772,
+			"sha256": "7630512383cfc2f8cdf4755134045b0ef97bcb0a167cecce3662833fada07d61"
+		},
+		"team-priya.webp": {
+			"bytes": 55292,
+			"sha256": "b75092989e7961bf0f9e7c9ddf4c03c0beebaa048c769121c85bf1ad11b914eb"
+		},
+		"van.webp": {
+			"bytes": 154342,
+			"sha256": "432987081d3855b23123d0f9a359061881c45b8e9ded99c5122a5e4a3bcba090"
+		},
+		"workshop.webp": {
+			"bytes": 153458,
+			"sha256": "178565789d0b8b5783789886a35976fb23fa549f881cd3d752ebf9f62d79b011"
+		}
+	}
+}

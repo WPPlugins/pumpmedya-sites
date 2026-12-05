@@ -509,22 +509,22 @@ function pumppress_sites_showroom_cars() {
 	$automatic = __( 'Automatic', 'pumpmedya-sites' );
 
 	return array(
-		array( __( 'Volkswagen', 'pumpmedya-sites' ), __( 'Golf', 'pumpmedya-sites' ), __( '1.5 TSI Life 5dr', 'pumpmedya-sites' ), 2021, 17495, 28400, $petrol, $manual, 'YK21 HFD', __( 'Dolphin Grey', 'pumpmedya-sites' ), 'car-vw-golf.svg', true ),
-		array( __( 'BMW', 'pumpmedya-sites' ), __( '3 Series', 'pumpmedya-sites' ), __( '320d M Sport 4dr', 'pumpmedya-sites' ), 2020, 22990, 41200, $diesel, $automatic, 'LB70 XRT', __( 'Portimao Blue', 'pumpmedya-sites' ), 'car-bmw-3-series.svg', true ),
-		array( __( 'Ford', 'pumpmedya-sites' ), __( 'Fiesta', 'pumpmedya-sites' ), __( '1.0 EcoBoost ST-Line 5dr', 'pumpmedya-sites' ), 2019, 11250, 36900, $petrol, $manual, 'YS19 KLM', __( 'Frozen White', 'pumpmedya-sites' ), 'car-ford-fiesta.svg', true ),
-		array( __( 'Tesla', 'pumpmedya-sites' ), __( 'Model 3', 'pumpmedya-sites' ), __( 'Long Range AWD', 'pumpmedya-sites' ), 2021, 26750, 33100, $electric, $automatic, 'YA71 EVP', __( 'Pearl White', 'pumpmedya-sites' ), 'car-tesla-model-3.svg', true ),
-		array( __( 'Toyota', 'pumpmedya-sites' ), __( 'Yaris', 'pumpmedya-sites' ), __( '1.5 Hybrid Design 5dr', 'pumpmedya-sites' ), 2022, 16495, 18700, $hybrid, $automatic, 'YG22 TPH', __( 'Scarlet Flare', 'pumpmedya-sites' ), 'car-toyota-yaris.svg', false ),
-		array( __( 'Audi', 'pumpmedya-sites' ), __( 'A4 Avant', 'pumpmedya-sites' ), __( '2.0 TDI S line', 'pumpmedya-sites' ), 2019, 19750, 52300, $diesel, $automatic, 'BD69 AUD', __( 'Mythos Black', 'pumpmedya-sites' ), 'car-audi-a4-avant.svg', false ),
-		array( __( 'Mercedes-Benz', 'pumpmedya-sites' ), __( 'A-Class', 'pumpmedya-sites' ), __( 'A200 AMG Line 5dr', 'pumpmedya-sites' ), 2020, 20495, 30800, $petrol, $automatic, 'LK20 MBZ', __( 'Iridium Silver', 'pumpmedya-sites' ), 'car-mercedes-a-class.svg', false ),
-		array( __( 'Vauxhall', 'pumpmedya-sites' ), __( 'Corsa', 'pumpmedya-sites' ), __( '1.2 Turbo SRi 5dr', 'pumpmedya-sites' ), 2021, 12495, 22100, $petrol, $manual, 'YT21 VXC', __( 'Voltaic Blue', 'pumpmedya-sites' ), 'car-vauxhall-corsa.svg', false ),
-		array( __( 'Nissan', 'pumpmedya-sites' ), __( 'Qashqai', 'pumpmedya-sites' ), __( '1.3 DiG-T N-Connecta', 'pumpmedya-sites' ), 2020, 16995, 39400, $petrol, $manual, 'YN70 QSH', __( 'Gun Metallic', 'pumpmedya-sites' ), 'car-nissan-qashqai.svg', false ),
-		array( __( 'Kia', 'pumpmedya-sites' ), __( 'Sportage', 'pumpmedya-sites' ), __( '1.6 T-GDi GT-Line', 'pumpmedya-sites' ), 2022, 24495, 15900, $hybrid, $automatic, 'YK72 KSP', __( 'Penta Metal', 'pumpmedya-sites' ), 'car-kia-sportage.svg', false ),
-		array( __( 'MINI', 'pumpmedya-sites' ), __( 'Hatch', 'pumpmedya-sites' ), __( '1.5 Cooper Classic 3dr', 'pumpmedya-sites' ), 2019, 13250, 34600, $petrol, $manual, 'YM19 CPR', __( 'Chili Red', 'pumpmedya-sites' ), 'car-mini-hatch.svg', false ),
-		array( __( 'Skoda', 'pumpmedya-sites' ), __( 'Octavia Estate', 'pumpmedya-sites' ), __( '2.0 TDI SE L', 'pumpmedya-sites' ), 2021, 18995, 44700, $diesel, $automatic, 'YB21 SKO', __( 'Race Blue', 'pumpmedya-sites' ), 'car-skoda-octavia.svg', false ),
-		array( __( 'Hyundai', 'pumpmedya-sites' ), __( 'Kona Electric', 'pumpmedya-sites' ), __( '64kWh Premium', 'pumpmedya-sites' ), 2021, 19495, 27300, $electric, $automatic, 'YH21 KNA', __( 'Dive in Jeju', 'pumpmedya-sites' ), 'car-hyundai-kona.svg', false ),
-		array( __( 'Land Rover', 'pumpmedya-sites' ), __( 'Discovery Sport', 'pumpmedya-sites' ), __( '2.0 TD4 HSE', 'pumpmedya-sites' ), 2018, 21495, 58900, $diesel, $automatic, 'YD18 LRD', __( 'Fuji White', 'pumpmedya-sites' ), 'car-land-rover-discovery.svg', false ),
-		array( __( 'Honda', 'pumpmedya-sites' ), __( 'Civic', 'pumpmedya-sites' ), __( '1.0 VTEC Turbo SR 5dr', 'pumpmedya-sites' ), 2020, 15750, 31200, $petrol, $manual, 'YC20 HND', __( 'Sonic Grey', 'pumpmedya-sites' ), 'car-honda-civic.svg', false ),
-		array( __( 'Peugeot', 'pumpmedya-sites' ), __( '3008', 'pumpmedya-sites' ), __( '1.5 BlueHDi Allure', 'pumpmedya-sites' ), 2019, 14995, 47600, $diesel, $manual, 'YP19 PGT', __( 'Nera Black', 'pumpmedya-sites' ), 'car-peugeot-3008.svg', false ),
+		array( __( 'Family', 'pumpmedya-sites' ), __( 'hatchback', 'pumpmedya-sites' ), __( '1.5 petrol, 5 door', 'pumpmedya-sites' ), 2021, 17495, 28400, $petrol, $manual, 'YK21 HFD', __( 'Grey', 'pumpmedya-sites' ), 'car-family-hatchback.svg', true ),
+		array( __( 'Sports', 'pumpmedya-sites' ), __( 'saloon', 'pumpmedya-sites' ), __( '2.0 diesel, 4 door', 'pumpmedya-sites' ), 2020, 22990, 41200, $diesel, $automatic, 'LB70 XRT', __( 'Blue', 'pumpmedya-sites' ), 'car-sports-saloon.svg', true ),
+		array( __( 'Small', 'pumpmedya-sites' ), __( 'hatchback', 'pumpmedya-sites' ), __( '1.0 petrol, 5 door', 'pumpmedya-sites' ), 2019, 11250, 36900, $petrol, $manual, 'YS19 KLM', __( 'White', 'pumpmedya-sites' ), 'car-small-hatchback.svg', true ),
+		array( __( 'Electric', 'pumpmedya-sites' ), __( 'saloon', 'pumpmedya-sites' ), __( 'Long range, all-wheel drive', 'pumpmedya-sites' ), 2021, 26750, 33100, $electric, $automatic, 'YA71 EVP', __( 'White', 'pumpmedya-sites' ), 'car-electric-saloon.svg', true ),
+		array( __( 'City', 'pumpmedya-sites' ), __( 'hybrid', 'pumpmedya-sites' ), __( '1.5 hybrid, 5 door', 'pumpmedya-sites' ), 2022, 16495, 18700, $hybrid, $automatic, 'YG22 TPH', __( 'Red', 'pumpmedya-sites' ), 'car-city-hybrid.svg', false ),
+		array( __( 'Executive', 'pumpmedya-sites' ), __( 'estate', 'pumpmedya-sites' ), __( '2.0 diesel, estate', 'pumpmedya-sites' ), 2019, 19750, 52300, $diesel, $automatic, 'BD69 RTW', __( 'Black', 'pumpmedya-sites' ), 'car-executive-estate.svg', false ),
+		array( __( 'Premium', 'pumpmedya-sites' ), __( 'hatchback', 'pumpmedya-sites' ), __( '1.3 petrol, 5 door', 'pumpmedya-sites' ), 2020, 20495, 30800, $petrol, $automatic, 'LK20 FWN', __( 'Silver', 'pumpmedya-sites' ), 'car-premium-hatchback.svg', false ),
+		array( __( 'Sporty', 'pumpmedya-sites' ), __( 'supermini', 'pumpmedya-sites' ), __( '1.2 turbo petrol, 5 door', 'pumpmedya-sites' ), 2021, 12495, 22100, $petrol, $manual, 'YT21 JMC', __( 'Blue', 'pumpmedya-sites' ), 'car-sporty-supermini.svg', false ),
+		array( __( 'Family', 'pumpmedya-sites' ), __( 'crossover', 'pumpmedya-sites' ), __( '1.3 turbo petrol', 'pumpmedya-sites' ), 2020, 16995, 39400, $petrol, $manual, 'YN70 DKE', __( 'Grey', 'pumpmedya-sites' ), 'car-family-crossover.svg', false ),
+		array( __( 'Mid-size', 'pumpmedya-sites' ), __( 'SUV', 'pumpmedya-sites' ), __( '1.6 hybrid', 'pumpmedya-sites' ), 2022, 24495, 15900, $hybrid, $automatic, 'YK72 BLU', __( 'Grey', 'pumpmedya-sites' ), 'car-midsize-suv.svg', false ),
+		array( __( 'Three-door', 'pumpmedya-sites' ), __( 'hatchback', 'pumpmedya-sites' ), __( '1.5 petrol, 3 door', 'pumpmedya-sites' ), 2019, 13250, 34600, $petrol, $manual, 'YM19 WEV', __( 'Red', 'pumpmedya-sites' ), 'car-three-door-hatchback.svg', false ),
+		array( __( 'Family', 'pumpmedya-sites' ), __( 'estate', 'pumpmedya-sites' ), __( '2.0 diesel, estate', 'pumpmedya-sites' ), 2021, 18995, 44700, $diesel, $automatic, 'YB21 OXA', __( 'Blue', 'pumpmedya-sites' ), 'car-family-estate.svg', false ),
+		array( __( 'Electric', 'pumpmedya-sites' ), __( 'crossover', 'pumpmedya-sites' ), __( '64 kWh battery', 'pumpmedya-sites' ), 2021, 19495, 27300, $electric, $automatic, 'YH21 PZL', __( 'Blue-grey', 'pumpmedya-sites' ), 'car-electric-crossover.svg', false ),
+		array( __( 'Seven-seat', 'pumpmedya-sites' ), __( 'SUV', 'pumpmedya-sites' ), __( '2.0 diesel, four-wheel drive', 'pumpmedya-sites' ), 2018, 21495, 58900, $diesel, $automatic, 'YD18 TGO', __( 'White', 'pumpmedya-sites' ), 'car-seven-seat-suv.svg', false ),
+		array( __( 'Sporty', 'pumpmedya-sites' ), __( 'hatchback', 'pumpmedya-sites' ), __( '1.0 turbo petrol, 5 door', 'pumpmedya-sites' ), 2020, 15750, 31200, $petrol, $manual, 'YC20 KXS', __( 'Grey', 'pumpmedya-sites' ), 'car-sporty-hatchback.svg', false ),
+		array( __( 'Compact', 'pumpmedya-sites' ), __( 'SUV', 'pumpmedya-sites' ), __( '1.5 diesel', 'pumpmedya-sites' ), 2019, 14995, 47600, $diesel, $manual, 'YP19 NRA', __( 'Black', 'pumpmedya-sites' ), 'car-compact-suv.svg', false ),
 	);
 }
 
@@ -700,9 +700,9 @@ function pumppress_sites_showroom_why() {
  */
 function pumppress_sites_showroom_reviews() {
 	$items = array(
-		array( __( 'No pressure, no games. Test drove the Golf on a Saturday, picked it up the Wednesday after with a fresh MOT and a full tank.', 'pumpmedya-sites' ), __( 'Danielle R.', 'pumpmedya-sites' ) ),
+		array( __( 'No pressure, no games. Test drove the hatchback on a Saturday, picked it up the Wednesday after with a fresh MOT and a full tank.', 'pumpmedya-sites' ), __( 'Danielle R.', 'pumpmedya-sites' ) ),
 		array( __( 'They gave me more for my Focus than two main dealers. The finance was sorted in the time it took to drink a coffee.', 'pumpmedya-sites' ), __( 'Tom W.', 'pumpmedya-sites' ) ),
-		array( __( 'Bought the Qashqai unseen from Sheffield. Delivered to my door, exactly as described. Third car from this family.', 'pumpmedya-sites' ), __( 'Sunita P.', 'pumpmedya-sites' ) ),
+		array( __( 'Bought the crossover unseen from Sheffield. Delivered to my door, exactly as described. Third car from this family.', 'pumpmedya-sites' ), __( 'Sunita P.', 'pumpmedya-sites' ) ),
 	);
 
 	$out = array();

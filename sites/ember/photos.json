@@ -1,0 +1,57 @@
+{
+	"set": "1",
+	"files": {
+		"bread.webp": {
+			"bytes": 130756,
+			"sha256": "0ec1adf0c18dd580a71ce35ec48bb124a4c9d81dac2ae77f4ea3fbb82d059d9e"
+		},
+		"dining-room.webp": {
+			"bytes": 135846,
+			"sha256": "e68229c44505053c8e9cc08b8a3be1d85d979cca17973badc0a13521666b166e"
+		},
+		"front-bar.webp": {
+			"bytes": 179282,
+			"sha256": "4d06727b6829086142fc3c5b21661ab687dd31a8f54ea6caef2a7531a9086717"
+		},
+		"grill.webp": {
+			"bytes": 112948,
+			"sha256": "00acfdb6877803899f982ca9e43446d0383e20fcbcbb9ffe729b30336c3841a1"
+		},
+		"hero.webp": {
+			"bytes": 168130,
+			"sha256": "1bb6f6e9332ef9b5abf39503503d873fd645800207c73c16665495ac7190b250"
+		},
+		"music.webp": {
+			"bytes": 131004,
+			"sha256": "763b508590d547da50d856a6606d242d4fc154dc7bcbecc2e64e4dc20f9a358a"
+		},
+		"snug.webp": {
+			"bytes": 117608,
+			"sha256": "ebafabbf78b177d14467684f1f44fb72ff1253e5731d783ab1796f91e898402f"
+		},
+		"steak.webp": {
+			"bytes": 107506,
+			"sha256": "77bc74a143e22febfac6dad6a3c55c323a44cb66ca7e88e53af7804c4621d714"
+		},
+		"taps.webp": {
+			"bytes": 103508,
+			"sha256": "63e2c34ca5e0469626c9890bbe8f44e1a4f87624b8743093c5f72022084c1f41"
+		},
+		"team-beth.webp": {
+			"bytes": 105396,
+			"sha256": "4d2760725e40696a9029c3bda490cf694552adb116b5c91f8b322c27904395ad"
+		},
+		"team-callum.webp": {
+			"bytes": 89330,
+			"sha256": "5dcffa1f877f5811bfb2270582376edf66db8f4afadf394033844f832c5fd803"
+		},
+		"team-marie.webp": {
+			"bytes": 85422,
+			"sha256": "d845d31b795f578d22f58896d495a68a03ccefcec1d6a0b0449eb2551494053f"
+		},
+		"yard.webp": {
+			"bytes": 245250,
+			"sha256": "4f2129e915b1abab7e7fc98fd0ec7232d0aa5f07fb3656c77cecf2430dd54df0"
+		}
+	}
+}

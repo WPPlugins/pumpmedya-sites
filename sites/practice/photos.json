@@ -1,0 +1,69 @@
+{
+	"set": "1",
+	"files": {
+		"checkup.webp": {
+			"bytes": 70386,
+			"sha256": "7a390577d1ed75506a37dfb0a98877689c121117b7bba5f7316a41cb342a63ce"
+		},
+		"children.webp": {
+			"bytes": 70852,
+			"sha256": "d4834481919d46265261ef8cbe043e2fe602c94a8734acbd6c732450ea39e58a"
+		},
+		"emergency.webp": {
+			"bytes": 78504,
+			"sha256": "66886d0b6ed081aee752cea9a772b538bd091bf2ffb84bbc070561fc223a6bab"
+		},
+		"hero.webp": {
+			"bytes": 109100,
+			"sha256": "edd30595a72b5c5d161408e875c72b1e747aa19903e02b8e9ac2738d9bb91c14"
+		},
+		"implants.webp": {
+			"bytes": 77562,
+			"sha256": "e246fa28aad9019af903c88eea7f7156e413358353043289c6fe502a55470665"
+		},
+		"invisalign.webp": {
+			"bytes": 82164,
+			"sha256": "71c7369c03f7dae5975be4fd9384112ca8fed3e77bd45f93e6675098e686abd4"
+		},
+		"reception.webp": {
+			"bytes": 99710,
+			"sha256": "2a2e1e6a83266e4e39f9fa9dea414bb2f9bb67826a0fb82268a63ef3ac6b1f69"
+		},
+		"smile-implants.webp": {
+			"bytes": 55934,
+			"sha256": "4df9cefdeed306b63e3d815813e87ef97679e87944d9ee50d951656bb7ff3332"
+		},
+		"smile-invisalign.webp": {
+			"bytes": 50302,
+			"sha256": "4d4614922eda4ce40e58fffa100cb8fcd8484371dc1c20aa02604a29df072749"
+		},
+		"smile-veneers.webp": {
+			"bytes": 57204,
+			"sha256": "eed3c5a658daac2f5411a9861b198ab67eed5863def5e2b11a5226536efc6eba"
+		},
+		"smile-whitening.webp": {
+			"bytes": 81168,
+			"sha256": "c8ecf6f7516dcef0fa5f89f625de8b0ccb46a757ac7d7ac753d168c4c332297c"
+		},
+		"team-hannah.webp": {
+			"bytes": 43028,
+			"sha256": "0147f225fb9d30a758b29d09c27cd2cdeb13a4e9c86ce6730b43dad35c6e9824"
+		},
+		"team-maria.webp": {
+			"bytes": 49552,
+			"sha256": "886e8d7ac7a4fe67935d3b6dd423aaf4ef3fb9c88496c415b16f2e89daab98c1"
+		},
+		"team-priya.webp": {
+			"bytes": 41422,
+			"sha256": "b5a22d768ba36f2b973b067c434f535550573aca8d12bc1ed2a999e0c5da32d6"
+		},
+		"team-tom.webp": {
+			"bytes": 35438,
+			"sha256": "e78c19416c53f17aec0db206fc8e5c5bb18309d4b2d8570766dc340e65d3ccd5"
+		},
+		"whitening.webp": {
+			"bytes": 74902,
+			"sha256": "43c703331569b830e5ce29de503d1ef9a7c051504aaa0317c117331eed325810"
+		}
+	}
+}

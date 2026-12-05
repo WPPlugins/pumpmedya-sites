@@ -1,0 +1,49 @@
+{
+	"set": "1",
+	"files": {
+		"office.webp": {
+			"bytes": 146504,
+			"sha256": "8d15ead6a03efbee3ee5783e921bacc477b2b7a5e7d7c6bd6d4aa1a47b49e736"
+		},
+		"story-contractor.webp": {
+			"bytes": 81836,
+			"sha256": "1d53d3e0838ff7f837b9b6b88eaee0e4f037d26c46d6c039e2c8106446fc37d2"
+		},
+		"story-landlord.webp": {
+			"bytes": 213256,
+			"sha256": "32c88996a02bfe1cf8381b53e46343ad0d7311368382f68883c249f6a03da68e"
+		},
+		"story-restaurants.webp": {
+			"bytes": 77786,
+			"sha256": "98543244505bbccfadb488c6a4b76897f0be99f4f8092cb637901af03ec51aa5"
+		},
+		"story-saas.webp": {
+			"bytes": 93586,
+			"sha256": "ab1e2ea525648521f56ffe195fc614e3e67ba77ca6e21e9908732e4dcb08f74d"
+		},
+		"story-studio.webp": {
+			"bytes": 161742,
+			"sha256": "01e179363b6799b7e0f66c9829f7f0d468cd28792fbb48dbc467f2dbeb269846"
+		},
+		"story-subscription.webp": {
+			"bytes": 111134,
+			"sha256": "a8f373b4af50ce057e9f339037b9e1b5134fcb942c8fe264856976d2f2a16881"
+		},
+		"team-callum.webp": {
+			"bytes": 104024,
+			"sha256": "33cf8b0bc1d10ccd4807f4622de530e9895ff17e773313362b3368adc2498280"
+		},
+		"team-priya.webp": {
+			"bytes": 57998,
+			"sha256": "000decc92dd0d9737705ce3179f5866e6f8d363917856b88c887b48e1297d08e"
+		},
+		"team-rosa.webp": {
+			"bytes": 68038,
+			"sha256": "9653edfcf1717fda416f51252b870c0df3736ea8d4ce6949ac79886798233c55"
+		},
+		"team-tom.webp": {
+			"bytes": 74316,
+			"sha256": "c22abd7e94ad0d29483c9328d4d72733f2803d35f879caeababc9d7e3cc03e06"
+		}
+	}
+}

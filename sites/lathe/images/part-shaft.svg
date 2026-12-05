@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Ground spindle shaft with stepped diameters">
+<title>Ground spindle shaft with stepped diameters</title>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#dde1e6" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="900" fill="#f3f5f7"/><rect width="1200" height="900" fill="url(#g)"/>
+
+<rect x="140" y="400" width="160" height="100" fill="#c3c9d0"/><rect x="300" y="360" width="420" height="180" fill="#3c4148"/><rect x="720" y="390" width="200" height="120" fill="#c3c9d0"/><rect x="920" y="415" width="140" height="70" fill="#3c4148"/>
+<rect x="300" y="380" width="420" height="20" fill="#ffffff" opacity="0.35"/><rect x="560" y="360" width="10" height="180" fill="#272b31"/>
+<path d="M300 640H720M300 622V658M720 622V658" stroke="#00a6d6" stroke-width="4"/>
+</svg>

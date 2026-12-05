@@ -1,0 +1,65 @@
+{
+	"set": "1",
+	"files": {
+		"edm.webp": {
+			"bytes": 150438,
+			"sha256": "8b018a847fc53c3e22f4db994934ff004f30fad9815a91485572b9913635453a"
+		},
+		"grinding.webp": {
+			"bytes": 130382,
+			"sha256": "b2a20259852e7ea3669c29a33640a52da7a89b025d7123db541d9551dafc3b75"
+		},
+		"inspection.webp": {
+			"bytes": 108314,
+			"sha256": "0e9cced2f270ccb7f1fa01b9650576d2df5700c266034017be33994abfa3250a"
+		},
+		"milling.webp": {
+			"bytes": 212698,
+			"sha256": "ad344e9c5fb67eefdc5b9dc0e5b809a4a0fec5e9a5442d52c6423590cacd50c2"
+		},
+		"part-caliper.webp": {
+			"bytes": 111168,
+			"sha256": "2b34cb5ba0bee108040143b125ec7e6b496730c90241bf40c596c2df50fd6063"
+		},
+		"part-fixture.webp": {
+			"bytes": 140202,
+			"sha256": "4ce9eba5bfa773c777c9a54da78e05a1e505b685b00a73cce96784c12a6ecdcd"
+		},
+		"part-flange.webp": {
+			"bytes": 77628,
+			"sha256": "12abb0202dd17a75c45f6b0af8be5ae3878dc495fd7871642e7626cdce5648a8"
+		},
+		"part-housing.webp": {
+			"bytes": 144530,
+			"sha256": "5817a42e20edb747be45042900dfb15909a079f1a2683c51a0e3547a280ed020"
+		},
+		"part-jaw.webp": {
+			"bytes": 98094,
+			"sha256": "7be26458e21b8a9dd22ffe14c541bceec79992ed062d8ac268ea215c66a57348"
+		},
+		"part-manifold.webp": {
+			"bytes": 130150,
+			"sha256": "b9f45a70c3743d087d9befecd1dbde59299194d30994af6da3ae6af0c41b69f2"
+		},
+		"part-pin.webp": {
+			"bytes": 82474,
+			"sha256": "fce59cdc9119d1d355fa3edcb0df9f3c25bad448ecd476bdc777c3899a455049"
+		},
+		"part-punch.webp": {
+			"bytes": 112396,
+			"sha256": "c4cc5649f51a2f55aafb6f57fa29bc43e3ade72c3c674c7aa87f1fda8c0f2e7d"
+		},
+		"part-shaft.webp": {
+			"bytes": 94680,
+			"sha256": "36c593fb6ca3707265569df7c26fca00e2c177ac5641e0d64efbd80e38bfc817"
+		},
+		"toolmaking.webp": {
+			"bytes": 151380,
+			"sha256": "e9188e78a52c0b55a3b95fba91fded41098bb4356bc6cf3080b56b26bcb95cf4"
+		},
+		"turning.webp": {
+			"bytes": 173000,
+			"sha256": "9028070c63c4e068ff312a7a8298302bac9fe9661bcd98e852d198b02e892af2"
+		}
+	}
+}

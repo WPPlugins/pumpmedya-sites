@@ -1,0 +1,18 @@
+{
+	"slug": "suite",
+	"name": "The Aldwick",
+	"sector": "Boutique hotel and spa",
+	"description": "A boutique seafront hotel and spa: room types with their floor, size and outlook, direct-only offers, a basement spa, a dining room and the house notes guests ring up to ask about.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "the-hotel", "title": "The hotel", "pattern": "the-hotel", "front": false },
+		{ "slug": "rooms-and-rates", "title": "Rooms and rates", "pattern": "rooms-and-rates", "front": false },
+		{ "slug": "gallery", "title": "Gallery", "pattern": "gallery", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "the-hotel", "rooms-and-rates", "gallery", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

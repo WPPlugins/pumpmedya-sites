@@ -1,0 +1,89 @@
+/*
+ * Northline (Atlas) starter site: styles that theme.json cannot express.
+ *
+ * Loaded by PumpPress Sites on the front end and in the editors while
+ * Atlas is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:58ch}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--sky);outline-offset:3px}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--base)}
+.wp-block-button.is-style-outline>.wp-block-button__link:hover{border-color:var(--wp--preset--color--contrast);background:transparent;color:var(--wp--preset--color--contrast)}
+.wp-block-button__link.has-navy-background-color:hover,.wp-block-button__link.has-navy-background-color:focus{background-color:var(--wp--preset--color--navy-light)!important;color:#fff}
+
+/* Live fleet strip: one line, cut off at the edge like the source */
+.atlas-track{overflow:hidden}
+.atlas-track .alignwide{overflow:hidden;white-space:nowrap}
+.atlas-track p{flex:none;display:inline-flex;align-items:center;gap:8px}
+.atlas-track p::before{content:"";width:8px;height:8px;border-radius:50%;background:#fff;flex:none}
+
+/* Hero: route lines and a soft glow on the navy ground */
+.atlas-hero{background-image:radial-gradient(1200px 500px at 20% 120%,rgba(141,169,196,0.22),transparent 60%),repeating-linear-gradient(90deg,transparent 0 79px,rgba(255,255,255,0.05) 79px 80px)}
+.atlas-proof p strong{font-family:var(--wp--preset--font-family--display);font-size:20px;color:#fff;margin-right:6px}
+.atlas-quote{box-shadow:0 30px 70px -30px rgba(0,0,0,0.6)}
+
+/* Service cards: picture flush to the rounded top */
+.atlas-svc{overflow:hidden;display:flex;flex-direction:column}
+.atlas-svc>.wp-block-image{margin:0}
+.atlas-svc-body{flex:1;display:flex;flex-direction:column}
+.atlas-svc-body>p{flex:1}
+.atlas-svc h3 a{text-decoration:none}
+.atlas-svc h3 a:hover{color:var(--wp--preset--color--accent-deep)}
+
+/* Coverage zones: name, transit, price */
+.atlas-zone{display:grid;grid-template-columns:1.2fr 1.4fr auto;gap:16px;align-items:center}
+.atlas-zone>*{margin:0!important}
+.atlas-zone>p:last-child{white-space:nowrap}
+
+/* Job tiles: picture with the caption on a navy fade */
+.wp-block-cover.atlas-job{min-height:0;aspect-ratio:4/3;padding:0;border-radius:12px;overflow:hidden;align-items:flex-end}
+.atlas-job .wp-block-cover__inner-container{width:100%;max-width:none;padding:40px 16px 14px;box-sizing:border-box}
+.atlas-job .wp-block-cover__inner-container>*{margin-left:0!important;margin-right:0!important;max-width:none!important}
+.atlas-job p{margin:0}
+
+/* Reviews */
+.atlas-review{display:flex;flex-direction:column}
+.atlas-review>p:nth-child(2){flex:1}
+
+/* Service rows */
+.atlas-row{display:grid;grid-template-columns:280px 1fr auto;gap:28px;align-items:center;scroll-margin-top:24px}
+.atlas-row>*{margin:0!important}
+.atlas-row-meta{text-align:right}
+.atlas-row-meta>p{margin:0}
+
+/* Booking desk */
+.atlas-details a{text-decoration:underline}
+.atlas-ticks{margin:0;padding-left:1.2em}
+
+/* Header and call bar */
+.atlas-tagline{white-space:nowrap}
+body .atlas-callbar.atlas-callbar{display:none}
+.atlas-callbar p{margin:0;padding:0}
+.atlas-callbar p a,.atlas-callbar p a:hover,.atlas-callbar p a:focus{color:#fff}
+
+@media (max-width:900px){
+.atlas-zone{grid-template-columns:1fr;gap:4px}
+}
+@media (max-width:800px){
+.atlas-row{grid-template-columns:1fr;gap:16px}
+.atlas-row-meta{text-align:left}
+}
+@media (max-width:960px){
+body .atlas-header-call.atlas-header-call{display:none}
+}
+@media (max-width:720px){
+body .atlas-callbar.atlas-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45}
+.atlas-callbar a{display:block;padding:16px 10px;text-decoration:none}
+body:has(.atlas-callbar){padding-bottom:58px}
+}
+@media (max-width:480px){
+.atlas-tagline{display:none}
+}

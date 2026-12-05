@@ -1,0 +1,57 @@
+{
+	"set": "1",
+	"files": {
+		"automatic.webp": {
+			"bytes": 78042,
+			"sha256": "3d781de6b5acfffb5fb3f2cb896992f5f87042ce234f972a2bf9f08d474327e3"
+		},
+		"fleet.webp": {
+			"bytes": 174156,
+			"sha256": "87cf8c56b5c87a034fc42150a08544305bcc9a49018b6d73b5c8218c75eb00de"
+		},
+		"intensive.webp": {
+			"bytes": 209458,
+			"sha256": "ae850b72572b85eacb6c94478829c1be9fbb3be4cb833f3893abc969807e97ff"
+		},
+		"manual.webp": {
+			"bytes": 91062,
+			"sha256": "ca4703dedaa246aefe61dc8d5a29687638a42df3aa6a454e86de951040fc9d4b"
+		},
+		"motorway.webp": {
+			"bytes": 68198,
+			"sha256": "ae324b7e73ed7b7a84df8c44eedd6576551abd8dd085dfb8bb8f2349f2c4daa2"
+		},
+		"office.webp": {
+			"bytes": 123386,
+			"sha256": "d320775b7ecabad980719f89d834c33ce84c9c843763e7ddbd06643798dcd3f6"
+		},
+		"pass-plus.webp": {
+			"bytes": 70760,
+			"sha256": "fc6628414d73e16948154442f11dfa91251870d9b1aeb9773b3e10e87183f002"
+		},
+		"refresher.webp": {
+			"bytes": 85448,
+			"sha256": "9cf52d6d7b8d16420210995d2cf6df8165037cfae74566f32d6a06bd25244896"
+		},
+		"team-danny.webp": {
+			"bytes": 74186,
+			"sha256": "b64d2d666d62e8430576e236684b899936a1be7b77c9f04613e4b3705be16c36"
+		},
+		"team-marcus.webp": {
+			"bytes": 61948,
+			"sha256": "6442a51ed79fe732d20682fc735d2faea5e01749a49a56cbae3f1b6cfb680d50"
+		},
+		"team-priya.webp": {
+			"bytes": 81922,
+			"sha256": "dadabc4f92d9959d42002cf8bb0b387ae96e94f05d74454f51fc4752e40d6d3b"
+		},
+		"team-rachel.webp": {
+			"bytes": 67130,
+			"sha256": "08e35feedbd3e9569c6b3931a49d368fc9f8b1644495c2c95b2584e20f7f6498"
+		},
+		"team-sofia.webp": {
+			"bytes": 77958,
+			"sha256": "f4dd381a7c66f6cf61f56f6ec767b8996c32b5b8ba1dce5b7ec32cf835223431"
+		}
+	}
+}

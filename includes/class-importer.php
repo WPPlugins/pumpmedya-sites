@@ -134,6 +134,7 @@ class Importer {
 	 *     @type bool $dry_run Only report what would happen. Default false.
 	 *     @type bool $credit  Add the "PumpPress by Pumpmedya" credit link to the footer. Default false.
 	 *     @type bool $force   Import even when the PumpPress theme is not active. Default false.
+	 *     @type bool $photos  Download the site's photographs from pumpmedya.com. Default false.
 	 * }
 	 * @return array{created: string[], updated: string[], skipped: string[], errors: string[], reasons: array<string, string>, details: array, dry_run: bool, refused: string}
 	 */
@@ -144,6 +145,7 @@ class Importer {
 				'dry_run' => false,
 				'credit'  => false,
 				'force'   => false,
+				'photos'  => false,
 			)
 		);
 		$dry  = (bool) $args['dry_run'];
@@ -189,6 +191,9 @@ class Importer {
 
 		try {
 			Assets::import( $site, $result, $dry );
+			if ( $args['photos'] ) {
+				Photos::import( $site, $result, $dry );
+			}
 			self::import_site_logo( $site, $result, $dry );
 			$pages = self::import_pages( $site, $result, $dry );
 			self::import_front_page( $site, $pages, $result, $dry );

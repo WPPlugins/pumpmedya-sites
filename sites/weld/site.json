@@ -1,0 +1,18 @@
+{
+	"slug": "weld",
+	"name": "Tyne Fabrications",
+	"sector": "Steel fabrication",
+	"description": "A structural steel fabricator: a drawings card on the hero, shop figures, services with starting rates and lead times, projects with tonnage and programme, the steps of a job, a safety board and approvals.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "services", "title": "Services", "pattern": "services", "front": false },
+		{ "slug": "projects", "title": "Projects", "pattern": "projects", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "services", "projects", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

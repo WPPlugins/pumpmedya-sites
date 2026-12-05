@@ -1,0 +1,44 @@
+/*
+ * Lantern starter site: styles that theme.json cannot express.
+ *
+ * Loaded by PumpPress Sites on the front end and in the editors while
+ * Lantern is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:58ch;font-weight:300}
+:where(.wp-site-blocks) :is(h1,h2,h3) em{font-style:italic;color:var(--wp--preset--color--accent-light)}
+.has-contrast-background-color :is(h1,h2,h3) em{color:var(--wp--preset--color--accent-deep)}
+.wp-block-cover.lantern-hero{min-height:clamp(560px,82vh,820px)!important}
+.wp-block-cover.lantern-hero.lantern-hero.lantern-hero .wp-block-cover__inner-container{width:100%}
+.lantern-hero h1.lantern-hero-title{max-width:14ch;text-shadow:0 2px 30px rgba(0,0,0,0.5)}
+.lantern-hero p.has-lead-font-size{text-shadow:0 1px 20px rgba(0,0,0,0.6)}
+.wp-block-group.lantern-rates-overlap{position:relative;z-index:2;margin-top:-54px}
+.wp-block-group.lantern-room{overflow:hidden}
+.wp-block-cover.lantern-photo{border-radius:8px;overflow:hidden}
+.wp-block-cover.lantern-page-head{border-bottom:1px solid var(--wp--preset--color--line)}
+.lantern-dots{list-style:none;margin:6px 0 0;padding:0}
+.lantern-dots li{margin:0 0 4px}
+.lantern-dots li::before{content:'';display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--wp--preset--color--accent);margin-right:10px;vertical-align:3px}
+.lantern-walk>p:first-child::before{content:'';display:inline-block;width:24px;height:1px;background:currentColor;margin-right:8px;vertical-align:4px}
+.lantern-walks .lantern-walk:last-child{border-right:0}
+.lantern-find ol{margin:0;padding-left:20px}
+.lantern-find ol li{margin-bottom:6px}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--accent-light)}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:2px solid var(--wp--preset--color--accent-light);outline-offset:3px}
+
+@media (max-width:960px){
+body .lantern-header-book.lantern-header-book{display:none}
+}
+@media (max-width:1279.98px){
+.lantern-walks .lantern-walk{border-right:0}
+}
+@media (max-width:600px){
+.wp-block-group.lantern-rates-overlap{margin-top:24px}
+}

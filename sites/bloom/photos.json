@@ -1,0 +1,69 @@
+{
+	"set": "1",
+	"files": {
+		"clinic.webp": {
+			"bytes": 113102,
+			"sha256": "d256916bc9102fc1adfff89404aa2d0999edc35484b53c3f9fec4ab75369ddd1"
+		},
+		"cond-back.webp": {
+			"bytes": 72646,
+			"sha256": "95f29665f0d8ac94059de2e4f954328d3dc259643c7139f6019562ebb79e6378"
+		},
+		"cond-knee.webp": {
+			"bytes": 86866,
+			"sha256": "6d4e05b8367af2a08dddb011628a00e5083c0f9bed65157893783425df63c367"
+		},
+		"cond-running.webp": {
+			"bytes": 95426,
+			"sha256": "a3f6c54c31febcde552ff4335080158911624b8c3caba3c5193ddad7ee493cfc"
+		},
+		"cond-shoulder.webp": {
+			"bytes": 77546,
+			"sha256": "0c21c44a755d9992e2fc54d2a8a26530bf6ac1485123b4693992b283ad76e47b"
+		},
+		"gait.webp": {
+			"bytes": 85794,
+			"sha256": "be219edf0eee1601b5cfca78fa46b40141d54ff3a355d42665945a5eaaedef1a"
+		},
+		"gym.webp": {
+			"bytes": 175668,
+			"sha256": "f428790260457bf9e00882897bde3b891233a119a45c6f7f74ad39093ea96b24"
+		},
+		"hero.webp": {
+			"bytes": 82198,
+			"sha256": "1844be3c8153a3ae0508920f1e00b670bc835fcc15f80c39d7fa11c99404e7fb"
+		},
+		"pilates.webp": {
+			"bytes": 111412,
+			"sha256": "baa9c851795c0a6135cbc13d7bac72b73ec75627ca922d8ebf906f7ff58d7d05"
+		},
+		"reception.webp": {
+			"bytes": 93632,
+			"sha256": "c4c4259695fbe88adc86afe264642497faa2880dc94fb769a29204ba3f7d3033"
+		},
+		"rooms.webp": {
+			"bytes": 95524,
+			"sha256": "2bf652f6b75fdb37c5ff0ee2d99586f3ab2b22aeba3d6ab3665592867b09087e"
+		},
+		"strength.webp": {
+			"bytes": 77142,
+			"sha256": "cdc7f641dff150ac7bee01d57473103280bfa83b3d853bc092a68a0077050537"
+		},
+		"team-dan.webp": {
+			"bytes": 54998,
+			"sha256": "9a02bd9a5ba60bb45c3e43d70d329c416721e2e2bfb6c6ba2b939b2bf3ce0287"
+		},
+		"team-ellie.webp": {
+			"bytes": 35602,
+			"sha256": "f8f0be913e76db89630e18d21994c42e9d35b0ef2762c0b037232a19a50254b2"
+		},
+		"team-priya.webp": {
+			"bytes": 61636,
+			"sha256": "dceec510c94726181efc7b46689afca1aa1d055e19147e9d202b6ba69663fa96"
+		},
+		"team-sam.webp": {
+			"bytes": 63874,
+			"sha256": "57aec1b76630166e78963f3da36c5c1f9e0611f42febb8a1c61faff41012e4bb"
+		}
+	}
+}

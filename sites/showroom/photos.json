@@ -1,0 +1,117 @@
+{
+	"set": "1",
+	"files": {
+		"car-city-hybrid.webp": {
+			"bytes": 170232,
+			"sha256": "b54fd1b13ceb12fb9dcc342e8d32634b805ea3ac001ac9a8bdedb30c95dafc0f"
+		},
+		"car-compact-suv.webp": {
+			"bytes": 188530,
+			"sha256": "7f2720bd21f437b1ad667bbc6b44477eccb288a94a2c547608c36d50d305a3cc"
+		},
+		"car-electric-crossover.webp": {
+			"bytes": 202534,
+			"sha256": "e479ea88b16b67117b509b961fa0039be25dca4a94d96cd97eac3bfba95f9dea"
+		},
+		"car-electric-saloon.webp": {
+			"bytes": 144354,
+			"sha256": "78830715dc35a1d79617c71f8e19e21ae24ddbd3df0cc69320ff9c4bec8bd6c1"
+		},
+		"car-executive-estate.webp": {
+			"bytes": 169708,
+			"sha256": "34dfd1b616cb1d7fcf3a2ae0aef5d51b45158db00f163b99132edcc64e7d1c8a"
+		},
+		"car-family-crossover.webp": {
+			"bytes": 190876,
+			"sha256": "3e4b7e92d54204720f9c1061e9826f9de52fe868cde416d62b631bc8879c540e"
+		},
+		"car-family-estate.webp": {
+			"bytes": 129120,
+			"sha256": "1654241984398e3fba2183daef77788a425c0cf9ba2aee1f3cccb3f212dd803b"
+		},
+		"car-family-hatchback.webp": {
+			"bytes": 180686,
+			"sha256": "476c9a57b328cebd1e0e4c97fecf1d685f83c14988a26315bb4064bef9aa99ec"
+		},
+		"car-midsize-suv.webp": {
+			"bytes": 156878,
+			"sha256": "f9adeb105ed4ef7f0bc9426c83ec91324a82c2c6b271f0a158d054cdd512b205"
+		},
+		"car-premium-hatchback.webp": {
+			"bytes": 114432,
+			"sha256": "f5f2590b24bf9650eee349fa6881486a5a8a959a8ded0d32333e65827fd988a2"
+		},
+		"car-seven-seat-suv.webp": {
+			"bytes": 170376,
+			"sha256": "da12619f45878f87e20cc430846c79a139f44d2237f893e9eb6938c4327338be"
+		},
+		"car-small-hatchback.webp": {
+			"bytes": 159056,
+			"sha256": "07104c09c776b8e950ca0a4641f31fdedad78041582a4252fba26bc074985b99"
+		},
+		"car-sports-saloon.webp": {
+			"bytes": 141474,
+			"sha256": "3538c0980e6992daaa211ab9e1f9d983937a77d919b9042afda5f833d4a21a13"
+		},
+		"car-sporty-hatchback.webp": {
+			"bytes": 141776,
+			"sha256": "f545c32297adb2f8733305570f0a538099dfd57ed43520847bd7a1ac03d17b88"
+		},
+		"car-sporty-supermini.webp": {
+			"bytes": 179644,
+			"sha256": "269849012101e746cfc4bf9beb1275c742c3b7e10f47167e691716e189b0d374"
+		},
+		"car-three-door-hatchback.webp": {
+			"bytes": 162922,
+			"sha256": "cbcac5fdbd013a7369276e6982a33e028914ca4866fc07fcbe4a2d88e3c7e577"
+		},
+		"forecourt.webp": {
+			"bytes": 192110,
+			"sha256": "5993612804a1e0db91b164af9cfde2cda99a43b5070437e296311fcede9b71cf"
+		},
+		"hero.webp": {
+			"bytes": 145394,
+			"sha256": "0135893e8e8680c0a571735f10d8178e9ab164cad8c1ec9fb8f94b534e182745"
+		},
+		"service-delivery.webp": {
+			"bytes": 174590,
+			"sha256": "725231c018069ac8d3b926dce3b3e8a495feaf38d295482fed80541ac5c174d9"
+		},
+		"service-finance.webp": {
+			"bytes": 77474,
+			"sha256": "7b11aa581b7a54f83d1b309f3b27788877595bd92ae48343853c296f99001a91"
+		},
+		"service-mot.webp": {
+			"bytes": 183924,
+			"sha256": "8deea79ce34cdb652b58081bc21539366df6d6554f92255d035364c0f05be679"
+		},
+		"service-part-exchange.webp": {
+			"bytes": 131982,
+			"sha256": "40148108713417e8cc6f80ac677c37afaed3b347c9ba9dd95f003eba99c1b45a"
+		},
+		"service-warranty.webp": {
+			"bytes": 119904,
+			"sha256": "26b58be36d54462c8dfcab77d451d9cba0b17bfc5486b6f2722de3b56dea1378"
+		},
+		"team-ao.webp": {
+			"bytes": 56686,
+			"sha256": "40cd8dfc40ac174626718fe2113748c66127811427a24edbe2ac8b6b8f2d11de"
+		},
+		"team-ca.webp": {
+			"bytes": 63444,
+			"sha256": "82cce8ab6c916ebbad6976ffd5abe784053b59a986a88b09dd088ed1c80fbf3d"
+		},
+		"team-ga.webp": {
+			"bytes": 64934,
+			"sha256": "f572d4a54f82f7f27be82ab555c653585f989301f879bc200ec1f66095fcbb41"
+		},
+		"team-ja.webp": {
+			"bytes": 69268,
+			"sha256": "4e1525f2df1d5f0a7955bfcaf02be9d094186f5c38c1f1ff2a7c1504d89cf19e"
+		},
+		"workshop.webp": {
+			"bytes": 173930,
+			"sha256": "514335af40339a9f9fb93bc420c65b10a93a2ade3ab9f18a90f3336c22de162b"
+		}
+	}
+}

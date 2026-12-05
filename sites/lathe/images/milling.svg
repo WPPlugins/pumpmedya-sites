@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Five axis machining centre cutting a housing">
+<title>Five axis machining centre cutting a housing</title>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#dde1e6" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="750" fill="#f3f5f7"/><rect width="1200" height="750" fill="url(#g)"/>
+
+<rect x="470" y="0" width="260" height="190" fill="#3c4148"/><rect x="530" y="190" width="140" height="120" fill="#272b31"/>
+<rect x="575" y="310" width="50" height="110" fill="#c3c9d0"/><path d="M575 420h50l-25 46z" fill="#00a6d6"/>
+<rect x="300" y="470" width="600" height="130" fill="#3c4148"/><rect x="380" y="430" width="200" height="40" fill="#ffffff"/><rect x="640" y="430" width="180" height="40" fill="#ffffff"/>
+<rect x="220" y="600" width="760" height="40" fill="#272b31"/>
+<circle cx="520" cy="452" r="6" fill="#00a6d6"/><circle cx="700" cy="440" r="5" fill="#00a6d6"/><circle cx="660" cy="452" r="4" fill="#c3c9d0"/>
+<path d="M300 690H900M300 672V708M900 672V708" stroke="#00a6d6" stroke-width="4"/>
+</svg>

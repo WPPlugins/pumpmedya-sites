@@ -1,0 +1,61 @@
+{
+	"set": "1",
+	"files": {
+		"durnford.webp": {
+			"bytes": 212364,
+			"sha256": "c702e4c974d264bf2808b5d50b8856ac89c9e34005d84bc7dafda01f6bc4887f"
+		},
+		"hero.webp": {
+			"bytes": 248180,
+			"sha256": "adca46537a8c0e937a9a59a7a194348da6f481bd8f5ae68e569e3130ad452bfb"
+		},
+		"home-bungalow.webp": {
+			"bytes": 193532,
+			"sha256": "7bbe0fd32922a078b56d120114ec665f96927e88c9f5a2e271853bdd20966bdb"
+		},
+		"home-flat.webp": {
+			"bytes": 162070,
+			"sha256": "ee834a0d95da20e164e04d00b0e8747c22a0e28d0998c1d589646096f68c8b06"
+		},
+		"home-house.webp": {
+			"bytes": 243426,
+			"sha256": "966c382a82119d5fbd162d1e76facc2d81c2a018ea2f39b2e85ab57369356b50"
+		},
+		"home-terrace.webp": {
+			"bytes": 218920,
+			"sha256": "1be70924626e7650b6c68fbe95f135a9c98377304394f897ccbcc1a2b32f4be8"
+		},
+		"home-villa.webp": {
+			"bytes": 263674,
+			"sha256": "b3b857ccf4f13398815a1ca4a05be212fe73f6ce2d3f923ad45335b1e145e963"
+		},
+		"home-waterside.webp": {
+			"bytes": 218360,
+			"sha256": "dcd0c4f8e9393775f79673d4561a79e8ee265eeeea85103cb80ef72009d12a18"
+		},
+		"office.webp": {
+			"bytes": 200538,
+			"sha256": "b0a4f2419747f0329d8e93cb403a9acbe22ff50fa79a192eda0df8ea81bd443c"
+		},
+		"street.webp": {
+			"bytes": 128676,
+			"sha256": "c4a6ccff9956764e2559c065900d49a4936824126fbe57a93bdb22f161cb8c84"
+		},
+		"team-gareth.webp": {
+			"bytes": 69196,
+			"sha256": "499f4b0faa8bf1c077bb25e2f8a0ceeee396a146b2345a9035ae601502ef834e"
+		},
+		"team-nadia.webp": {
+			"bytes": 36550,
+			"sha256": "52eb0aa36b849b861e197ffb09b45229862332784796877988b6ec903d02e195"
+		},
+		"team-owen.webp": {
+			"bytes": 87832,
+			"sha256": "142b9ab103fa73df9d42cde5395694ae7450f068fc30cdca8c734f335228e468"
+		},
+		"team-sasha.webp": {
+			"bytes": 93824,
+			"sha256": "ff8c09b6403d3649c79a59ab34ce72e45eb0bdd79e9254094d1f2bf0296e4477"
+		}
+	}
+}

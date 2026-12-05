@@ -1,0 +1,18 @@
+{
+	"slug": "wheels",
+	"name": "GreenLight",
+	"sector": "Driving school",
+	"description": "A driving school with employed instructors: a booking card on the hero, pass-rate counters, lesson prices, block booking discounts, intensive course dates, named instructors with their cars and the local test centres.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "lessons", "title": "Lessons", "pattern": "lessons", "front": false },
+		{ "slug": "instructors", "title": "Instructors", "pattern": "instructors", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "lessons", "instructors", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

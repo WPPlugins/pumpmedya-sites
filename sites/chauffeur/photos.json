@@ -1,0 +1,65 @@
+{
+	"set": "1",
+	"files": {
+		"events.webp": {
+			"bytes": 249674,
+			"sha256": "8264a370536a0ab3d1648038f2889b94fd231636951765c70910155c292653aa"
+		},
+		"fleet-electric.webp": {
+			"bytes": 169238,
+			"sha256": "b4c7b1516b7b3f4caf8ee55257605e70ef6ce569fe4daee7fe62d111db0cada9"
+		},
+		"fleet-executive.webp": {
+			"bytes": 182156,
+			"sha256": "bc08102f6a87cffadebf08292d92bb15ea2441536c504f457e428d41d717f949"
+		},
+		"fleet-first.webp": {
+			"bytes": 179576,
+			"sha256": "28a52d0ca16a6cc4b68dbd2f0eceda18fabbdf8bc7267ba9dc72c101cfedbf7b"
+		},
+		"fleet-people.webp": {
+			"bytes": 183294,
+			"sha256": "ec849d36a8450dc220c1ce7e690906ba9e65eff6d0d85c26e014cf2e8ee247f1"
+		},
+		"fleet-suv.webp": {
+			"bytes": 157752,
+			"sha256": "b714eed5ae67ad1dc60ae6c2b55aa606f93197e5de7a7caf7b95182cbb3e3f61"
+		},
+		"garage.webp": {
+			"bytes": 185692,
+			"sha256": "4e8c404e0d0901d030e5c1c5d65253829dc5a2c11a45fb19dbe893f2bde50ad9"
+		},
+		"hero.webp": {
+			"bytes": 170992,
+			"sha256": "1525f94e31d8f4dd664b6b57c0334f8146df28f2659c85f5e93512f177b9115d"
+		},
+		"hourly.webp": {
+			"bytes": 159806,
+			"sha256": "8fdaf2a8f1a1b084a6523d33a5027626380715de583937347d370501a5074e81"
+		},
+		"interior.webp": {
+			"bytes": 74894,
+			"sha256": "24ab7e513c6da1134903aeaa838e3be69e8abaa619ab7fd575c2a671f20ab54b"
+		},
+		"road.webp": {
+			"bytes": 39848,
+			"sha256": "09b43ff812854acfaa5d80d22b266f28de732633e258cd262ee0d57d31024bb0"
+		},
+		"team-angela.webp": {
+			"bytes": 68386,
+			"sha256": "83b12fed34b94a7570dbb07421bfa146e409395d1b9093b95911ab4f0e657467"
+		},
+		"team-marcus.webp": {
+			"bytes": 71624,
+			"sha256": "6645856dad612cf7e9273c133e21bfa35b3c0e3f83b373388dde14b5a77ba369"
+		},
+		"team-tom.webp": {
+			"bytes": 61544,
+			"sha256": "298aaf04a06dd3fe17d536196b54891f6790fe0faaf410e4cb3c680c175d7902"
+		},
+		"weddings.webp": {
+			"bytes": 252910,
+			"sha256": "7b82f33ec2643ba558ec36dc59d0bd0b81ebc6a893a90720fb4957e4a8f4b538"
+		}
+	}
+}

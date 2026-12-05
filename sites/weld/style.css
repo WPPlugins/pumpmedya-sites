@@ -1,0 +1,119 @@
+/*
+ * Weld (Tyne Fabrications) starter site: styles that theme.json cannot
+ * express.
+ *
+ * Loaded by PumpPress Sites on the front end and in the editors while
+ * Weld is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1;border-width:0 0 1px 0}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:62ch}
+header.wp-block-template-part{position:sticky;top:0;z-index:40}
+.weld-header .wp-block-site-title a:hover{color:var(--wp--preset--color--base);text-decoration:none}
+.wp-block-navigation .wp-block-navigation-item__content{padding:4px 0;border-bottom:3px solid transparent}
+.wp-block-navigation .wp-block-navigation-item__content:hover,.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--base);border-bottom-color:var(--wp--preset--color--accent)}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible,:where(.wp-site-blocks) summary:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-text-color):hover{background-color:var(--wp--preset--color--contrast);color:var(--wp--preset--color--base);border-color:var(--wp--preset--color--contrast)}
+.wp-block-button.is-style-outline>.wp-block-button__link.has-base-color:hover{background-color:var(--wp--preset--color--base);color:var(--wp--preset--color--black);border-color:var(--wp--preset--color--base)}
+.wp-block-button__link.has-black-background-color:hover{background-color:var(--wp--preset--color--accent);color:var(--wp--preset--color--contrast)}
+
+/* Hero: girders behind a dark wash instead of a photograph */
+.weld-hero{background-image:linear-gradient(100deg,rgba(11,11,11,0.96) 0%,rgba(11,11,11,0.9) 42%,rgba(11,11,11,0.72) 100%),repeating-linear-gradient(90deg,#2b2b2b 0 14px,transparent 14px 180px),repeating-linear-gradient(0deg,#222 0 10px,transparent 10px 140px)}
+.weld-hero .weld-hero-title{max-width:11ch;font-size:clamp(2.875rem,5.6vw,5.25rem)}
+.weld-hero .weld-hero-lead{max-width:46ch}
+
+/* Rivets: four faint dots in the corners of a plate */
+.weld-rivets{position:relative}
+.weld-rivets::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background-image:radial-gradient(circle,rgba(0,0,0,0.16) 2px,transparent 2.5px),radial-gradient(circle,rgba(0,0,0,0.16) 2px,transparent 2.5px),radial-gradient(circle,rgba(0,0,0,0.16) 2px,transparent 2.5px),radial-gradient(circle,rgba(0,0,0,0.16) 2px,transparent 2.5px);background-size:10px 10px;background-repeat:no-repeat;background-position:9px 9px,calc(100% - 9px) 9px,9px calc(100% - 9px),calc(100% - 9px) calc(100% - 9px)}
+
+/* Service cards */
+.weld-card{display:flex;flex-direction:column}
+.weld-card .weld-card-body{flex:1;display:flex;flex-direction:column}
+.weld-card .weld-card-body>p{flex:1}
+.weld-card h3 a,.weld-proj h3 a{color:inherit}
+.weld-card h3 a:hover{color:var(--wp--preset--color--accent-deep);text-decoration:none}
+.weld-card-meta{align-items:baseline}
+
+/* Projects: picture left with the sector tag, text right */
+.weld-proj{align-items:stretch}
+.weld-proj>.weld-proj-img{position:relative;flex:0 0 220px;align-self:stretch;overflow:hidden}
+.weld-proj-img .wp-block-image{height:100%;margin:0}
+.weld-proj-img .wp-block-image img{height:100%;min-height:200px;width:100%;aspect-ratio:auto!important}
+.weld-proj-img .weld-proj-tag{position:absolute;left:0;top:0;margin:0;padding:6px 10px;background:var(--wp--preset--color--accent)}
+.weld-proj>.weld-proj-body{flex:1 1 0;min-width:0}
+
+/* Steps */
+.weld-step>.weld-step-n{flex:0 0 72px}
+.weld-step>.wp-block-group{flex:1 1 0;min-width:0}
+
+/* Service rows */
+.weld-row{margin:0}
+
+/* Figures on black: cells split by one pixel lines */
+.weld-figures>.wp-block-group{margin:0}
+
+/* Plant list */
+.wp-block-table.weld-plant{margin:32px 0 0}
+.wp-block-table.weld-plant table{border-collapse:collapse;width:100%}
+.wp-block-table.weld-plant th,.wp-block-table.weld-plant td{border:0;text-align:left;vertical-align:top}
+.wp-block-table.weld-plant thead{border-bottom:0}
+.wp-block-table.weld-plant thead th{padding:0 0 10px;border-bottom:3px solid var(--wp--preset--color--black);font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--wp--preset--color--subtle)}
+.wp-block-table.weld-plant tbody td{padding:14px 0;border-bottom:1px solid var(--wp--preset--color--line)}
+.wp-block-table.weld-plant tbody td:first-child{width:46%;padding-right:24px;font-weight:700}
+.wp-block-table.weld-plant tbody td:last-child{color:var(--wp--preset--color--muted);font-variant-numeric:tabular-nums}
+
+/* FAQ */
+.wp-block-details.weld-faq{border-bottom:1px solid var(--wp--preset--color--line)}
+.weld-faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;list-style:none;cursor:pointer;font-family:var(--wp--preset--font-family--display);font-size:24px;line-height:1.1;letter-spacing:0.04em;text-transform:uppercase}
+.weld-faq summary::-webkit-details-marker{display:none}
+.weld-faq summary::after{content:"+";flex:none;font-size:30px;line-height:1;color:var(--wp--preset--color--accent)}
+.weld-faq[open] summary::after{content:"\2013"}
+.weld-faq>p{margin:0;padding:0 0 20px;max-width:80ch}
+
+/* Contact */
+.weld-contact-list a,.weld-email-note a{text-decoration:underline}
+
+/* Band */
+.weld-band-text{max-width:46ch}
+.weld-band-text h2{max-width:18ch}
+
+/* Mobile call bar */
+body .weld-callbar.weld-callbar{display:none}
+.weld-callbar p:first-child a,.weld-callbar p:first-child a:hover,.weld-callbar p:first-child a:focus{color:var(--wp--preset--color--base)}
+.weld-callbar p:last-child a,.weld-callbar p:last-child a:hover,.weld-callbar p:last-child a:focus{color:var(--wp--preset--color--contrast)}
+
+@media (max-width:980px){
+body .weld-header-send.weld-header-send{display:none}
+}
+@media (max-width:920px){
+.weld-row{flex-wrap:wrap!important}
+.weld-row>.wp-block-column:first-child{flex:0 0 56px!important}
+.weld-row>.wp-block-column:nth-child(2){flex:1 1 0!important}
+.weld-row>.wp-block-column:last-child{flex:1 1 100%!important}
+}
+@media (max-width:860px){
+body .weld-figures.weld-figures{grid-template-columns:repeat(2,minmax(0,1fr))}
+body .weld-stats.weld-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:720px){
+body .weld-callbar.weld-callbar{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:45;border-top:2px solid var(--wp--preset--color--black)}
+.weld-callbar p{margin:0;padding:0}
+.weld-callbar a{display:block;padding:18px 8px;text-decoration:none}
+body:has(.weld-callbar){padding-bottom:62px}
+}
+@media (max-width:620px){
+.weld-step{gap:14px!important}
+.weld-step>.weld-step-n{flex-basis:46px;font-size:32px!important}
+}
+@media (max-width:560px){
+.weld-proj{flex-wrap:wrap!important}
+.weld-proj>.weld-proj-img{flex:1 1 100%}
+.weld-proj-img .wp-block-image img{min-height:180px;aspect-ratio:16/9!important;height:auto}
+}

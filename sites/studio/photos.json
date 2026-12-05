@@ -1,0 +1,53 @@
+{
+	"set": "1",
+	"files": {
+		"bath-street-rooms.webp": {
+			"bytes": 83528,
+			"sha256": "2b5667d47b99a774abb188dd41b930b704fefb2606c37652967f261e5a02b654"
+		},
+		"harptree-barn.webp": {
+			"bytes": 238164,
+			"sha256": "dad98a1c6cb4224d48282e42e113c8750348787b5764eafbbdb59cdc34b1cded"
+		},
+		"hero.webp": {
+			"bytes": 177408,
+			"sha256": "87e0f18cc311fdcb09a5560abbfdf94cbb0fb0055b43af39024ec4fd52168614"
+		},
+		"kingsdown-house.webp": {
+			"bytes": 143180,
+			"sha256": "b031006c69bbca153a11b871383f34c429b2f1e6712d4381080c5a7c805f7e4b"
+		},
+		"materials.webp": {
+			"bytes": 124728,
+			"sha256": "7c1da41c4baebcb775b9b3b50724981be360a22143457b14ec39d29bc0112dab"
+		},
+		"model.webp": {
+			"bytes": 92104,
+			"sha256": "34bd98649e24d933e56d603934d00fee0ffaec19379b69375af93bd0a69677ee"
+		},
+		"redland-flat.webp": {
+			"bytes": 104618,
+			"sha256": "2e3bfb4129c08606d11b546057e940f5ea79313b546e9c883adda68b441c11fb"
+		},
+		"spike-print-hall.webp": {
+			"bytes": 193634,
+			"sha256": "9d405b1210f411408b95d958ff2a21fed12db29e902bf85d5e5a34acf75a7f25"
+		},
+		"studio.webp": {
+			"bytes": 139250,
+			"sha256": "407fd471c464df92c929c16ecd9dd0913493cb60590ac8577d22f50419f3f80d"
+		},
+		"temple-quay-floor.webp": {
+			"bytes": 111284,
+			"sha256": "a1780d56b3ca6003dd78c9c53e9bb3f7c79802b77a11b62bd9a73d51d96d777c"
+		},
+		"the-mercer.webp": {
+			"bytes": 135438,
+			"sha256": "a900efa80433c98d60b685e5eb615fb71c4dc171b148af7a95015ac25267eeea"
+		},
+		"welsh-back-studios.webp": {
+			"bytes": 255098,
+			"sha256": "5dc526c0e0df8eb6c5f4ea543eea2d118b768df80336189ae4c88d3bf79fd942"
+		}
+	}
+}

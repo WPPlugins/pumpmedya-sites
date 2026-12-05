@@ -1,0 +1,18 @@
+{
+	"slug": "lathe",
+	"name": "Calder Precision",
+	"sector": "Precision machining",
+	"description": "A subcontract machining and toolmaking shop: a capability title block on the hero, process cards with envelopes and tolerances, a quotation request, the machine list and recent parts.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "capabilities", "title": "Capabilities", "pattern": "capabilities", "front": false },
+		{ "slug": "parts", "title": "Parts", "pattern": "parts", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "about", "capabilities", "parts", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

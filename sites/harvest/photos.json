@@ -1,0 +1,81 @@
+{
+	"set": "1",
+	"files": {
+		"autumn-apples.webp": {
+			"bytes": 339798,
+			"sha256": "e0549a6b37c403d7b3ee19b82bc40640a6d75da2eea638f45d822e61be3bd8bf"
+		},
+		"autumn-shop-counter.webp": {
+			"bytes": 171058,
+			"sha256": "da52c8d588e82be45fcdff3afb0f77dd8de30ee0f0d80e02bddd12cb72ad5c14"
+		},
+		"autumn-squash.webp": {
+			"bytes": 274854,
+			"sha256": "8affeed25bacfbd918fd7cd0a7e9e03d8c9280de68d2bef337ae2a9fe5518094"
+		},
+		"farm-shop-barn.webp": {
+			"bytes": 271692,
+			"sha256": "07e0a8eb6f8e61612e67901d6b1cfe209fd428033672aef275f30c5549b7f4fe"
+		},
+		"service-boxes.webp": {
+			"bytes": 184462,
+			"sha256": "03fe09caee214cdd69c7e3f09f67ff7ffde1434a099c9eb7b65051b4c6d7960d"
+		},
+		"service-cafe.webp": {
+			"bytes": 176872,
+			"sha256": "7d02a8a94f4dba1ae0ee3651928e332ba4c26771328ef09673e618615a55413e"
+		},
+		"service-shop.webp": {
+			"bytes": 192016,
+			"sha256": "dd8a6d98f8b942db2d87e9a257f2c350590156183630db5d48856a1ef38fd8ac"
+		},
+		"service-wholesale.webp": {
+			"bytes": 222152,
+			"sha256": "72e2306ae6f063f31ff4d0fb9284acd7a4c4be177e610fda3b940c340309bf10"
+		},
+		"south-field.webp": {
+			"bytes": 298734,
+			"sha256": "bf7d20f506cfd9fb5b299ed427f7bddfa462116cce8a21e456cac6931d88cce4"
+		},
+		"spring-salad.webp": {
+			"bytes": 228728,
+			"sha256": "d35797504b8daebdb616ad09b34c01a9c2907332a5f1cc28d5b8d0956e7f98cd"
+		},
+		"spring-tunnels.webp": {
+			"bytes": 240812,
+			"sha256": "b12c862169a740a36b9d806b183b5ee75d168871a2021c1d4afeb2e1bd1cd53a"
+		},
+		"summer-boxes.webp": {
+			"bytes": 174050,
+			"sha256": "b13db05f1549ff4dca6bd3e1ddb2412c4b28595fdc4822d59be5134ca42de3b9"
+		},
+		"summer-courgettes.webp": {
+			"bytes": 250282,
+			"sha256": "26296787bf2cc218d14c0dd8f677aa7b65f1e6efb2c3c4dd252000e6f842d24b"
+		},
+		"summer-tomatoes.webp": {
+			"bytes": 301082,
+			"sha256": "51bf585b839d04d703c637c6640f338723e7713d689a5adb0e0e6e68a83d3a87"
+		},
+		"team-ellie.webp": {
+			"bytes": 86536,
+			"sha256": "8a8c28c80fee6d4076e0d7665a376b24e3fb87ce071dc5a71b984fe2ba9b5119"
+		},
+		"team-jo-martin.webp": {
+			"bytes": 119326,
+			"sha256": "a02e2b37a8a44aa37329b6e9067505d36a457f3e7f649f1ac37afc1ca30a48f4"
+		},
+		"team-sam.webp": {
+			"bytes": 98742,
+			"sha256": "42bb7b220e7a18e6833e11bbb6fe7cb9afebd182d536e56b388d43bb9dcadaff"
+		},
+		"winter-hedges.webp": {
+			"bytes": 316826,
+			"sha256": "b93ef03046dd7908c826934df2cf17d2e35caa426238d769592dc6e63fbd598c"
+		},
+		"winter-leeks-kale.webp": {
+			"bytes": 284576,
+			"sha256": "5c1b2555f5da58aa8bafd1ec3e5fc19c12f0ed3a32bd61fa78050c21bc214b51"
+		}
+	}
+}

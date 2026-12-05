@@ -1,0 +1,45 @@
+{
+	"set": "1",
+	"files": {
+		"coverage.webp": {
+			"bytes": 244452,
+			"sha256": "3274c7918ba5b8717a02b3ed8d554ee307f8b262909b09f79ef882f82781173f"
+		},
+		"depot.webp": {
+			"bytes": 139086,
+			"sha256": "e32abe366b9c70b27fa2e4e57c51a6447f94b83df519f50cfebf5ba730e03b79"
+		},
+		"europe.webp": {
+			"bytes": 223492,
+			"sha256": "85d0fe76ccd701cc3a8a9eb4925739389602a7aeeba809a9fe97a1025ce77057"
+		},
+		"home-removals.webp": {
+			"bytes": 199508,
+			"sha256": "3b1ce3fe63a30e8bc8f754882b968eb21311e58108df0012c2941a67ff1e6350"
+		},
+		"man-and-van.webp": {
+			"bytes": 132954,
+			"sha256": "edf9a12c4c0980e5b8d1610ed1dd394895a75735bbda16b6c59b658ef2088dbe"
+		},
+		"office-moves.webp": {
+			"bytes": 144174,
+			"sha256": "7396de85974e483b5a4feb090f2d4cd96d2ee45a4ce94fc37700e6c8ed892a2d"
+		},
+		"pallets.webp": {
+			"bytes": 164082,
+			"sha256": "6a0496633412e6ed4806cfa40d9a45bde66b07a4d81e939a2ca02de7ac5bf978"
+		},
+		"piano.webp": {
+			"bytes": 104348,
+			"sha256": "8a710fa61da74a65e416bd37efbf52568565f6a7a3ea32afed04b6b8e8b118d7"
+		},
+		"same-day.webp": {
+			"bytes": 170158,
+			"sha256": "215a53502718137178c76291f18c623429bfda61d0881fa8c4979f8621049d13"
+		},
+		"storage.webp": {
+			"bytes": 169950,
+			"sha256": "4594f781b314a5694c74fb197aacda32a0061ffebe43ddc1ee8fb90c7f1aea6a"
+		}
+	}
+}

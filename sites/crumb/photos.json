@@ -1,0 +1,81 @@
+{
+	"set": "1",
+	"files": {
+		"brownies.webp": {
+			"bytes": 128310,
+			"sha256": "1a51b2fb27b798de3a92366cc805d40ec58038875e3afde43043614ad007a9d7"
+		},
+		"cheesecake.webp": {
+			"bytes": 91704,
+			"sha256": "e8da6c3784e948caa32b5a0177943a8802d1671f8f57fc017ec1089657d7e50b"
+		},
+		"coffee-cake.webp": {
+			"bytes": 103958,
+			"sha256": "cbfd596ab760b98a03d2e9e4217f87e3614ea4cb7879f6adb9ab4041a91686d1"
+		},
+		"confetti-cake.webp": {
+			"bytes": 103432,
+			"sha256": "a5070e0d18994cabfca2ee93e322050fa977d78c3131c90281a14b6c5c846b7a"
+		},
+		"cookie-tin.webp": {
+			"bytes": 92342,
+			"sha256": "af691c55e500677eb882ce2b9d393f731573ca28fd1c6ec1891b05798cee1081"
+		},
+		"counter.webp": {
+			"bytes": 116306,
+			"sha256": "7b627a65c04e34c756d897931fece2c98a02b505cebfa1d806e27c1e275e4fcd"
+		},
+		"cupcake-box.webp": {
+			"bytes": 93652,
+			"sha256": "6254ec50342abbb72a8886c73ad5bc6fe8e1e9322decf21c984339871ce6a762"
+		},
+		"cupcake-tray.webp": {
+			"bytes": 126984,
+			"sha256": "9f69fd4e35b7c3e46c9264bae270dadb6e106a578a81a42901f6b5c982d30c03"
+		},
+		"cupcakes.webp": {
+			"bytes": 103638,
+			"sha256": "68fff3b8c6a66bdf1ab071676302052617deb32d9001dd9e77fb66743c2f7d94"
+		},
+		"dessert-pots.webp": {
+			"bytes": 101896,
+			"sha256": "94e3dd6629797cd1c4c128e2995e0d0e6c458f4f672fb5642b18b2fec079a20a"
+		},
+		"drip-cake.webp": {
+			"bytes": 65704,
+			"sha256": "20c42db9dae41cbf562a7b696c27e089b2b25f06bf7e61cbed2df5e20f108e83"
+		},
+		"fudge-cake.webp": {
+			"bytes": 84320,
+			"sha256": "b21513744a998437dfcd4210243cde3b27ab943a14cfe8f467b0d7b0f2ac0654"
+		},
+		"kitchen.webp": {
+			"bytes": 122766,
+			"sha256": "a9b4d9b5123feeeacda0dab0c12811888337297891c935b8c2471a4398860949"
+		},
+		"lemon-cupcakes.webp": {
+			"bytes": 124664,
+			"sha256": "9ade0727c94b04354e17779218d4b56703f2c1782993148e60c6e97db6dc9276"
+		},
+		"lemon-tart.webp": {
+			"bytes": 109344,
+			"sha256": "cf9c74a0d291714f7462132ff59b5de259eaf00186896b91e9e75f289763fd37"
+		},
+		"macarons.webp": {
+			"bytes": 90548,
+			"sha256": "206070041c0415a664b7b1fd91f3dfa9ac50bd764871dfb2a295f39cc060a158"
+		},
+		"mint-cupcakes.webp": {
+			"bytes": 94918,
+			"sha256": "fbf477bbc1856f4f5c8f3fc86dca76883d942cf61bf57f90ad5ca11c8642ecd8"
+		},
+		"rainbow-cake.webp": {
+			"bytes": 127032,
+			"sha256": "6faafed3a44f941fcee6c6c54d5b44515706fcd9b2a2862400b7de36b192be23"
+		},
+		"wedding-cake.webp": {
+			"bytes": 102834,
+			"sha256": "614fb153e0113b11f54f1acf517a0d08260b2984179b3314d961a61e0722bb4f"
+		}
+	}
+}

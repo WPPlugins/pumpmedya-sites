@@ -1,0 +1,41 @@
+{
+	"set": "1",
+	"files": {
+		"brewhouse.webp": {
+			"bytes": 163292,
+			"sha256": "166f131aacf87b395833dd4f61cc8393d68a53458651ce9101c288f08dc3c3a7"
+		},
+		"gallery-bar.webp": {
+			"bytes": 131916,
+			"sha256": "48d15852144fd978ca80d520fdd5380249ceaeee087716e308aa66217eb6a6e2"
+		},
+		"gallery-bottles.webp": {
+			"bytes": 175294,
+			"sha256": "2efa3cb31dc71bd88d1e785f5fc82f0b2cc8097d70a2fd5a5121dd1a41c06e59"
+		},
+		"gallery-flight.webp": {
+			"bytes": 84876,
+			"sha256": "1ef3ecc44e299f99b941acc2ab60b1c1f9cc1ef116d26b35b2d1693c12f8a77c"
+		},
+		"gallery-pizza.webp": {
+			"bytes": 105030,
+			"sha256": "838b043d5f4272e7313df0db791d5c92b05e64f8d42c4888f568f564c1abd324"
+		},
+		"gallery-pour.webp": {
+			"bytes": 88588,
+			"sha256": "89cc33c6b616860e2fa0f9853365e739a93a9fae93e670a0f62ede48ebdafe78"
+		},
+		"gallery-table.webp": {
+			"bytes": 136324,
+			"sha256": "fea796d37b038c8b4119ae2e11adff367906a502459792301066b3a298787cf2"
+		},
+		"hero.webp": {
+			"bytes": 114856,
+			"sha256": "ce168c774231a73f4f368b6ab2cf571d507db098f7119b6546c6537438a735ad"
+		},
+		"story.webp": {
+			"bytes": 73392,
+			"sha256": "1726252d1c216ce1d70dd794219af0963c53d4ea52b3c1c51310d08c80173b64"
+		}
+	}
+}

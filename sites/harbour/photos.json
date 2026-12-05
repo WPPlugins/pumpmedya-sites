@@ -1,0 +1,57 @@
+{
+	"set": "1",
+	"files": {
+		"crab.webp": {
+			"bytes": 109332,
+			"sha256": "8361e4110b6860f41ffa04d931a488fe62150b79e584bed045bd3daf0be7dfb7"
+		},
+		"dining-room.webp": {
+			"bytes": 141642,
+			"sha256": "bccda33ab631e25ce4a98a93b5e4d751c580fb3d14772b748af63ad2d017d2d5"
+		},
+		"full-house.webp": {
+			"bytes": 174072,
+			"sha256": "bed305554a5b09040658fbe1b12a2a561e0348981746562128399e9dbd8525af"
+		},
+		"grill-plate.webp": {
+			"bytes": 95176,
+			"sha256": "353f0cc754a04178a3cefdf91988a455c69a88df23bb8cab34f68605d250a042"
+		},
+		"hatch.webp": {
+			"bytes": 122570,
+			"sha256": "2793a3fce0f0a0695b8f7d1853ba017a1f274d86aa5c95dfd99261e170c9ef01"
+		},
+		"kitchen.webp": {
+			"bytes": 108398,
+			"sha256": "f3c3b1f0e60062057d804d57bc0bf69c8415d47a224e82a893053c331a6bafdc"
+		},
+		"pudding.webp": {
+			"bytes": 99794,
+			"sha256": "91706cbf70e3b093bfc1aaa6cf255aaf0d330c97dae65feba86274ca114b007e"
+		},
+		"quay.webp": {
+			"bytes": 188530,
+			"sha256": "365da970a13d61d59390dd2dc534da1a9f1ce260a67f3f74cccc2e9ec8628796"
+		},
+		"tables.webp": {
+			"bytes": 119602,
+			"sha256": "a74aa76305a7ae42b2633ea5cc06769e19df6ad0f631b8e155d09a1844b2068f"
+		},
+		"team-kath.webp": {
+			"bytes": 76256,
+			"sha256": "658490882df2991ffedbcb76e8bf663281e1c403ca85a6188ed1a6d9a4eb0b73"
+		},
+		"team-marek.webp": {
+			"bytes": 95712,
+			"sha256": "d841458b1f4ce35aae5f6acbb7df5f0c0d63b4918f6ddb1ee41e985a1b05f8f6"
+		},
+		"team-sam.webp": {
+			"bytes": 66118,
+			"sha256": "b421fdb14fe3097d6648d1867eabbccf4f5d0de30ac69424ce4399c9ce58ca71"
+		},
+		"terrace.webp": {
+			"bytes": 166642,
+			"sha256": "42170a636a6e9f27fb98342b48116df23356218da137663f86650238bed5278e"
+		}
+	}
+}

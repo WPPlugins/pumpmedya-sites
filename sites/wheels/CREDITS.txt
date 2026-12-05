@@ -1,0 +1,15 @@
+GreenLight (Wheels) starter site: credits and licences
+
+Business
+GreenLight Driving School, its instructors, ADI numbers, cars, prices,
+course dates, reviews, phone numbers and address are fictional and made up
+for this demo.
+
+Images (images/*.svg) and screenshot.webp
+Drawn for PumpPress Sites by Pumpmedya as placeholder illustrations.
+Copyright 2026 Pumpmedya. Licensed under the GNU GPL v2 or later, like the
+rest of the plugin. Replace them with your own photographs.
+
+Fonts (shared font library, sites/_fonts/rubik)
+Rubik, Copyright 2015 The Rubik Project Authors, SIL Open Font License 1.1.
+Full licence text in the font folder's OFL.txt.

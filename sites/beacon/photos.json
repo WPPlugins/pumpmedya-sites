@@ -1,0 +1,77 @@
+{
+	"set": "1",
+	"files": {
+		"case-continuity.webp": {
+			"bytes": 104228,
+			"sha256": "305a76d66fc340898c5016e56f01bdd8befaaf6e011cdda21dde79f70bcd32ba"
+		},
+		"case-helpdesk.webp": {
+			"bytes": 133804,
+			"sha256": "45d6e7526e62dd733c3d0f8524d2485c43969c5331384bb401e238b28b17edf7"
+		},
+		"case-migration.webp": {
+			"bytes": 79840,
+			"sha256": "139872f379b23341a70e1eabceb1dc30bb61438a74fc45f90823b84d615517d3"
+		},
+		"case-network.webp": {
+			"bytes": 109568,
+			"sha256": "37d4ea765eed49b004062f9dd01d41c94343e5f7bc86882bc896882c16b00dd9"
+		},
+		"case-projects.webp": {
+			"bytes": 138950,
+			"sha256": "316de41f7009e9b164b895fae4260d46eead596049d7b98d2d9d0a347a4455f7"
+		},
+		"case-security.webp": {
+			"bytes": 108542,
+			"sha256": "3f206e88f8885583c36c7a247828a9ccd14e03c25ceddf0ad15f1aa5c0e59a61"
+		},
+		"office.webp": {
+			"bytes": 136396,
+			"sha256": "c762cf5d088386c3b5af5c9462a950326a7a0d0ae0cf444385662bd2ac1bc7ae"
+		},
+		"ops.webp": {
+			"bytes": 132452,
+			"sha256": "1359836abffb61eb511b04a697de89fd9a6327217dbb00c9c73bd8933127b8d1"
+		},
+		"svc-backup.webp": {
+			"bytes": 113338,
+			"sha256": "c7e5c9d524178de14548843ab169fd7f8effe78b0bdcf77ae7b8e65fc2d47491"
+		},
+		"svc-cloud.webp": {
+			"bytes": 82962,
+			"sha256": "f45c6e06078ab4c6c06d64068c8b455f9ae959faa3e09eee4fdac34423bc367b"
+		},
+		"svc-helpdesk.webp": {
+			"bytes": 102476,
+			"sha256": "b0e24271c6b31fb30d93f122a0ef02bcb6d3a677a68af6c0030bfa051cb97300"
+		},
+		"svc-managed.webp": {
+			"bytes": 99622,
+			"sha256": "6ffb2c8f2ad24c338f6eb5eef8e7df28289ff5c463b61ea4ea3f49b2739eb7f9"
+		},
+		"svc-projects.webp": {
+			"bytes": 145252,
+			"sha256": "00cbf6195f1cd63ddd40581147ac7402600302cd34ab1984af341183cea4dd8b"
+		},
+		"svc-security.webp": {
+			"bytes": 85942,
+			"sha256": "ba1f22de2660dfe561730c89d84dedf38e894a163bd0f0a5ba9c198c21032b61"
+		},
+		"team-adam.webp": {
+			"bytes": 74772,
+			"sha256": "ff428b7a01781e9d9cbbb07a05a7a945e8cc446a42e892a3a4731455ca533bd3"
+		},
+		"team-nadia.webp": {
+			"bytes": 68128,
+			"sha256": "8e088c74a0af2774dbfd807ffc163775192c51b4dde448a32c3e2409c1987ac6"
+		},
+		"team-ruth.webp": {
+			"bytes": 73680,
+			"sha256": "ac1eea95db67893573984347af204ea6ae3361c1f81f54467996928100c33bbd"
+		},
+		"team-tom.webp": {
+			"bytes": 54522,
+			"sha256": "a419e9b5d13f9dc4f8fe310f79b07ab57bd70a5a45b5a883fddc3f210afa6ff5"
+		}
+	}
+}

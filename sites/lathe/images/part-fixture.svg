@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Chassis weld fixture with toggle clamps">
+<title>Chassis weld fixture with toggle clamps</title>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#dde1e6" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="900" fill="#f3f5f7"/><rect width="1200" height="900" fill="url(#g)"/>
+
+<rect x="160" y="600" width="880" height="70" fill="#272b31"/><rect x="200" y="300" width="60" height="300" fill="#3c4148"/><rect x="940" y="300" width="60" height="300" fill="#3c4148"/><rect x="200" y="300" width="800" height="50" fill="#3c4148"/>
+<path d="M330 600l140-220h260l140 220" fill="none" stroke="#c3c9d0" stroke-width="30"/>
+<rect x="430" y="350" width="60" height="70" fill="#00a6d6"/><rect x="710" y="350" width="60" height="70" fill="#00a6d6"/>
+</svg>

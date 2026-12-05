@@ -1,0 +1,18 @@
+{
+	"slug": "lantern",
+	"name": "Lantern",
+	"sector": "Inn and hotel",
+	"description": "A nine-room coaching inn with a restaurant in the Lake District: rooms with rates, tonight's set menu, walks from the door, guest reviews and an enquiry page.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "the-house", "title": "The house", "pattern": "the-house", "front": false },
+		{ "slug": "rooms", "title": "Rooms", "pattern": "rooms", "front": false },
+		{ "slug": "gallery", "title": "Gallery", "pattern": "gallery", "front": false },
+		{ "slug": "book", "title": "Book", "pattern": "book", "front": false }
+	],
+	"menu": [ "home", "the-house", "rooms", "gallery", "book" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

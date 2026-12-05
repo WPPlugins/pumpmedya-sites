@@ -133,7 +133,10 @@ class Admin_Page {
 		// The importer refuses on its own when the theme is not PumpPress.
 		$result = Importer::import(
 			$slug,
-			array( 'credit' => ! empty( $_POST['credit'] ) )
+			array(
+				'credit' => ! empty( $_POST['credit'] ),
+				'photos' => ! empty( $_POST['photos'] ),
+			)
 		);
 		set_transient( self::result_key(), array_merge( array( 'site' => $slug ), $result ), 5 * MINUTE_IN_SECONDS );
 
@@ -371,6 +374,24 @@ class Admin_Page {
 				<input type="hidden" name="action" value="<?php echo esc_attr( self::ACTION ); ?>" />
 				<input type="hidden" name="site" value="<?php echo esc_attr( $site['slug'] ); ?>" />
 				<?php wp_nonce_field( self::nonce_action( $site['slug'] ) ); ?>
+				<?php $photo_bytes = Photos::total_bytes( $site ); ?>
+				<?php if ( $photo_bytes > 0 ) : ?>
+					<p>
+						<label for="pumpmedya-sites-photos">
+							<input type="checkbox" name="photos" id="pumpmedya-sites-photos" value="1" />
+							<?php
+							echo esc_html(
+								sprintf(
+									/* translators: %s: download size, for example 3 MB. */
+									__( 'Use photographs instead of illustrations (downloads %s from pumpmedya.com)', 'pumpmedya-sites' ),
+									size_format( $photo_bytes, 1 )
+								)
+							);
+							?>
+						</label>
+					</p>
+					<p class="description"><?php esc_html_e( 'The photos are saved in your uploads folder. Your site sends no other data; pumpmedya.com sees your server address like any web request.', 'pumpmedya-sites' ); ?></p>
+				<?php endif; ?>
 				<p>
 					<label for="pumpmedya-sites-credit">
 						<input type="checkbox" name="credit" id="pumpmedya-sites-credit" value="1" />
@@ -597,6 +618,7 @@ class Admin_Page {
 
 		$labels = array(
 			'assets'               => __( 'Images in the uploads folder', 'pumpmedya-sites' ),
+			'photos'               => __( 'Photographs in the uploads folder', 'pumpmedya-sites' ),
 			'front_page'           => __( 'Front page setting', 'pumpmedya-sites' ),
 			'navigation'           => __( 'Navigation menu', 'pumpmedya-sites' ),
 			'template_part:header' => __( 'Header', 'pumpmedya-sites' ),

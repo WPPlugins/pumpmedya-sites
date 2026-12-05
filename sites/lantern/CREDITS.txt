@@ -1,0 +1,15 @@
+Lantern starter site: credits and licences
+
+Business
+The Lantern at Rydal Beck, its rooms, rates, hosts, staff, reviews and
+address are fictional and made up for this demo.
+
+Images (images/*.svg) and screenshot.webp
+Drawn for PumpPress Sites by Pumpmedya as placeholder illustrations.
+Copyright 2026 Pumpmedya. Licensed under the GNU GPL v2 or later, like the
+rest of the plugin. Replace them with your own photographs.
+
+Fonts (shared font library, sites/_fonts/cormorant-garamond and sites/_fonts/dm-sans)
+Cormorant Garamond, Copyright 2015 The Cormorant Project Authors, SIL Open
+Font License 1.1. DM Sans, Copyright 2014 The DM Sans Project Authors, SIL
+Open Font License 1.1. Full licence text in each font folder's OFL.txt.

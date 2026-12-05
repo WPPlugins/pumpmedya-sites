@@ -1,0 +1,70 @@
+/*
+ * Anvil (Kestrel Precision) starter site: styles that theme.json cannot
+ * express.
+ *
+ * Loaded by PumpPress Sites on the front end and in the editors while
+ * Anvil is the imported site and its theme is active (after the global
+ * styles, so it can refine them). Kept out of Global Styles because WordPress
+ * removes custom CSS from Global Styles saved by users without the
+ * unfiltered_html or edit_css capability.
+ *
+ * @package PumpPress_Sites
+ * @license GPL-2.0-or-later
+ */
+
+:root :where(.wp-block-image) img{display:block}
+:root :where(.wp-block-separator){opacity:1;border-width:0 0 1px 0}
+:where(.wp-site-blocks){font-variant-numeric:tabular-nums}
+:where(.wp-site-blocks) p.has-lead-font-size{max-width:58ch}
+header.wp-block-template-part{position:sticky;top:0;z-index:40}
+.anvil-header .wp-block-site-title a:hover{color:var(--wp--preset--color--base);text-decoration:none}
+.wp-block-navigation .current-menu-item>a{color:var(--wp--preset--color--base)}
+:where(.wp-site-blocks) .wp-element-button:focus-visible,:where(.wp-site-blocks) a:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-text-color):hover{background-color:var(--wp--preset--color--contrast);color:var(--wp--preset--color--base)}
+.wp-block-button.is-style-outline>.wp-block-button__link.has-base-color:hover{background-color:var(--wp--preset--color--base);color:var(--wp--preset--color--gun-deep)}
+.wp-block-button__link.has-gun-deep-background-color:hover{background-color:var(--wp--preset--color--gun)}
+
+/* Cards: picture on top, clipped to the rounded border */
+.anvil-card{overflow:hidden}
+.anvil-card>.wp-block-group:last-child{flex:1}
+.anvil-card h3 a{color:inherit}
+.anvil-card h3 a:hover{color:var(--wp--preset--color--accent);text-decoration:none}
+
+/* Spec tables */
+.wp-block-table.anvil-table{margin:0}
+.wp-block-table.anvil-table table{border-collapse:collapse;width:100%}
+.wp-block-table.anvil-table th,.wp-block-table.anvil-table td{border:0;padding:14px 12px;text-align:left;vertical-align:top}
+.wp-block-table.anvil-table thead{border-bottom:0}
+.wp-block-table.anvil-table thead th{padding:10px 12px;border-bottom:2px solid var(--wp--preset--color--contrast);font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--wp--preset--color--subtle)}
+.wp-block-table.anvil-table tbody td{border-bottom:1px solid var(--wp--preset--color--line)}
+.wp-block-table.anvil-table tbody tr:hover td{background:var(--wp--preset--color--surface)}
+.anvil-caps-table td:nth-child(2),.anvil-park-table td:nth-child(3){font-family:var(--wp--preset--font-family--mono);font-size:13px;color:var(--wp--preset--color--muted)}
+.anvil-caps-table td:last-child{text-align:right;white-space:nowrap}
+.anvil-caps-table td:last-child a{display:inline-block;padding:10px 14px;border:2px solid var(--wp--preset--color--contrast);border-radius:4px;font-size:12px;font-weight:700;line-height:1;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;color:var(--wp--preset--color--contrast)}
+.anvil-caps-table td:last-child a:hover{background:var(--wp--preset--color--contrast);color:var(--wp--preset--color--base)}
+.anvil-park-table{margin-top:30px!important}
+
+/* Contact details */
+.anvil-list a{text-decoration:underline}
+
+@media (min-width:600px) and (max-width:1279.98px){
+body .anvil-sectors.anvil-sectors{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:599.98px){
+body .anvil-sectors.anvil-sectors{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:1000px){
+body .anvil-header-quote.anvil-header-quote{display:none}
+}
+@media (max-width:900px){
+body .anvil-spec.anvil-spec{grid-template-columns:repeat(2,minmax(0,1fr))}
+.anvil-spec-cell{border-bottom:1px solid var(--wp--preset--color--gun-line)}
+.anvil-spec-cell:nth-child(2n){border-right:0!important}
+body .anvil-steps.anvil-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.anvil-steps>:last-child:nth-child(odd){grid-column:1/-1}
+.anvil-step{border-right:0!important;border-bottom:1px solid var(--wp--preset--color--line);padding-bottom:18px}
+}
+@media (max-width:760px){
+.wp-block-table.anvil-table th,.wp-block-table.anvil-table td{padding:10px 8px}
+.anvil-caps-table{overflow-x:auto}
+}

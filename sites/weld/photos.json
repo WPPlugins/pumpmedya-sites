@@ -1,0 +1,41 @@
+{
+	"set": "1",
+	"files": {
+		"architectural.webp": {
+			"bytes": 183360,
+			"sha256": "46616067cb919ed63bc4d749b0052ab06ed45bed80c3de74304691733891e58f"
+		},
+		"crew.webp": {
+			"bytes": 140090,
+			"sha256": "d69f84beac004d286c90095adbbd67689683c2de2095129603eaa23e326286d1"
+		},
+		"erection.webp": {
+			"bytes": 165938,
+			"sha256": "bf1a4298437463e3d54ce2a185f3b3d7c66acf93807c1af37acf1cf7a52bd55e"
+		},
+		"footbridge.webp": {
+			"bytes": 173992,
+			"sha256": "0a61ea66c2d31b32812e41cde1d2e8dcf015262b8c1e7b97b80a2a70286cd313"
+		},
+		"mezzanine.webp": {
+			"bytes": 165274,
+			"sha256": "cd24c71e913014967f361f3e07154ce081f4772e1ad2d1a048a0eb0f91f83975"
+		},
+		"science-block.webp": {
+			"bytes": 182368,
+			"sha256": "70ede9942e6baa2c0c98ec03d6a8e22ec78d779239f168ea6adabe6faab4b9b6"
+		},
+		"secondary.webp": {
+			"bytes": 181664,
+			"sha256": "406add64990e99a329626308369745d45ced91541b3b770e483131b603721683"
+		},
+		"site-welding.webp": {
+			"bytes": 106168,
+			"sha256": "ce085f60eb30061a3236dd35d7706619046f1af564bb2b2922e070dcce96e526"
+		},
+		"structural.webp": {
+			"bytes": 218636,
+			"sha256": "0c6e57c189fd9fa4fbfa475459b020b00910900a520deaca80dfb8958ec1f43d"
+		}
+	}
+}

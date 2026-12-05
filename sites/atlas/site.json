@@ -1,0 +1,18 @@
+{
+	"slug": "atlas",
+	"name": "Northline",
+	"sector": "Removals and courier",
+	"description": "A removals and same-day courier firm: an estimate card in the hero, six services with starting prices, three coverage rings, recent jobs, fixed quotes after a video survey and a booking desk.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "services", "title": "Services", "pattern": "services", "front": false },
+		{ "slug": "fleet-and-jobs", "title": "Fleet and jobs", "pattern": "fleet-and-jobs", "front": false },
+		{ "slug": "get-a-quote", "title": "Get a quote", "pattern": "get-a-quote", "front": false }
+	],
+	"menu": [ "home", "about", "services", "fleet-and-jobs", "get-a-quote" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

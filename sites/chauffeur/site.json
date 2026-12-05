@@ -1,0 +1,18 @@
+{
+	"slug": "chauffeur",
+	"name": "Belgrave Executive Cars",
+	"sector": "Chauffeur and airport transfers",
+	"description": "An executive car and airport transfer company: fixed airport prices published by class of car, meet and greet before you land, a fleet of five classes, corporate accounts and a duty office that answers at any hour.",
+	"pages": [
+		{ "slug": "home", "title": "Home", "pattern": "home", "front": true },
+		{ "slug": "journeys", "title": "Journeys", "pattern": "journeys", "front": false },
+		{ "slug": "fleet", "title": "Fleet", "pattern": "fleet", "front": false },
+		{ "slug": "about", "title": "About", "pattern": "about", "front": false },
+		{ "slug": "contact", "title": "Contact", "pattern": "contact", "front": false }
+	],
+	"menu": [ "home", "journeys", "fleet", "about", "contact" ],
+	"header_pattern": "header",
+	"footer_pattern": "footer",
+	"styles": "styles.json",
+	"logo": "images/logo.png"
+}

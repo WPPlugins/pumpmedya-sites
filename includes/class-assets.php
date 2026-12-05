@@ -87,9 +87,10 @@ class Assets {
 	}
 
 	/**
-	 * URL of a site file for patterns: the copy in uploads when it exists,
-	 * otherwise the file in the plugin (for example in the pattern inserter
-	 * before the site was imported).
+	 * URL of a site file for patterns: the downloaded photograph that replaces
+	 * an illustration when there is one (see Photos), then the copy in
+	 * uploads when it exists, otherwise the file in the plugin (for example
+	 * in the pattern inserter before the site was imported).
 	 *
 	 * @param string $slug          Site slug.
 	 * @param string $relative_path Path relative to the site folder, for example images/logo.svg.
@@ -99,6 +100,11 @@ class Assets {
 		$path = Site_Registry::clean_relative_path( $relative_path );
 		if ( '' === $path || null === Site_Registry::get( $slug ) ) {
 			return '';
+		}
+
+		$photo = Photos::replacement( $slug, $path );
+		if ( '' !== $photo ) {
+			return self::base_url( $slug ) . $photo;
 		}
 
 		if ( self::is_copied_path( $path ) && is_file( self::dir( $slug ) . $path ) ) {
@@ -117,8 +123,8 @@ class Assets {
 	 * Photographs: when sites ship JPG or WebP photos, they should become
 	 * media library attachments (media_handle_sideload() with a copy of the
 	 * file) so WordPress makes the responsive sizes, and the patterns should
-	 * reference the attachment ID. TODO: add that step for raster images
-	 * here, keyed by the same state record, once the first photo set lands.
+	 * reference the attachment ID. Photographs (class Photos) are plain
+	 * files as well, for the same reason.
 	 *
 	 * @param array $site   Site.
 	 * @param array $result Import result, passed by reference.

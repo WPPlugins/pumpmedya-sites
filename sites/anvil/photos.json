@@ -1,0 +1,33 @@
+{
+	"set": "1",
+	"files": {
+		"assembly.webp": {
+			"bytes": 119846,
+			"sha256": "5936eb19622b0f8103c5b9ce911b8ea601a12d45eed1a4f0a41b36e2261b4e1d"
+		},
+		"floor.webp": {
+			"bytes": 201870,
+			"sha256": "29613fa71532bf0385f1cdc7218e106151214e27c5376c0fb89ca8e214db9996"
+		},
+		"inspection.webp": {
+			"bytes": 94276,
+			"sha256": "d8001266b20edc0e8bbebe4588a658cfad29f97f9ac3c0ae33e2f1e928c8cc75"
+		},
+		"milling.webp": {
+			"bytes": 131604,
+			"sha256": "6888814f9de9b549aba81f380006d42a702f3e0df7b66f8d293aef0c61603924"
+		},
+		"prototyping.webp": {
+			"bytes": 142804,
+			"sha256": "d82601c7aabe94b09349553f934a115bf21ec614f1e9069eea343b522cc664ce"
+		},
+		"sheet-metal.webp": {
+			"bytes": 174832,
+			"sha256": "f6d372d64e4f030e7ccc630734cbb911cfdaf18d99baebec4a1728d20c55471b"
+		},
+		"turning.webp": {
+			"bytes": 118856,
+			"sha256": "461a109bd070437b7f4fec3f3a9a1c64eefc292a566d17dfc94b25d5208fd720"
+		}
+	}
+}

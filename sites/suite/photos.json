@@ -1,0 +1,81 @@
+{
+	"set": "1",
+	"files": {
+		"balcony-suite.webp": {
+			"bytes": 117342,
+			"sha256": "d5b9b396caa313d061be4f2ecd9622584cafcbcffe5e8baf44bbad8d0a63afe4"
+		},
+		"bar.webp": {
+			"bytes": 100474,
+			"sha256": "1e5cedc383c8a99d74554b1c9ccd62888bfb2ef82800ac13da82c00cca0249b7"
+		},
+		"breakfast.webp": {
+			"bytes": 79626,
+			"sha256": "0dc7ba79d90d61d52c67bae9f6fbb80f97a03bf6ae4de0ced057f847691d4ff7"
+		},
+		"dining-room.webp": {
+			"bytes": 125478,
+			"sha256": "5d2cf48126d3a552b46ac14ccf0e4cbad375e5df685432508b8dcf8b67c6ba0c"
+		},
+		"garden-terrace.webp": {
+			"bytes": 299254,
+			"sha256": "ffcd2f8a641540b77e726072b8c2ad8a480e08cbca4c71976f813515de79f5fe"
+		},
+		"regency-double.webp": {
+			"bytes": 121966,
+			"sha256": "219757fd207f6a879f4881fdb6a56165154b10086dfc30d520cbb6dc7fbad3fd"
+		},
+		"regency-twin.webp": {
+			"bytes": 93902,
+			"sha256": "905d7517503b25a4353a7fd798f3c2ea8f03e2c8508a4da6c06c3d9b1076110d"
+		},
+		"relaxation-room.webp": {
+			"bytes": 124210,
+			"sha256": "3c670d72e1b6add813232ab65d4ce403a64405823b28f0cb0c3e2cc82565ec35"
+		},
+		"sea-view-king.webp": {
+			"bytes": 108660,
+			"sha256": "d71059c5dda2327db55770c98c814c644741ad41050a68c44c696430c1dd700d"
+		},
+		"sea-view-room.webp": {
+			"bytes": 88522,
+			"sha256": "667a7569320e6aef222f766b35381baf997c12dcafd1142172a6f11b56770e1a"
+		},
+		"snug-double.webp": {
+			"bytes": 84720,
+			"sha256": "cd07a46f14cd541dc84dab6bb9443ae516aed789f2413bd9f6bc046a28b9c4c8"
+		},
+		"spa.webp": {
+			"bytes": 58230,
+			"sha256": "2b9283951935070be9d8325830d636b2a47cf9f3dcc9e15e9941a7c81f3b94b2"
+		},
+		"team-michael.webp": {
+			"bytes": 82026,
+			"sha256": "a001bd3fcf3adf229ffd88e3a298d66dc8a92eeef81864fb68534596dfda43ae"
+		},
+		"team-nadia.webp": {
+			"bytes": 46052,
+			"sha256": "901cb7eb14ebc164d2be3374af28a2f690ceac8a34215031df6a996b9f765bed"
+		},
+		"team-ruth.webp": {
+			"bytes": 73588,
+			"sha256": "f9c9fd1d70fd8325550a3e0738e24f8ca9191b32530f44e72bd4eba9b9ab3e2b"
+		},
+		"team-tomas.webp": {
+			"bytes": 69972,
+			"sha256": "141926cba888cd9be355fdb78d182bba4e0e7f9984c7339a205f76bc1f7b9816"
+		},
+		"the-attic.webp": {
+			"bytes": 105006,
+			"sha256": "419d971076bd574285e47a481fa4abeee8c0fcce70fe502114ca41509e453b00"
+		},
+		"the-hall.webp": {
+			"bytes": 98042,
+			"sha256": "b3526a4b311da84be4a02f4601148eb4af0e708985a6c7132a3668b7ea9eb4ae"
+		},
+		"the-house.webp": {
+			"bytes": 187206,
+			"sha256": "1026c0f6374161fc2181c750b9ffba57f7bc5780ecb55f471f72a5a7d371906e"
+		}
+	}
+}

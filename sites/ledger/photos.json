@@ -1,0 +1,37 @@
+{
+	"set": "1",
+	"files": {
+		"office.webp": {
+			"bytes": 165088,
+			"sha256": "f8c925cf55861d298549c6f056ee8a2f1e170af76f7234227b123e27c4ff03c9"
+		},
+		"post-compliance.webp": {
+			"bytes": 84274,
+			"sha256": "97ab245e0331deb20b26be7e5e75644960a18e11fb0ff435b7eba236e114aa71"
+		},
+		"post-growth.webp": {
+			"bytes": 108064,
+			"sha256": "3f1184435ddbdf1e2f9687f7d5ed5b0e8b7a903c437ef49391aa6560d9037dd4"
+		},
+		"post-rd.webp": {
+			"bytes": 134494,
+			"sha256": "bfaea61989ff06bb390d0b19dcdfcf0efe60a3d6a2803578a616c284ea345d54"
+		},
+		"post-tax.webp": {
+			"bytes": 72586,
+			"sha256": "7837a8db16550ecce85c3c4c19df1cf32e04c5d83c196101d9c9a44d8b630529"
+		},
+		"team-claire.webp": {
+			"bytes": 64068,
+			"sha256": "b9f40d5a7d0371397061850c4e7d673cddf9a6298faac613be4ec29a6e466be1"
+		},
+		"team-daniel.webp": {
+			"bytes": 75102,
+			"sha256": "f71bb88d63f983fca1f8f5bb9db6f80f37020a16b7ff99f268da1924b1232700"
+		},
+		"team-leyla.webp": {
+			"bytes": 62840,
+			"sha256": "07600a6d9a08dd948f5d9cf8a9cf5ce441d4b752d88e39d0e119d87cde1d42a0"
+		}
+	}
+}

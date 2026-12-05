@@ -1,0 +1,129 @@
+{
+	"set": "1",
+	"files": {
+		"hero-clinician.webp": {
+			"bytes": 48714,
+			"sha256": "f665d748e2030a3b597eb4562af144a13190592176f0558414f8d4b479e3e707"
+		},
+		"hero-smile.webp": {
+			"bytes": 50114,
+			"sha256": "36e8028a45d75cf2529b1c9152742b4224040dbfcc6fdcff4f4d974f2dae23f7"
+		},
+		"hygiene-surgery.webp": {
+			"bytes": 78038,
+			"sha256": "e4a1857de77fd484f3562970eb12a740ed36448e9f25a6a62d3af3e601d50ebe"
+		},
+		"implant-theatre.webp": {
+			"bytes": 70864,
+			"sha256": "32fb9c0155da198761980d5062259e7bc7d906022c3b777fa4298997c32ac64f"
+		},
+		"reception.webp": {
+			"bytes": 106386,
+			"sha256": "154ba190e7d554bcf2acaf1aecb290043be7746e022063833008e1ef9272a877"
+		},
+		"scanning-room.webp": {
+			"bytes": 67272,
+			"sha256": "a85f5f101d95397f8eb61dc8cbf6803461c40488a587daef18785cff22fcbc72"
+		},
+		"smile-aligners-after.webp": {
+			"bytes": 64504,
+			"sha256": "446418e2c56a9891bdeb31245d006533d52495e26d2b363471b68a79d68116ea"
+		},
+		"smile-aligners-before.webp": {
+			"bytes": 71852,
+			"sha256": "be3680d5ef8b16d0cb501e88a5c1518c40cb9bec2b72169ed98c91050b4c3353"
+		},
+		"smile-bonding-after.webp": {
+			"bytes": 126558,
+			"sha256": "2591567076a2fa84aaee450336d508fc7a86053c670d9cef9e2e1b8bef0748d6"
+		},
+		"smile-implant-after.webp": {
+			"bytes": 97944,
+			"sha256": "3338e513d39fe7bc17c0836a9cdf6aec853606c0991bbb23640e1418995f9aab"
+		},
+		"smile-veneers-after.webp": {
+			"bytes": 55338,
+			"sha256": "88db6d87596a07e31aca2ee56e103712014cd9612f6e96bb07d50d72763ea928"
+		},
+		"surgery-one.webp": {
+			"bytes": 63766,
+			"sha256": "de7b4e8cc5c43c6a75dc3c3a7f53afb5a866ab94a9eaf247f13ab88841c19801"
+		},
+		"team-amara.webp": {
+			"bytes": 54270,
+			"sha256": "f2c28691db2483b2bee06ff4c4e1a52ba70a07a4eaac0af9fa829ed76c4c67dc"
+		},
+		"team-helen.webp": {
+			"bytes": 53406,
+			"sha256": "944e6237a0c425b8a776526f12045c1cdb6e9fd2c95894a87b65356790918444"
+		},
+		"team-kirsty.webp": {
+			"bytes": 56820,
+			"sha256": "853ea6257918e74dea2f2d03f14bd378bad9cb40727235d44b0c10c799258f34"
+		},
+		"team-lucy.webp": {
+			"bytes": 45294,
+			"sha256": "6a6d2e043aee230383bff9b15fc8f406afa07b519bb3159fa16af97cc2414ed1"
+		},
+		"team-ravi.webp": {
+			"bytes": 52922,
+			"sha256": "a0a83cf5a707fbeb4399335a5070da25ff2647a56a4aecdcddeed5e3c9658945"
+		},
+		"team-sam.webp": {
+			"bytes": 42126,
+			"sha256": "d5ad0ad16547ec8a2afd19acd57acd8b37fa482ffcaeb50546614e83f7007756"
+		},
+		"treat-aligners.webp": {
+			"bytes": 34252,
+			"sha256": "88b4a39b29e83788c62a0b7e37aa18020aa9f84be9a8555dc1d22d5cabc67deb"
+		},
+		"treat-bonding.webp": {
+			"bytes": 65084,
+			"sha256": "cd80c1cd3aa80dbd9e43a992b16e875b7bb3d5bc6111c1af72ef747c14ea4e2a"
+		},
+		"treat-braces.webp": {
+			"bytes": 70990,
+			"sha256": "ffcc632aa1c2c7f7c4567000132115919fca4222b25f671231d79fad6caeae34"
+		},
+		"treat-children.webp": {
+			"bytes": 77090,
+			"sha256": "d26099c9760d70f896eee0303b16a4d6a9d894c39a4c57e8b476a8242350d271"
+		},
+		"treat-crown.webp": {
+			"bytes": 65762,
+			"sha256": "dad8e0d5d559dc6edfac48984179a5f3adc6cd2e4961ab011c838ee567842249"
+		},
+		"treat-emergency.webp": {
+			"bytes": 77650,
+			"sha256": "0dba8451e9f080584188e6c907a9784a3e62d4ce3b37043675458e0437b1c10e"
+		},
+		"treat-exam.webp": {
+			"bytes": 75504,
+			"sha256": "f5abc2c449bbc57081ce7d881d11a211f932770d95290bb13b23b2031efee0b7"
+		},
+		"treat-hygiene.webp": {
+			"bytes": 70600,
+			"sha256": "c4e31cf37c518565cf5724bf0f82a68d4e6bac9665729a38addc75d08e5ceaad"
+		},
+		"treat-implant.webp": {
+			"bytes": 60848,
+			"sha256": "6c9c9231b035c7e77c6f9373463ace4ff89dbc851ad6c79fd0b424993f629371"
+		},
+		"treat-rootcanal.webp": {
+			"bytes": 79190,
+			"sha256": "2c25074ce4699ed6aa8842114e4c72bcc199d5648b6442e877f071821be52fa3"
+		},
+		"treat-veneers.webp": {
+			"bytes": 72214,
+			"sha256": "0bd598953d8d26a99064f88b1a5333bf49bca8ac766322805fca1bec6ce3c4c7"
+		},
+		"treat-whitening.webp": {
+			"bytes": 66376,
+			"sha256": "31d8ca8f9f2e84c35dc71d443f33cf5db745db7b0a671a3360f467fa85ba32c5"
+		},
+		"waiting-area.webp": {
+			"bytes": 130682,
+			"sha256": "f6c8d922c5e09b7f4554d2854a53e030629165a5f98cb6da8f99b98cc6a71576"
+		}
+	}
+}

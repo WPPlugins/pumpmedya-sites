@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Cylindrical grinder dressing a hardened shaft">
+<title>Cylindrical grinder dressing a hardened shaft</title>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#dde1e6" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="750" fill="#f3f5f7"/><rect width="1200" height="750" fill="url(#g)"/>
+
+<circle cx="600" cy="230" r="170" fill="#3c4148"/><circle cx="600" cy="230" r="120" fill="#c3c9d0"/><circle cx="600" cy="230" r="40" fill="#272b31"/>
+<rect x="160" y="410" width="880" height="70" fill="#ffffff"/><rect x="100" y="395" width="70" height="100" fill="#272b31"/><rect x="1030" y="395" width="70" height="100" fill="#272b31"/>
+<path d="M560 405l-80-60M600 405l0-40M640 405l90-55M580 405l-40-70M620 405l40-75" stroke="#00a6d6" stroke-width="6" stroke-linecap="round"/>
+<rect x="60" y="560" width="1080" height="60" fill="#3c4148"/>
+<path d="M160 680H1040M160 662V698M1040 662V698" stroke="#00a6d6" stroke-width="4"/>
+</svg>

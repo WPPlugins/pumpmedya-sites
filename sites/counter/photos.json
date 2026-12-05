@@ -1,0 +1,61 @@
+{
+	"set": "1",
+	"files": {
+		"bakers.webp": {
+			"bytes": 119488,
+			"sha256": "95ee5f27a3030cb60b832227f7e9c5d8819ad8966ea7d710d4121e6d91366712"
+		},
+		"baklava.webp": {
+			"bytes": 99044,
+			"sha256": "10d5c5ed82b49fd8d1d617a8a504dce585e061c1fc8b4ac4472bead5516550c7"
+		},
+		"cafe-table.webp": {
+			"bytes": 79618,
+			"sha256": "6afa95598b5ff198e09949d3a4f4cceb826cb9f64b1a20ffd25a3027cb6badc8"
+		},
+		"cinnamon-bun.webp": {
+			"bytes": 94358,
+			"sha256": "4b55be935207167d74183f7dc5e0c829d21d328f36976913c05dc77cbab13858"
+		},
+		"counter.webp": {
+			"bytes": 186204,
+			"sha256": "3233956d8ff580f6b0c89926a473bf86e137dbd6ac8067f0408279b0911518f4"
+		},
+		"kunefe.webp": {
+			"bytes": 119808,
+			"sha256": "eedf9c2192ef9963f457daeb105b3775f2a646d314d292f901e838aeb7c623db"
+		},
+		"lahmacun.webp": {
+			"bytes": 102148,
+			"sha256": "973ee115b54121eac9b199b0fcd57e072ce82a980775b1442660f35b7f7574ad"
+		},
+		"lentil-soup.webp": {
+			"bytes": 100890,
+			"sha256": "a8248e8d5844a3c4d8eebec6a60669823e53abd78650640d7a15e974fcb17165"
+		},
+		"menemen.webp": {
+			"bytes": 106108,
+			"sha256": "7b9f8801cf562eb69ef63f28491a58dbafca39f97b83a8221128da342c015edc"
+		},
+		"pide.webp": {
+			"bytes": 102568,
+			"sha256": "a222a5f0782a47bc8ef964d77f92f2aaa3d9d58ceb0a226fd4f7c14253deacc1"
+		},
+		"shelves.webp": {
+			"bytes": 177816,
+			"sha256": "f4372c15436645a8476f0d16e9b02e4b57daef81b3f3dc740b5967ef4e03353a"
+		},
+		"simit.webp": {
+			"bytes": 105836,
+			"sha256": "d4838ddac7c98a634a17ff290871c55c9169f1b0cc1847e3a8aad9fb61f1085a"
+		},
+		"sourdough.webp": {
+			"bytes": 124944,
+			"sha256": "27c31a6ca69867ecbedff6467a54b599e013bf6ff7777adf572e8babe6c0b25f"
+		},
+		"turkish-coffee.webp": {
+			"bytes": 91224,
+			"sha256": "0cdc77220127b2399ad41fac30f9169ca6fb298bc4e6698b68416b9551b16a2a"
+		}
+	}
+}

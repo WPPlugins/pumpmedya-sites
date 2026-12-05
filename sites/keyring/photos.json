@@ -1,0 +1,109 @@
+{
+	"set": "1",
+	"files": {
+		"barlow-moor-road.webp": {
+			"bytes": 322870,
+			"sha256": "fa2763a238cef28f32385f7a6b99a9474b0e3a60c6177cd2e3d757becc05b3cc"
+		},
+		"beech-road.webp": {
+			"bytes": 289832,
+			"sha256": "665e5126644b5d7b5dff416f91ad7383856cf02ba229e7dcc539d067cf862b4c"
+		},
+		"blossom-street.webp": {
+			"bytes": 227600,
+			"sha256": "464359b6e40c409110b9eed3910f04647387da2a333345bc83078b3333b9470f"
+		},
+		"branch.webp": {
+			"bytes": 197366,
+			"sha256": "edb0a9d1e5cb1385673f120f3a987ab86e29c788362dd59f9aa8e449e3f06605"
+		},
+		"brooklands-road.webp": {
+			"bytes": 328968,
+			"sha256": "2effcdd9e940f58cd30215b492578ec9dbb8b20f4ad229c2d49b71b67b57cb35"
+		},
+		"burton-road.webp": {
+			"bytes": 302270,
+			"sha256": "2c02621f3001f2496eb050d3853e513f4ba16336856c99ea64149f192a842df8"
+		},
+		"cutting-room-square.webp": {
+			"bytes": 289472,
+			"sha256": "361694036d3c4b72e454fa8a468a9103f54d2a2d6cefa262326ceea692920305"
+		},
+		"heaton-moor-road.webp": {
+			"bytes": 355332,
+			"sha256": "63970dfc1baffc3bc527cd282cae4641aef678eb6ac032cca19ff428a3c299f6"
+		},
+		"hero.webp": {
+			"bytes": 303746,
+			"sha256": "ab2e579bc05b327bb0a8c93a1bb77457a969cbefc990800597b5a342fc46a198"
+		},
+		"lapwing-lane.webp": {
+			"bytes": 343466,
+			"sha256": "8b603d2f8a24cb62a9e9dfb092a3db055b49448e1db96a284c2dda852b43ba02"
+		},
+		"marsland-road.webp": {
+			"bytes": 200666,
+			"sha256": "6ed311269d5994d7745f22cddd7356bd87c07ca054d0de22b4861990ce3a2bb9"
+		},
+		"nell-lane.webp": {
+			"bytes": 237270,
+			"sha256": "35a79b5be68836169ebbd3b1faf7264378c8d5519f224f2933dec6ddf94d6969"
+		},
+		"office.webp": {
+			"bytes": 159396,
+			"sha256": "6b27213c0810733f56093094e7778de1ddb645136f851a5347504ae7040dfa28"
+		},
+		"old-hall-lane.webp": {
+			"bytes": 256122,
+			"sha256": "8870b04a05a78f86589f08dfef3115713fc06724f1c8be8a926c7f0ba99a206d"
+		},
+		"palatine-road.webp": {
+			"bytes": 250146,
+			"sha256": "904df81c3adb2a9982a9b59b6aafafed55c5ee87f3bcaac0c0a364dff9134a0a"
+		},
+		"service-letting.webp": {
+			"bytes": 97202,
+			"sha256": "f52f7558b826ba3ac10e8f34b6620b9270bf041ce5ebd2ebe1fc2a10019a556b"
+		},
+		"service-management.webp": {
+			"bytes": 90296,
+			"sha256": "d9f7841660f5c3261b819b5b4198fd09f7343e04cb8d48735710bc949648921e"
+		},
+		"service-selling.webp": {
+			"bytes": 106812,
+			"sha256": "6add5976fee5c91602752f9f052e328a4217e2269e5f824f89de70e98364998f"
+		},
+		"team-daniel.webp": {
+			"bytes": 122274,
+			"sha256": "933009a89c339b0f56cb726413b5369a74c0cce3e6c8ee4fdb6114c4d263452f"
+		},
+		"team-ellie.webp": {
+			"bytes": 109982,
+			"sha256": "03220ccf6af3cc1671f81ea2f7ab0e615b6579972b76a0576fa9b6f67f8c0e70"
+		},
+		"team-priya.webp": {
+			"bytes": 87538,
+			"sha256": "d8c690fa88e7b03c4f9603371e1feca7840ed0675b2d368295ca05f3ca25f6ab"
+		},
+		"team-ruth.webp": {
+			"bytes": 72000,
+			"sha256": "49e0618846d42c11e52c7c952caae095c1336372039f80dd9015fb4234a3673b"
+		},
+		"team-sam.webp": {
+			"bytes": 65078,
+			"sha256": "9f08bd1d66306e4835f8633ccbe0f7e527b6bedf863925fa7955383b13d66433"
+		},
+		"team-tom.webp": {
+			"bytes": 62448,
+			"sha256": "6d2eb62d3ca77e27f439e75392bc63481f6d2b8b4b566d2b87c023b0309f3199"
+		},
+		"tib-street.webp": {
+			"bytes": 261820,
+			"sha256": "624eb0ad3a50174cef248e42e7a483453ee6ce570a8fe78b0fb0efeb94768183"
+		},
+		"wilbraham-road.webp": {
+			"bytes": 260970,
+			"sha256": "1d47afded50911534752aad4e0c144ecd45da59987984e86313ca8e2b99216ba"
+		}
+	}
+}

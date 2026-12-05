@@ -1,0 +1,37 @@
+{
+	"set": "1",
+	"files": {
+		"lawn.webp": {
+			"bytes": 240444,
+			"sha256": "42b5ca742e83fdb46b7dccc5185b14e1d8811703963cd3a7092e6ce786f49b8f"
+		},
+		"lush.webp": {
+			"bytes": 290786,
+			"sha256": "1f1acee2dd42412dc930b4c18f3dcb93f59f2c74cc1a0b76685a4b5a9c78d72d"
+		},
+		"path.webp": {
+			"bytes": 156658,
+			"sha256": "058b199d7461a3ce141ed648cc1c8bfb08f1a124bc6867e96ec68e0628cbe033"
+		},
+		"soil.webp": {
+			"bytes": 361342,
+			"sha256": "389fea7ddcecf38059cf64739c966c834d33e0826afd7bfa70a6eaa27b0ccab2"
+		},
+		"team-marcus.webp": {
+			"bytes": 129096,
+			"sha256": "966fe893cb1980e7964c0ce482ce7c77938cdfdac3d9b5157b8644f22e899a41"
+		},
+		"team-rebecca.webp": {
+			"bytes": 208594,
+			"sha256": "13750e7b6ba3531e646cc113e7a1dcdcd460468c73efd6bdaf982ec89a1a4e24"
+		},
+		"team-tom.webp": {
+			"bytes": 119360,
+			"sha256": "3b74b896e51adb26324b6524397eec47bed23e2d1f573b10117a9ef1468bb41d"
+		},
+		"trays.webp": {
+			"bytes": 196162,
+			"sha256": "3c954791a2f2a7a176d6fc1fe8ca084df33c3ac19c5256ef1f7a965f2ffa40af"
+		}
+	}
+}

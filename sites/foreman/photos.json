@@ -1,0 +1,69 @@
+{
+	"set": "1",
+	"files": {
+		"after.webp": {
+			"bytes": 89070,
+			"sha256": "4e9eca1e85ef3fb006a9ec1db687964d29cb6fe5655ba0f4b5c5e0de250490c8"
+		},
+		"before.webp": {
+			"bytes": 116648,
+			"sha256": "f72993d19ea2728d6d46cb9f7821843d60fdaa0d89ab49e9e7fb39e410f13798"
+		},
+		"hero.webp": {
+			"bytes": 251034,
+			"sha256": "5b522a72ad6a065bdba63302ac91b434e41a44ff25013002f7110c4e5d178685"
+		},
+		"svc-bathrooms.webp": {
+			"bytes": 110008,
+			"sha256": "c410147e41efde86adb3f396588fa2b07ffb067e4f9453dd413640e37e02cf2e"
+		},
+		"svc-electrical.webp": {
+			"bytes": 79006,
+			"sha256": "82ce7d835a549c8047c72552e6544c93545015a6cd506ccea7389c37be20c9d9"
+		},
+		"svc-extensions.webp": {
+			"bytes": 247866,
+			"sha256": "2149c7323b2b6a25068ef308b816df01f0c88763ac44140804f6e3d36a2d6f58"
+		},
+		"svc-kitchens.webp": {
+			"bytes": 114134,
+			"sha256": "41fcc675db7c4cc08492e42ba837531ecbf84a54fc71d55caf612f0d0bfc8333"
+		},
+		"svc-plumbing.webp": {
+			"bytes": 90122,
+			"sha256": "b1df3760d33b5bd5b6ef4051b9a5406daa14eaca2477569faa8de0877317355b"
+		},
+		"svc-roofing.webp": {
+			"bytes": 204600,
+			"sha256": "d8ea42f388dc65ef1ea9dc42a1ee19f050b2d141f97b171b536a55fa32af12d9"
+		},
+		"team.webp": {
+			"bytes": 258234,
+			"sha256": "24117be8d6dd85318136934a0e5dbef15ad8df7ddc4c035f7f02f3e53f8f08fd"
+		},
+		"work-extension.webp": {
+			"bytes": 236672,
+			"sha256": "12c6e4e48864e3ef915beadc3341d4f486e3293f7c7b6c9f2a60a17a9b5a472c"
+		},
+		"work-kitchen.webp": {
+			"bytes": 88846,
+			"sha256": "5bbe54289bb159629233ae600d54892d8f55365ef3b5c8bbd372bd0a09546e99"
+		},
+		"work-loft.webp": {
+			"bytes": 86542,
+			"sha256": "fc073326c5a9629ba4a11524e46956651473886401a23eada9af74191c8664af"
+		},
+		"work-rewire.webp": {
+			"bytes": 174654,
+			"sha256": "11e5cd7adbe9ae4527c88a213fc1db17b6af4862d927b9482e22950dc0690f9f"
+		},
+		"work-roof.webp": {
+			"bytes": 171418,
+			"sha256": "181ea388b2bd937c62c963eb31a673c6ba1d092cef458a703d4dac347581d15d"
+		},
+		"work-wetroom.webp": {
+			"bytes": 61336,
+			"sha256": "cd17bde601358ac2fed6deac212cad64f04405b6c0b2cede9afa7cf277621629"
+		}
+	}
+}

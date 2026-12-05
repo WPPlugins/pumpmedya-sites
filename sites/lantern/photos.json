@@ -1,0 +1,81 @@
+{
+	"set": "1",
+	"files": {
+		"bar.webp": {
+			"bytes": 142844,
+			"sha256": "74cf2f13e9e43e55d628b2cb99f2ffe4d8d6ed259042059584d3c68c6a974509"
+		},
+		"breakfast.webp": {
+			"bytes": 85508,
+			"sha256": "051098d77bf5743992be2ca4c62d09e505d616f086323747679e6db5f9221042"
+		},
+		"hosts.webp": {
+			"bytes": 124438,
+			"sha256": "42dfbf5710729b0b7222f65ddd07446d379ba875609e0e4f35f261fcef722942"
+		},
+		"inn.webp": {
+			"bytes": 183206,
+			"sha256": "a754f434a7482005758e3f29d366b82eff69823e4ef216582771f2bcde77dda0"
+		},
+		"plating.webp": {
+			"bytes": 100918,
+			"sha256": "f65b68e0a397d4c0744390f2d212fddd13fa38951e34768b6bea049aa07c6248"
+		},
+		"restaurant.webp": {
+			"bytes": 149588,
+			"sha256": "eeabdfbc13a8a20793ae0171abf0017324a2cf1b072fd04f7b10eca4664e7f94"
+		},
+		"room-fairfield.webp": {
+			"bytes": 133320,
+			"sha256": "ecd2944a0f4b717ceeac6495b06ce688044b3acf2967259c6dc490be4b90b584"
+		},
+		"room-grisedale.webp": {
+			"bytes": 134694,
+			"sha256": "ccbf368a6ab24d6465d6f122b80b9328eba2154a6d768800bbe9d42de7132a3d"
+		},
+		"room-helm-crag.webp": {
+			"bytes": 142848,
+			"sha256": "65a379fb0976a00e8ab3023f348adde218890467b9d2728ec6678fa57df5d036"
+		},
+		"room-heron-pike.webp": {
+			"bytes": 159942,
+			"sha256": "011a579555eb55e37fcb28dd1da0d79390d2ff5866a1c2fd639269ed0d6e05d9"
+		},
+		"room-loft.webp": {
+			"bytes": 114850,
+			"sha256": "818886966d64ebc8820be6511ac701b93819c7d59e7722478362494783bc4fe7"
+		},
+		"room-loughrigg.webp": {
+			"bytes": 97826,
+			"sha256": "adb61c26d3358a409d1d2ce4c9beab211ef4343be7079d0b2ae98e8b6cce2471"
+		},
+		"room-nab-scar.webp": {
+			"bytes": 162702,
+			"sha256": "9871bf46fad4117126bf53619dbdbcfbd2f30848bc3c7af606b28d850d7e1fb3"
+		},
+		"room-rydal-water.webp": {
+			"bytes": 138566,
+			"sha256": "ed199c3c44d13b62f5e76f3dcd98479a0ed0ae09bfacceaf0b7816d502d0c352"
+		},
+		"room-silver-how.webp": {
+			"bytes": 93776,
+			"sha256": "5602b4c710e6843e24eaa6b7e7029c8569821219be68d621111bd18797cbb0e5"
+		},
+		"rydal-water.webp": {
+			"bytes": 162012,
+			"sha256": "0871e2ac41d18dfc3d63f915847f62ea0f03753400af097ae10dbc638cb62c07"
+		},
+		"ullswater.webp": {
+			"bytes": 257974,
+			"sha256": "109406d262c5f96d38361c7563c8429162778ccf5d77feb8cf6646f75881cf40"
+		},
+		"valley-mist.webp": {
+			"bytes": 81820,
+			"sha256": "7f0650ceb87a18ff776edf3314d45ac09165aebb32aa7f0f97eeff8e27fef54b"
+		},
+		"walking.webp": {
+			"bytes": 251522,
+			"sha256": "8e9ceec54d9dc5372e0596024de20c27ac88bc934893da52041676858b63eb38"
+		}
+	}
+}

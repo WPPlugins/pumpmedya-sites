@@ -83,6 +83,10 @@ class CLI_Command {
 	 * [--credit]
 	 * : Add a small "PumpPress by Pumpmedya" credit link to the footer.
 	 *
+	 * [--photos]
+	 * : Download the site's photographs from pumpmedya.com and use them
+	 * instead of the bundled illustrations.
+	 *
 	 * [--force]
 	 * : Import even when the active theme is not PumpPress. The site's header,
 	 * footer, colors and fonts then replace those of the active theme.
@@ -118,6 +122,7 @@ class CLI_Command {
 			array(
 				'dry_run' => $dry,
 				'credit'  => (bool) \WP_CLI\Utils\get_flag_value( $assoc_args, 'credit', false ),
+				'photos'  => (bool) \WP_CLI\Utils\get_flag_value( $assoc_args, 'photos', false ),
 				'force'   => (bool) \WP_CLI\Utils\get_flag_value( $assoc_args, 'force', false ),
 			)
 		);

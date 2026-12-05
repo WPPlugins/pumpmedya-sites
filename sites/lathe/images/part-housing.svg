@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Turbine bearing housing with a bolt circle">
+<title>Turbine bearing housing with a bolt circle</title>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#dde1e6" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="900" fill="#f3f5f7"/><rect width="1200" height="900" fill="url(#g)"/>
+
+<circle cx="600" cy="450" r="300" fill="#3c4148"/><circle cx="600" cy="450" r="190" fill="#c3c9d0"/><circle cx="600" cy="450" r="130" fill="#f3f5f7"/><circle cx="600" cy="450" r="130" fill="none" stroke="#00a6d6" stroke-width="8"/>
+<g fill="#272b31"><circle cx="600" cy="205" r="22"/><circle cx="845" cy="450" r="22"/><circle cx="600" cy="695" r="22"/><circle cx="355" cy="450" r="22"/><circle cx="773" cy="277" r="22"/><circle cx="773" cy="623" r="22"/><circle cx="427" cy="623" r="22"/><circle cx="427" cy="277" r="22"/></g>
+</svg>

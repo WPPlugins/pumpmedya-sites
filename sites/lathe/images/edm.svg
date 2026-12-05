@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Wire EDM cutting a stepped profile in a tool steel plate">
+<title>Wire EDM cutting a stepped profile in a tool steel plate</title>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#dde1e6" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="750" fill="#f3f5f7"/><rect width="1200" height="750" fill="url(#g)"/>
+
+<rect x="470" y="40" width="260" height="110" fill="#3c4148"/><rect x="470" y="560" width="260" height="110" fill="#3c4148"/>
+<path d="M600 150V560" stroke="#00a6d6" stroke-width="6"/>
+<rect x="200" y="300" width="800" height="150" fill="#c3c9d0"/>
+<path d="M260 300v90h140v-50h120v60h80" fill="none" stroke="#272b31" stroke-width="8"/>
+<path d="M600 400h120v-60h100v90h120" fill="none" stroke="#ffffff" stroke-width="8" stroke-dasharray="20 14"/>
+<path d="M200 520H1000M200 502V538M1000 502V538" stroke="#838b94" stroke-width="4"/>
+</svg>

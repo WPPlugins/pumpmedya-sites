@@ -1,0 +1,89 @@
+{
+	"set": "1",
+	"files": {
+		"aerial.webp": {
+			"bytes": 164374,
+			"sha256": "e50c11116eb976a56a43d5afe95c008801e761413fc2709fea56625ee1160d92"
+		},
+		"bakers-furlong.webp": {
+			"bytes": 181818,
+			"sha256": "56a6d60ceaf047508e0c09a661c771ef1837737dc0788872f4e62b469d767bbe"
+		},
+		"bledlow.webp": {
+			"bytes": 186028,
+			"sha256": "24ef6ff48d1cee2ef8af999e6c5859d4c2906c63b5f4db1f0ea898fbc9c2c3f5"
+		},
+		"chiltern.webp": {
+			"bytes": 222786,
+			"sha256": "b7d089798737b6eb0a1ef52d78ad04f696838d3219b9d762e573d0df64c3ad1e"
+		},
+		"hero.webp": {
+			"bytes": 150620,
+			"sha256": "74c359975041a96e6c9e551232f2b5c8ff9907f71edf3d525f4f0ff34258e8e4"
+		},
+		"interior.webp": {
+			"bytes": 96770,
+			"sha256": "1d1eb6ebe8609802f570dfd1774223bc6e2d9215f38bb5925c22a198aec7da75"
+		},
+		"millers-yard.webp": {
+			"bytes": 224406,
+			"sha256": "4f2625a3841b794a9d57471a65db36cbb9c0375418d48116063f099de19d810f"
+		},
+		"nursery-beds.webp": {
+			"bytes": 288532,
+			"sha256": "268925301c117eed99d772447333d22af950c9f898a28a5cac624d720217f2f2"
+		},
+		"old-dairy-court.webp": {
+			"bytes": 310204,
+			"sha256": "c5ba7fa4db29ff46836dc01ddd13a3db7aed8dba537f6dabe320960e10d6611b"
+		},
+		"otmoor.webp": {
+			"bytes": 173428,
+			"sha256": "28033ae337804dfac03e9b96d222645d58d9717aa36a14ffdcbd21ad77fbde43"
+		},
+		"setting-out.webp": {
+			"bytes": 204410,
+			"sha256": "a6031358caf3806ae2d9e6d8454ed8ec916c446fbf335a4929f0eabc57c20541"
+		},
+		"shotover.webp": {
+			"bytes": 178046,
+			"sha256": "d7e12ff7173b0a62fff3b3e320cf39909e8d45697e94aea1928d0e8b0c313d99"
+		},
+		"site-team.webp": {
+			"bytes": 269250,
+			"sha256": "15d20adf7c401d7239705f25ed64cb179ed89b7c6ba1ffa86859e650d4661122"
+		},
+		"team-ben.webp": {
+			"bytes": 85684,
+			"sha256": "8acd4fa597cb8403f994617bcd916da73ea2cf5a44f2752ebebd60c270a3b3e7"
+		},
+		"team-ellen.webp": {
+			"bytes": 94568,
+			"sha256": "bb35022bb840ba2153e7bcaa2229e507129acad77df87f95e46d48256cc552b8"
+		},
+		"team-marcus.webp": {
+			"bytes": 73338,
+			"sha256": "e13a90697e563083e5c69f7ab39747de6f6ad8f4520aee227c3cc297a12e5209"
+		},
+		"team-sofia.webp": {
+			"bytes": 52408,
+			"sha256": "eea04cbab256f173fd77d1de36b4e89b40d85e92370875d4788eeb8efb42cba7"
+		},
+		"thame.webp": {
+			"bytes": 176198,
+			"sha256": "dd885ea183011943344861001c458cee377f23e2dd35e3494610b8d42a195888"
+		},
+		"the-nurseries.webp": {
+			"bytes": 175148,
+			"sha256": "27984bcc0fe4bb2a584e40aa979fb943546d2beb519d0ffda5da646ee4a6293e"
+		},
+		"wildflower.webp": {
+			"bytes": 331572,
+			"sha256": "b06e86af96e3504129c728da8563dd72b47b3c86a0999023a6d33a47f9d9ab6d"
+		},
+		"wychwood.webp": {
+			"bytes": 245168,
+			"sha256": "05de66944519d2a807c0d6eca12dd2c31065befe3e3cc5991faa52df650998a6"
+		}
+	}
+}

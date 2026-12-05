@@ -1,0 +1,61 @@
+{
+	"set": "1",
+	"files": {
+		"barn.webp": {
+			"bytes": 256976,
+			"sha256": "1084798f094153e417c6f95bf8453b90597c2dba5c25232f5f3bb83661f1ec1e"
+		},
+		"bungalow.webp": {
+			"bytes": 325002,
+			"sha256": "a87994b3c6d23f6a05030075e414f89e727fe02155f6b0af0e649110641ac5d9"
+		},
+		"chimney.webp": {
+			"bytes": 220006,
+			"sha256": "eb863f8e37ff16ec8c6f70b307134ddad17be48222eb9aeaaa4d874304dc3761"
+		},
+		"dormer.webp": {
+			"bytes": 216188,
+			"sha256": "b775cfb374c7d7811d8eafbfea3e538e0e49bae166281a2a5b40535835bb2da9"
+		},
+		"flat.webp": {
+			"bytes": 250588,
+			"sha256": "710fc3079407421d44f61ecee5ff121bfb0ae114d38e3cd0b4f7a50c4b1a000e"
+		},
+		"gutter.webp": {
+			"bytes": 259486,
+			"sha256": "fdb51bbb8fab518cfb6872dde8cecf0d01dd328b7f45ded13f60eaf4d7c3a5b5"
+		},
+		"hero.webp": {
+			"bytes": 210082,
+			"sha256": "c809baba38ccdcf0ba81ecc1ec01982f1ac75b747b59ec4b5b61a55c9efb4c95"
+		},
+		"lead.webp": {
+			"bytes": 139524,
+			"sha256": "783e3e93025be80d5e7ba62d458e4bfea063661834ef22d74f02116519f727eb"
+		},
+		"repair.webp": {
+			"bytes": 233068,
+			"sha256": "234e47cd6f88c13f2f8055c0863b2e8c4736fef5b710bfb5c08c0fe2c9756ade"
+		},
+		"scaffold.webp": {
+			"bytes": 246814,
+			"sha256": "6e314347a1e410c667e21ea2d8826b5c998fdebf47f86c0395226ce18834998f"
+		},
+		"slate.webp": {
+			"bytes": 257026,
+			"sha256": "94030a9bec0f8918a48fab5326fb20ab533f9500ce2ea3fbb282d85c66b3c75f"
+		},
+		"team.webp": {
+			"bytes": 205752,
+			"sha256": "31689eab297df620ed6367093da9b4e0f09accdc079573f5a5c1ac23fc68c010"
+		},
+		"tile.webp": {
+			"bytes": 308206,
+			"sha256": "3ae6d18b6d5dbb3c8f1acf5e72584fec67781a241ef836941b0c88b9af3a2a16"
+		},
+		"yard.webp": {
+			"bytes": 264562,
+			"sha256": "d413823ed41fa2890d0d53691349203dd57be2d466f8f5615bc53812658f39eb"
+		}
+	}
+}

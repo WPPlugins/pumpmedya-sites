@@ -1,0 +1,61 @@
+{
+	"set": "1",
+	"files": {
+		"case-boundary.webp": {
+			"bytes": 260012,
+			"sha256": "017c58084c6bd620e4202756251b7af42f852ac3f1a775d9af1023c68ae81167"
+		},
+		"case-employment.webp": {
+			"bytes": 112360,
+			"sha256": "7982093de8c0d3d4b1313691020086ab9ea6424afef79a7d91a0715ebfa3deaa"
+		},
+		"case-family.webp": {
+			"bytes": 71206,
+			"sha256": "8bb76d3af3909b8b909cbbcef480068a73017bbc18e660c618aed09ddcddcdd5"
+		},
+		"case-newbuild.webp": {
+			"bytes": 172502,
+			"sha256": "dad213bcf320b077171a7e2e9607779a3bef83b8ee52c54f35596edb5351b355"
+		},
+		"case-probate.webp": {
+			"bytes": 68394,
+			"sha256": "a85a9b374aad3f87ef197ce0ea718067e569babd6bce665742fb2931bd32ce51"
+		},
+		"case-terrace.webp": {
+			"bytes": 245660,
+			"sha256": "f025273ed248b00beb5d09f4062e712e74f3d5579e641925a79b57792671efb9"
+		},
+		"meeting-room.webp": {
+			"bytes": 83342,
+			"sha256": "746e7088641af2d4f18ab37c0ffc22de3172005098bc024c4e0ffa90c5f3cbba"
+		},
+		"office.webp": {
+			"bytes": 241188,
+			"sha256": "dc4e0c9d2aa356a00e3a74ddaee75bf21a45dfa26a51a2e2bb23263550cbe1c6"
+		},
+		"team-george.webp": {
+			"bytes": 59056,
+			"sha256": "c8fa36705f65f088d709dbbdac5cf261f9017ccbd10d209ca606b794ef51b96d"
+		},
+		"team-hannah.webp": {
+			"bytes": 114224,
+			"sha256": "c7efdef274e62b677c0605e5f0b4cf8e68aa143616c4a5abdf767bcd7cb288bb"
+		},
+		"team-idris.webp": {
+			"bytes": 113912,
+			"sha256": "da752330ef5e8ad3ac8e21fc8df76cbfc2b46e10748c585d7bd08ec164c06c93"
+		},
+		"team-priya.webp": {
+			"bytes": 56364,
+			"sha256": "ff5b38aed194cd305cc201b3c2857b7241b74cd8c5cb4352273f7fc0415d8e86"
+		},
+		"team-rebecca.webp": {
+			"bytes": 70314,
+			"sha256": "4f10283c86c7ce399d0547c655caaf77dcf9a060c1de5f3b794d4f3ce77e448c"
+		},
+		"team-tom.webp": {
+			"bytes": 95954,
+			"sha256": "53eb82f5addc5c05a5ceaba4078dbdd7f37c61abc2516255a5f8ac418c239905"
+		}
+	}
+}

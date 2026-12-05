@@ -1,0 +1,89 @@
+{
+	"set": "1",
+	"files": {
+		"breakfast.webp": {
+			"bytes": 280924,
+			"sha256": "f0ecd48d937815fb869c753e70f12712e1c9f9f295544e733ba92ae850c91667"
+		},
+		"dining.webp": {
+			"bytes": 110746,
+			"sha256": "68d2406a74dc1ef2656792e93a2cecbd6dbeca167f37fd90a1284dd42980582c"
+		},
+		"garden.webp": {
+			"bytes": 303242,
+			"sha256": "afd93123527e82961cb849586b71f84b08227ae3e14e0277ede82d8817cbf0e2"
+		},
+		"grounds.webp": {
+			"bytes": 273770,
+			"sha256": "d5ee1be640ef7f8106ae25a6696368c9c875baa2c6f278902b6b107d82854525"
+		},
+		"hero.webp": {
+			"bytes": 158268,
+			"sha256": "42129bffdbcace5d906bc2491e9105b2f05e9c81702fe21057c58930f9d10245"
+		},
+		"home-care.webp": {
+			"bytes": 111884,
+			"sha256": "35ec49b1be21e00160d660a406c00b85efda35ed366b6b7bd36f062b6a5a8b80"
+		},
+		"house.webp": {
+			"bytes": 347114,
+			"sha256": "57fd968ecb5596a091e231dd8289010477087330746eca48e9b3edd463c9f295"
+		},
+		"live-in.webp": {
+			"bytes": 161152,
+			"sha256": "9c23f28a3ff69a21e4222c6b5f7a5b7214294b863b0655a3ea9440ec0c2282f6"
+		},
+		"lounge.webp": {
+			"bytes": 150778,
+			"sha256": "6ffe5536085eb6250ed902f3c23991cbdf4baf622251e86a78f2cea157e300ae"
+		},
+		"orangery.webp": {
+			"bytes": 240288,
+			"sha256": "0a1f506be0d76aeae1a4e5d319e271b7a343fea5d1487caf4820801128f55443"
+		},
+		"respite.webp": {
+			"bytes": 129468,
+			"sha256": "8f5e31183cf572deb1ee89861ca42a401049adefb2c4c3133d4cf52c06dac6c7"
+		},
+		"room-bramble.webp": {
+			"bytes": 61818,
+			"sha256": "074044019db3144f01ef9c0143447e939bac6727c47087ae60688dc94044ad2c"
+		},
+		"room-premium.webp": {
+			"bytes": 158606,
+			"sha256": "bb64b6575f26d59cb09b461ba90fa5fd0608017a136fcfe5db4a3e4fa3abc14b"
+		},
+		"room-standard.webp": {
+			"bytes": 154942,
+			"sha256": "1bdf6b1d8f18936a334a444a72c61c93a5e861da11c700d7ca6066f425477325"
+		},
+		"room-suite.webp": {
+			"bytes": 136360,
+			"sha256": "cf3a29e6fedae77956b665f2d9674836e589d2e2b430c71ea908b6a68b861034"
+		},
+		"team-ana.webp": {
+			"bytes": 48716,
+			"sha256": "60bc824315ea1534a2a561f676dfe4213a90636dbe743fe65ca47dda7a8b99b8"
+		},
+		"team-dev.webp": {
+			"bytes": 54548,
+			"sha256": "d2fccfd72caa866a888f7da704edc2e294dab8c181c846e875fdb5edefc57872"
+		},
+		"team-helen.webp": {
+			"bytes": 135110,
+			"sha256": "e5d3ea0af5781252830806235bbe639bd95f9925aa31f31db230985f0ca38065"
+		},
+		"team-joyce.webp": {
+			"bytes": 75796,
+			"sha256": "f8684fad68ac52e143f0c033427e35d112ca95965e1ebeaac9d584572d91ed61"
+		},
+		"team-michael.webp": {
+			"bytes": 52712,
+			"sha256": "6510f0f103c93fe2a2045c2a0ee52abfd186596c681f79dab98212524ef03d9f"
+		},
+		"team-ruth.webp": {
+			"bytes": 69486,
+			"sha256": "baa65f3da4ec420d99384d476e6632e00d621aef6b6cdd5b3b684d7e655eb850"
+		}
+	}
+}
