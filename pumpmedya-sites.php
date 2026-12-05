@@ -3,7 +3,7 @@
  * Plugin Name:       Pumpmedya Sites
  * Plugin URI:        https://pumpmedya.com/pumppress
  * Description:       Ready-made starter sites for the PumpPress theme. Import a site to create its pages, menu, header, footer and styles with core blocks.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Requires at least: 6.6
  * Requires PHP:      7.4
  * Author:            Pumpmedya
@@ -33,7 +33,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'PUMPPRESS_SITES_VERSION', '1.1.0' );
+define( 'PUMPPRESS_SITES_VERSION', '1.1.1' );
 define( 'PUMPPRESS_SITES_FILE', __FILE__ );
 define( 'PUMPPRESS_SITES_DIR', plugin_dir_path( __FILE__ ) );
 define( 'PUMPPRESS_SITES_URL', plugin_dir_url( __FILE__ ) );

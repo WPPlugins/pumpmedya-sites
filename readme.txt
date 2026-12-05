@@ -4,7 +4,7 @@ Tags: starter sites, block patterns, full site editing, import, block theme
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -98,6 +98,9 @@ Deleting the plugin removes only its own settings. The pages, menus, header, foo
 6. Riverside Physio, a starter site for a physiotherapy clinic.
 
 == Changelog ==
+
+= 1.1.1 =
+* Preview images on the Pumpmedya Sites screen show each starter site with its photographs; Belgrave Executive Cars and Tyne Fabrications get a preview image.
 
 = 1.1.0 =
 * Optional photographs for 32 starter sites: tick "Use photographs instead of illustrations" on the import screen (or `--photos` in WP-CLI) to download them from pumpmedya.com into your uploads folder. Off by default; see Privacy and external requests.
